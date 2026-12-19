@@ -1,5 +1,5 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
+import EnquiryForm from "./EnquiryForm";
 import { companies, faqs as defaultFaqs, site, waLink } from "@/lib/data";
 
 export function SectionHead({
@@ -14,10 +14,10 @@ export function SectionHead({
   action?: ReactNode;
 }) {
   return (
-    <div className="flex flex-col items-center text-center mb-10 lg:mb-12">
+    <div className="flex flex-col items-center text-center mb-7 lg:mb-8">
       <p className="eyebrow">{eyebrow}</p>
-      <h2 className="display t-1 mt-4 max-w-3xl">{title}</h2>
-      {lede && <p className="lede muted mt-4">{lede}</p>}
+      <h2 className="display t-1 mt-3 max-w-3xl">{title}</h2>
+      {lede && <p className="lede muted mt-3">{lede}</p>}
       {action && <div className="mt-5">{action}</div>}
     </div>
   );
@@ -37,11 +37,11 @@ export function PageHero({
   return (
     <section className="on-dark relative overflow-hidden">
       <div className="absolute inset-0 grid-bg" aria-hidden="true" />
-      <div className="wrap relative pt-14 pb-14 lg:pt-20 lg:pb-20">
+      <div className="wrap relative pt-8 pb-8 lg:pt-12 lg:pb-12">
         <p className="eyebrow !bg-white">{eyebrow}</p>
-        <h1 className="display t-hero mt-5 max-w-4xl">{title}</h1>
-        <p className="lede muted mt-5">{lede}</p>
-        {children && <div className="mt-8">{children}</div>}
+        <h1 className="display t-hero mt-4 max-w-4xl">{title}</h1>
+        <p className="lede muted mt-4">{lede}</p>
+        {children && <div className="mt-6">{children}</div>}
       </div>
     </section>
   );
@@ -53,9 +53,9 @@ export function StatRow({ stats }: { stats: { value: string; label: string }[] }
   return (
     <dl className="grid grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-5">
       {stats.map((s, i) => (
-        <div key={s.label} className={`${tints[i % 4]} rounded-2xl px-5 py-6 lg:px-7 lg:py-8 flex flex-col-reverse text-center text-[#1b2124]`}>
+        <div key={s.label} className={`${tints[i % 4]} rounded-2xl px-5 py-4 lg:px-6 lg:py-5 flex flex-col-reverse text-center text-[#1b2124]`}>
           <dt className="text-[0.95rem] text-[#3d3d3d]">{s.label}</dt>
-          <dd className="display text-[clamp(1.7rem,3vw,2.5rem)] mb-1">{s.value}</dd>
+          <dd className="display text-[clamp(1.5rem,2.4vw,2rem)] mb-0.5">{s.value}</dd>
         </div>
       ))}
     </dl>
@@ -97,33 +97,31 @@ export function Faq({ items = defaultFaqs }: { items?: { q: string; a: string }[
 
 export function CtaBand({
   title = "Ready to tape out your career?",
-  body = "Book a complimentary demo class. See how we teach, meet the mentors and tour the lab — all in 60 minutes.",
+  body = "Book a free 60-minute demo class. A counsellor will call or WhatsApp you back.",
 }: {
   title?: string;
   body?: string;
 }) {
   return (
-    <section className="bg-white py-10 lg:py-16"><div className="wrap"><div className="rounded-3xl bg-gradient-to-br from-[#5a4bda] to-[#7a5af8] text-white px-6 lg:px-14">
-      <div className="py-12 lg:py-16 grid gap-8 lg:grid-cols-[1.5fr_1fr] lg:items-center">
-        <div>
-          <h2 className="display t-1">{title}</h2>
-          <p className="lede mt-4 text-white/90">{body}</p>
-        </div>
-        <div className="flex flex-col sm:flex-row lg:justify-end gap-3">
-          <Link href="/demo" className="btn btn-dark">
-            Book free demo →
-          </Link>
-          <a
-            href={waLink("Hi MasterVLSI, I'd like to talk to a counsellor about the VLSI course.")}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-onvolt"
-          >
-            Talk to a counsellor
-          </a>
+    <section className="bg-white py-6 lg:py-8">
+      <div className="wrap">
+        <div className="rounded-3xl bg-gradient-to-br from-[#5a4bda] to-[#7a5af8] text-white p-6 lg:p-7 grid gap-5 lg:grid-cols-[0.7fr_2fr] lg:items-center">
+          <div>
+            <h2 className="display t-2">{title}</h2>
+            <p className="mt-2 text-[0.95rem] text-white/90 leading-snug">{body}</p>
+            <a
+              href={waLink("Hi MasterVLSI, I'd like to talk to a counsellor about the VLSI course.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block mt-3 text-[0.9rem] font-semibold underline underline-offset-4"
+            >
+              Or chat with a counsellor ↗
+            </a>
+          </div>
+          <EnquiryForm intent="demo" compact />
         </div>
       </div>
-    </div></div></section>
+    </section>
   );
 }
 

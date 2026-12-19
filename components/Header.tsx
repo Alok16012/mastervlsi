@@ -6,6 +6,22 @@ import { useEffect, useState } from "react";
 import Logo from "./Logo";
 import { nav, site } from "@/lib/data";
 
+function Ico({ d }: { d: string }) {
+  return (
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="text-gold shrink-0">
+      <path d={d} />
+    </svg>
+  );
+}
+
+const icons = {
+  pin: "M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z",
+  clock: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2",
+  phone: "M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z",
+  mail: "M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6",
+  chat: "M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.2-5.2A8.4 8.4 0 1 1 21 11.5z",
+};
+
 export default function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -17,90 +33,105 @@ export default function Header() {
     };
   }, [open]);
 
-  const isActive = (href: string) => pathname === href || pathname.startsWith(href + "/");
+  const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/"));
 
   return (
-    <header className="sticky top-0 z-50 bg-white text-ink border-b border-edge shadow-[0_1px_8px_rgba(27,33,36,0.05)]">
+    <header className="site-header sticky top-0 z-50 text-white">
       {/* Utility bar */}
-      <div className="hidden lg:block bg-volt text-white">
-        <div className="wrap flex items-center justify-between h-9 text-[0.82rem] text-white/90">
-          <span>Udayanagar, Bangalore · {site.hours}</span>
-          <span className="flex items-center gap-6">
-            <a href={site.phoneHref} className="hover:text-white transition-colors">
-              {site.phone}
-            </a>
-            <a href={`mailto:${site.email}`} className="hover:text-white transition-colors">
-              {site.email}
-            </a>
-            <a href={site.community} target="_blank" rel="noopener noreferrer" className="font-semibold text-white underline underline-offset-4 decoration-white/50 hover:decoration-white">
-              WhatsApp community ↗
-            </a>
-          </span>
+      <div className="hidden lg:block bg-navy-2 border-b border-white/10">
+        <div className="wrap flex items-center justify-center h-10 text-[0.84rem] text-white/85">
+          <ul className="flex items-center divide-x divide-white/25">
+            <li className="flex items-center gap-2 px-5"><Ico d={icons.pin} />Udayanagar, Bangalore</li>
+            <li className="flex items-center gap-2 px-5"><Ico d={icons.clock} />{site.hours}</li>
+            <li className="px-5">
+              <a href={site.phoneHref} className="flex items-center gap-2 hover:text-gold transition-colors"><Ico d={icons.phone} />{site.phone}</a>
+            </li>
+            <li className="px-5">
+              <a href={`mailto:${site.email}`} className="flex items-center gap-2 hover:text-gold transition-colors"><Ico d={icons.mail} />{site.email}</a>
+            </li>
+            <li className="px-5">
+              <a href={site.community} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-gold transition-colors"><Ico d={icons.chat} />WhatsApp community ↗</a>
+            </li>
+          </ul>
         </div>
       </div>
 
-      <div className="wrap flex items-center justify-between h-[68px]">
-        <Link href="/" aria-label="MasterVLSI home" onClick={() => setOpen(false)}>
-          <Logo />
-        </Link>
-
-        <nav aria-label="Primary" className="hidden xl:flex items-center gap-7">
-          {nav.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              aria-current={isActive(item.href) ? "page" : undefined}
-              className={`relative py-6 text-[0.97rem] font-medium transition-colors hover:text-volt ${
-                isActive(item.href) ? "text-volt font-semibold" : "text-ink"
-              }`}
-            >
-              {item.label}
-              {isActive(item.href) && <span className="absolute left-0 right-0 bottom-0 h-[3px] rounded-t bg-volt" />}
-            </Link>
-          ))}
-        </nav>
-
-        <div className="flex items-center gap-3">
-          <Link href="/demo" className="btn btn-primary btn-sm hidden sm:inline-flex">
-            Book free demo
+      <div className="bg-navy/95 backdrop-blur-md border-b border-white/10">
+        <div className="wrap flex items-center justify-between h-[76px]">
+          <Link href="/" aria-label="MasterVLSI home" onClick={() => setOpen(false)}>
+            <Logo onDark />
           </Link>
-          <button
-            type="button"
-            className="xl:hidden w-11 h-11 grid place-items-center rounded-lg border border-edge-2"
-            aria-expanded={open}
-            aria-controls="mobile-nav"
-            aria-label={open ? "Close menu" : "Open menu"}
-            onClick={() => setOpen((v) => !v)}
-          >
-            <span className="relative block w-5 h-3.5">
-              <span className={`absolute left-0 right-0 h-0.5 bg-ink transition-all ${open ? "top-1.5 rotate-45" : "top-0"}`} />
-              <span className={`absolute left-0 right-0 top-1.5 h-0.5 bg-ink transition-opacity ${open ? "opacity-0" : ""}`} />
-              <span className={`absolute left-0 right-0 h-0.5 bg-ink transition-all ${open ? "top-1.5 -rotate-45" : "top-3"}`} />
-            </span>
-          </button>
+
+          <nav aria-label="Primary" className="hidden xl:flex items-center gap-8">
+            {nav.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                aria-current={isActive(item.href) ? "page" : undefined}
+                className={`relative py-7 text-[0.98rem] font-medium transition-colors hover:text-gold ${
+                  isActive(item.href) ? "text-gold" : "text-white/90"
+                }`}
+              >
+                <span>{item.href === "/" && (
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="inline-block -mt-1 mr-1.5">
+                    <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />
+                  </svg>
+                )}
+                {item.label}</span>
+                {isActive(item.href) && <span className="absolute left-0 right-0 bottom-0 h-[3px] rounded-t bg-gold" />}
+              </Link>
+            ))}
+          </nav>
+
+          <div className="flex items-center gap-3">
+            <Link href="/demo" className="btn-pill btn-gold hidden sm:inline-flex">
+              Book a free demo
+              <span className="pill-arrow" aria-hidden="true">→</span>
+            </Link>
+            <button
+              type="button"
+              className="xl:hidden w-11 h-11 grid place-items-center rounded-lg border border-white/25"
+              aria-expanded={open}
+              aria-controls="mobile-nav"
+              aria-label={open ? "Close menu" : "Open menu"}
+              onClick={() => setOpen((v) => !v)}
+            >
+              <span className="relative block w-5 h-3.5">
+                <span className={`absolute left-0 right-0 h-0.5 bg-white transition-all ${open ? "top-1.5 rotate-45" : "top-0"}`} />
+                <span className={`absolute left-0 right-0 top-1.5 h-0.5 bg-white transition-opacity ${open ? "opacity-0" : ""}`} />
+                <span className={`absolute left-0 right-0 h-0.5 bg-white transition-all ${open ? "top-1.5 -rotate-45" : "top-3"}`} />
+              </span>
+            </button>
+          </div>
         </div>
       </div>
 
       {open && (
-        <div id="mobile-nav" className="xl:hidden fixed inset-x-0 top-[69px] bottom-0 bg-white overflow-y-auto border-t border-edge">
+        <div id="mobile-nav" className="xl:hidden fixed inset-x-0 top-[77px] bottom-0 bg-navy overflow-y-auto border-t border-white/10">
           <nav aria-label="Mobile" className="wrap py-6">
             {nav.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className={`flex items-center justify-between py-4 border-b border-edge font-semibold text-lg ${
-                  isActive(item.href) ? "text-volt" : ""
+                className={`flex items-center justify-between py-4 border-b border-white/10 font-semibold text-lg ${
+                  isActive(item.href) ? "text-gold" : "text-white"
                 }`}
               >
-                {item.label}
-                <span className="text-volt">→</span>
+                <span>{item.href === "/" && (
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="inline-block -mt-1 mr-1.5">
+                    <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />
+                  </svg>
+                )}
+                {item.label}</span>
+                <span className="text-gold">→</span>
               </Link>
             ))}
-            <Link href="/demo" onClick={() => setOpen(false)} className="btn btn-primary w-full mt-8">
-              Book free demo
+            <Link href="/demo" onClick={() => setOpen(false)} className="btn-pill btn-gold w-full mt-8">
+              Book a free demo
+              <span className="pill-arrow" aria-hidden="true">→</span>
             </Link>
-            <a href={site.phoneHref} className="btn btn-ghost w-full mt-3">
+            <a href={site.phoneHref} className="btn-pill btn-outline-light w-full mt-3">
               Call {site.phone}
             </a>
           </nav>

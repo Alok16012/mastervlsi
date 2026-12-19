@@ -4,12 +4,12 @@ import { useState } from "react";
 import { modules, phases } from "@/lib/data";
 
 export default function Curriculum() {
-  const [phase, setPhase] = useState<string>("All");
+  const [phase, setPhase] = useState<string>(phases[0]);
   const list = phase === "All" ? modules : modules.filter((m) => m.phase === phase);
 
   return (
     <div>
-      <div className="flex flex-wrap gap-2 mb-10" role="group" aria-label="Filter modules by phase">
+      <div className="flex flex-wrap gap-2 mb-6" role="group" aria-label="Filter modules by phase">
         {["All", ...phases].map((p) => {
           const on = p === phase;
           return (
@@ -31,20 +31,20 @@ export default function Curriculum() {
         })}
       </div>
 
-      <ol className="cells grid gap-4 md:grid-cols-2">
+      <ol className="cells grid gap-3 md:grid-cols-2 lg:grid-cols-3">
         {list.map((m) => (
-          <li key={m.n} className="bg-paper p-6 md:p-8">
+          <li key={m.n} className="bg-paper p-5">
             <div className="flex items-baseline justify-between gap-4">
               <span className="mono text-sm text-volt-deep">{String(m.n).padStart(2, "0")}</span>
               <span className="tag">{m.phase}</span>
             </div>
-            <h3 className="t-3 mt-4">{m.title}</h3>
-            <p className="text-slate mt-1.5">{m.summary}</p>
+            <h3 className="t-3 mt-2.5">{m.title}</h3>
+            <p className="text-slate mt-1 text-[0.92rem] leading-snug">{m.summary}</p>
 
             {m.topics.length > 0 && (
-              <ul className="mt-5 flex flex-wrap gap-x-2 gap-y-2">
+              <ul className="mt-3 flex flex-wrap gap-1.5">
                 {m.topics.map((t) => (
-                  <li key={t} className="text-[0.86rem] px-2.5 py-1 rounded-md bg-mist">
+                  <li key={t} className="text-[0.8rem] px-2 py-0.5 rounded-md bg-mist">
                     {t}
                   </li>
                 ))}
@@ -52,11 +52,11 @@ export default function Curriculum() {
             )}
 
             {m.groups?.map((g) => (
-              <div key={g.name} className="mt-5">
+              <div key={g.name} className="mt-3">
                 <p className="mono text-[0.7rem] uppercase tracking-[0.04em] text-slate">{g.name}</p>
                 <ul className="mt-2 flex flex-wrap gap-2">
                   {g.topics.map((t) => (
-                    <li key={t} className="text-[0.86rem] px-2.5 py-1 rounded-md bg-mist">
+                    <li key={t} className="text-[0.8rem] px-2 py-0.5 rounded-md bg-mist">
                       {t}
                     </li>
                   ))}

@@ -7,7 +7,7 @@ The design language for mastervlsi.com. Read this before adding a page or compon
 **"Friendly, clear, trustworthy."** The look follows modern Indian ed-tech (the reference is
 pw.live): a white canvas, soft pastel washes, one indigo brand colour, rounded cards and a warm
 humanist sans. A student or parent should feel the site is approachable in the first second, and
-find fees, syllabus and contact numbers without hunting.
+find the syllabus and contact numbers without hunting.
 
 Three rules:
 
@@ -97,13 +97,12 @@ Quiet. Everything is disabled under `prefers-reduced-motion`.
 
 - Direct and specific. Numbers over adjectives: "450 m from Krishnarajapuram station", not "well connected".
 - Engineer-to-engineer. It is fine to say LTSSM, RAL or SDF without explaining them on course pages.
-- Honest. Fee terms are stated plainly, including the strict ones.
 - Sentence case everywhere except buttons and eyebrows.
 
 ## 8. Site architecture
 
 Structure follows the pattern used by established VLSI institutes (courses → placement → about →
-contact, with a utility bar for phone and email), extended with the campus and fee pages students
+contact, with a utility bar for phone and email), extended with the campus pages students
 ask for most.
 
 | Route | Purpose |
@@ -113,7 +112,6 @@ ask for most.
 | `/courses/protocols` | AMBA, low-speed and high-speed protocol coverage |
 | `/placements` | Records, hiring companies, alumni wall, placement process |
 | `/campus` | Connectivity, nearby companies, PG accommodation with phone numbers |
-| `/fees` | Fee, instalments, complete terms and conditions |
 | `/corporate` | Design and verification services for companies |
 | `/resources` | YouTube playlists and VLSI glossary |
 | `/about` | Mission, method, comparison |

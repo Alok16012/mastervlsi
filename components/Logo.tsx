@@ -1,4 +1,4 @@
-export default function Logo({ className = "" }: { className?: string }) {
+export default function Logo({ className = "", onDark = false }: { className?: string; onDark?: boolean }) {
   return (
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
       <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
@@ -16,7 +16,7 @@ export default function Logo({ className = "" }: { className?: string }) {
       <span
         className="font-display font-extrabold text-[1.35rem] tracking-[-0.02em] leading-none"
       >
-        MASTER<span className="text-volt">VLSI</span>
+        MASTER<span className={onDark ? "text-gold" : "text-volt"}>VLSI</span>
       </span>
     </span>
   );

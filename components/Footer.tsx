@@ -7,20 +7,19 @@ const tracks = [
   ["Design Verification", "/courses"],
   ["SystemVerilog & UVM", "/courses"],
   ["Protocols", "/courses/protocols"],
-  ["Fees & terms", "/fees"],
 ];
 
 export default function Footer() {
   return (
     <footer className="on-night">
-      <div className="wrap py-16 grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
+      <div className="wrap py-9 grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr] text-[0.92rem]">
         <div>
           <Logo />
-          <p className="muted mt-5 max-w-sm">
+          <p className="muted mt-3 max-w-sm">
             {site.tagline}. Training the engineers who build the chips — RTL design and UVM
             verification with real-time industry mentors and a 24/7 lab.
           </p>
-          <div className="flex flex-wrap gap-x-5 gap-y-2 mt-6 mono text-[0.78rem]">
+          <div className="flex flex-wrap gap-x-4 gap-y-1.5 mt-4 mono text-[0.78rem]">
             {Object.entries(site.social).map(([name, href]) => (
               <a key={name} href={href} target="_blank" rel="noopener noreferrer" className="text-dim hover:text-volt transition-colors">
                 {name} ↗
@@ -31,7 +30,7 @@ export default function Footer() {
 
         <div>
           <h2 className="eyebrow">Program</h2>
-          <ul className="mt-5 space-y-3">
+          <ul className="mt-3 space-y-1.5">
             {tracks.map(([label, href]) => (
               <li key={label}>
                 <Link href={href} className="hover:text-volt transition-colors">
@@ -44,7 +43,7 @@ export default function Footer() {
 
         <div>
           <h2 className="eyebrow">Institute</h2>
-          <ul className="mt-5 space-y-3">
+          <ul className="mt-3 space-y-1.5">
             {nav.slice(1).map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="hover:text-volt transition-colors">
@@ -62,14 +61,14 @@ export default function Footer() {
 
         <div>
           <h2 className="eyebrow">Visit</h2>
-          <address className="not-italic mt-5 muted">
+          <address className="not-italic mt-3 muted">
             {site.addressLines.map((l) => (
               <span key={l} className="block">
                 {l}
               </span>
             ))}
           </address>
-          <ul className="mt-5 space-y-2">
+          <ul className="mt-3 space-y-1">
             <li>
               <a href={site.phoneHref} className="hover:text-volt transition-colors">
                 {site.phone}
@@ -89,7 +88,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-edge">
-        <div className="wrap py-6 flex flex-col md:flex-row gap-2 justify-between mono text-[0.72rem] text-dim">
+        <div className="wrap py-4 flex flex-col md:flex-row gap-2 justify-between mono text-[0.72rem] text-dim">
           <span>© {site.year} MasterVLSI. All rights reserved.</span>
           <span>All company names and trademarks belong to their respective owners.</span>
         </div>

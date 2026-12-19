@@ -3,7 +3,7 @@
 
 export const site = {
   name: "MasterVLSI",
-  tagline: "Leader in Semiconductor Industry",
+  tagline: "Leader in the Semiconductor Industry",
   url: "https://www.mastervlsi.com",
   year: 2026,
   phone: "+91 73384 29473",
@@ -33,10 +33,10 @@ export const waLink = (text: string) =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
 
 export const nav = [
+  { href: "/", label: "Home" },
   { href: "/courses", label: "Courses" },
   { href: "/placements", label: "Placements" },
   { href: "/campus", label: "Campus" },
-  { href: "/fees", label: "Fees" },
   { href: "/corporate", label: "Corporate" },
   { href: "/resources", label: "Resources" },
   { href: "/about", label: "About" },
@@ -83,9 +83,9 @@ export const flow = [
   { n: "03", name: "Testbench", body: "Build self-checking testbenches: drivers, monitors, scoreboards and reference models." },
   { n: "04", name: "UVM", body: "Move to reusable UVM environments — agents, sequences, factory overrides, RAL." },
   { n: "05", name: "Coverage", body: "Close functional and code coverage with constrained-random stimulus and SVA." },
-  { n: "06", name: "Protocols", body: "Verify the buses and links the industry hires for: AMBA, PCIe, USB, CXL, HDMI, DisplayPort." },
-  { n: "07", name: "AI debug", body: "Use AI-assisted debug, RTL review and interview prep the way modern teams do." },
-  { n: "08", name: "Portfolio", body: "Graduate with APB and AXI verification projects you can walk an interviewer through." },
+  { n: "06", name: "Protocols", body: "Verify the buses and links the industry hires for: AMBA, PCIe, USB, CXL, DDR, Ethernet, HDMI, DisplayPort." },
+  { n: "07", name: "Regression", body: "Run regressions, triage failures and debug waveforms the way a DV team does every day." },
+  { n: "08", name: "Portfolio", body: "Graduate with APB, AXI, I2C, SoC and GLS projects you can walk an interviewer through." },
 ];
 
 export const advantages = [
@@ -95,6 +95,9 @@ export const advantages = [
   { title: "1-on-1 mentor reviews", body: "Senior engineers review your RTL and testbench like a real pull request: comments, changes, sign-off." },
   { title: "Weekly mock interviews", body: "We dissect every answer and every diagram until the real interview feels like a rehearsal." },
   { title: "Resume and LinkedIn audits", body: "Your projects framed the way hiring managers scan them, plus aptitude and placement preparation." },
+  { title: "Easy and simple explanations", body: "Difficult topics made intuitive through visual breakdowns, step-by-step conceptual clarity, and practical analogies." },
+  { title: "High coding exposure beside theory", body: "Heavy hands-on coding practice beside theoretical concepts. Write, test, and debug production-grade RTL and testbenches daily." },
+  { title: "Real-time industry projects like AXI", body: "Build production-standard designs including AXI bus protocols, SoC interconnects, and real-world tape-out ready IP." },
 ];
 
 export type Module = {
@@ -112,30 +115,35 @@ export const modules: Module[] = [
   {
     n: 1, phase: "Foundations", title: "Digital Design Fundamentals",
     summary: "The logic every chip is built from.",
-    topics: ["Number Systems", "Boolean Algebra", "Logic Gates", "K-Map Simplification", "Combinational Circuits", "Sequential Circuits", "FSM Design", "Counters & Shift Registers"],
+    topics: ["Number Systems", "Boolean Algebra", "Logic Gates", "K-Map Simplification", "Combinational Circuits", "Sequential Circuits", "FSM Design", "Logic Families (DTL, TTL, CMOS, Noise Margin, Figure of Merit (FOM))"],
   },
   {
     n: 2, phase: "Foundations", title: "Verilog HDL",
-    summary: "RTL coding, testbenches, simulation and debug.",
-    topics: ["Syntax & Data Types", "Modules & Ports", "Operators", "Tasks & Functions", "Generate Blocks", "RTL Coding", "Testbench Development", "Simulation & Debug"],
+    summary: "Digital hardware modeling, synthesizable RTL design, testbench development, simulation and debugging.",
+    topics: ["Syntax & Data Types", "Modules & Ports", "Operators", "Gate-Level Modeling", "Dataflow Modeling", "Behavioral Modeling", "Blocking & Non-Blocking Assignments", "Tasks & Functions", "Parameters & Generate Blocks", "Combinational & Sequential RTL", "Testbench Development", "Simulation & Waveform Debugging"],
   },
   {
     n: 3, phase: "Verification core", title: "SystemVerilog",
-    summary: "OOP, interfaces, IPC and assertions.",
-    topics: ["Data Types & Arrays", "Structures & Unions", "Classes & Objects", "OOP Concepts", "Processes & Threads", "Interfaces & Modports", "Mailbox & IPC", "Assertions (SVA)"],
+    summary: "OOP, interfaces, IPC and SystemVerilog testbench development.",
+    topics: ["Data Types & Arrays", "Structures & Unions", "Classes & Objects", "OOP Concepts", "Processes & Threads", "Interfaces & Modports", "Mailbox & IPC", "Testbench Development Using SV"],
   },
   {
     n: 4, phase: "Verification core", title: "Randomization, Coverage & Assertions",
-    summary: "Constrained-random stimulus and coverage closure.",
-    topics: ["Constraint Randomization", "Inline Constraints", "Implication Constraints", "Array Constraints", "Functional Coverage", "Code Coverage", "FSM Coverage", "Toggle Coverage", "Covergroups & Coverpoints", "Assertions & Properties"],
+    summary: "Constrained-random stimulus, coverage closure and assertion-based verification.",
+    topics: ["Constraint Randomization", "Inline Constraints", "Implication Constraints", "Array Constraints", "Functional Coverage", "Code Coverage", "FSM Coverage", "Toggle Coverage", "Covergroups & Coverpoints", "Assertions & Properties", "SystemVerilog Assertions (SVA)"],
   },
   {
     n: 5, phase: "Verification core", title: "UVM Methodology",
-    summary: "End-to-end UVM testbench architecture.",
-    topics: ["UVM Architecture", "UVM Components", "UVM Phases", "Factory Mechanism", "TLM Communication", "Configuration Database", "Sequences & Virtual Sequences", "Virtual Sequencer", "Register Abstraction Layer (RAL)", "Frontdoor / Backdoor Access", "UVM Debugging"],
+    summary: "End-to-end UVM testbench architecture and reusable verification component development.",
+    topics: ["UVM Architecture", "UVM Components", "UVM Phases", "Factory Mechanism", "TLM Communication", "Configuration Database", "Sequences & Virtual Sequences", "Virtual Sequencer", "Register Abstraction Layer (RAL)", "Frontdoor / Backdoor Access", "UVM Debugging", "UVC Development"],
   },
   {
-    n: 6, phase: "Verification core", title: "Scripting & Automation",
+    n: 6, phase: "Verification core", title: "Test Case Development & Regression",
+    summary: "Industry-oriented test planning, test case development, regression execution and verification closure.",
+    topics: ["Specification Analysis", "Test Plan Development", "Real-Time Test Case Development", "Directed Test Cases", "Constrained-Random Test Cases", "Corner Case Testing", "Positive & Negative Test Cases", "Error Injection Testing", "Sanity & Smoke Testing", "Test List Generation", "Regression Execution", "Regression Failure Analysis", "Seed-Based Debugging", "Coverage Closure", "Bug Reporting & Tracking"],
+  },
+  {
+    n: 7, phase: "Verification core", title: "Scripting & Automation",
     summary: "Perl, Python and Shell for DV automation.",
     topics: [],
     groups: [
@@ -145,32 +153,37 @@ export const modules: Module[] = [
     ],
   },
   {
-    n: 7, phase: "Protocols", title: "AMBA Protocols",
+    n: 8, phase: "Verification core", title: "Hands-on Verification Lab",
+    summary: "Build, run and debug complete testbenches on real protocols, the way a DV team works day to day.",
+    topics: ["End-to-end testbench development", "DUT and testbench integration", "Simulation execution and log analysis", "Waveform analysis and debugging", "Identifying and resolving testbench/DUT issues", "Functional verification of real-world protocols (APB, AXI, I2C, etc.)", "Debugging failures and regression analysis"],
+  },
+  {
+    n: 9, phase: "Protocols", title: "AMBA Protocols",
     summary: "The on-chip bus family: design and verification.",
-    topics: ["APB", "AHB", "AXI"],
+    topics: ["APB", "AHB", "AXI", "ACE"],
   },
   {
-    n: 8, phase: "Protocols", title: "High-Speed Protocols",
+    n: 10, phase: "Protocols", title: "High-Speed Protocols",
     summary: "The serial links modern SoCs ship with.",
-    topics: ["PCI Express (Gen1–Gen7)", "USB", "CXL", "HDMI", "DisplayPort (DP)"],
+    topics: ["PCI Express (Gen1–Gen7)", "USB", "CXL", "HDMI", "DisplayPort (DP)", "DDR", "Ethernet"],
   },
   {
-    n: 9, phase: "Protocols", title: "PCIe — Detailed Coverage",
-    summary: "From PCI evolution through LTSSM and Gen7.",
-    topics: ["PCI / PCI-X Evolution", "PCIe Architecture", "Transaction Layer", "Data Link Layer", "Physical Layer", "TLP & DLLP", "Configuration Space", "Address Spaces", "Routing Methods", "Flow Control", "Virtual Channels", "QoS", "LTSSM", "Gen1 to Gen7 Features"],
+    n: 11, phase: "Protocols", title: "PCIe — Detailed Coverage",
+    summary: "From PCI evolution through enumeration, LTSSM, power management and Gen7.",
+    topics: ["PCI / PCI-X Evolution", "PCIe Architecture", "Transaction Layer", "Data Link Layer", "Physical Layer", "TLP & DLLP", "Configuration Space", "Address Spaces", "Routing Methods", "Flow Control", "Virtual Channels", "QoS", "LTSSM", "Gen1 to Gen7 Features", "BDF Assignment & Enumeration", "Power Management (L0, L0s, L1, L1.1, L1.2, L2)"],
   },
   {
-    n: 10, phase: "Protocols", title: "USB — Detailed Coverage",
+    n: 12, phase: "Protocols", title: "USB — Detailed Coverage",
     summary: "Architecture, enumeration and protocol analysis.",
     topics: ["USB Architecture", "Enumeration", "Device Classes", "USB 2.0", "USB 3.x", "Transaction Types", "Protocol Analysis", "Verification Testcases"],
   },
   {
-    n: 11, phase: "Protocols", title: "CXL — Detailed Coverage",
+    n: 13, phase: "Protocols", title: "CXL — Detailed Coverage",
     summary: "Cache-coherent interconnect, end to end.",
     topics: ["CXL.io", "CXL.cache", "CXL.mem", "Coherency Concepts", "Host–Device Communication", "Verification Methodology"],
   },
   {
-    n: 12, phase: "Protocols", title: "HDMI & DisplayPort",
+    n: 14, phase: "Protocols", title: "HDMI & DisplayPort",
     summary: "Display interfaces and their testcases.",
     topics: [],
     groups: [
@@ -179,42 +192,58 @@ export const modules: Module[] = [
     ],
   },
   {
-    n: 13, phase: "Flows", title: "ASIC Flow",
+    n: 15, phase: "Protocols", title: "DDR — Detailed Coverage",
+    summary: "From DDR fundamentals through controller, PHY, calibration and system-level concepts.",
+    topics: ["DDR Fundamentals", "DDR Memory Architecture", "DDR Commands, Timing and Operations", "Memory Controller and PHY Overview", "Initialization, Bring-up and Calibration", "DDR PHY Interface (DFI)", "Reliability and Error Handling", "System Level Concepts of DDR"],
+  },
+  {
+    n: 16, phase: "Protocols", title: "Ethernet — Detailed Coverage",
+    summary: "From Ethernet evolution through MAC, PHY, and PoE.",
+    topics: ["Ethernet Evolution", "IEEE 802.3 & 802.2", "Ethernet Architecture", "LLC & MAC Sublayers", "Frame Structure & FCS", "Physical Media & Cables", "Power over Ethernet (PoE)", "MAC Addressing & OUI", "VLAN & QinQ Tagging", "Flow Control & Pause Frames", "MII / RGMII Interfaces", "Encoding & Scrambling", "Auto-Negotiation & FLP", "Link Bring-Up & PCS Sync"],
+  },
+  {
+    n: 17, phase: "Flows", title: "ASIC Flow",
     summary: "RTL to tapeout, the whole picture.",
     topics: ["RTL Design", "Functional Verification", "Synthesis Flow", "DFT Overview", "GLS", "Tapeout Overview"],
   },
   {
-    n: 14, phase: "Flows", title: "Gate-Level Simulation (GLS)",
+    n: 18, phase: "Flows", title: "Gate-Level Simulation (GLS)",
     summary: "Netlist simulation with and without timing.",
-    topics: ["GLS without delay", "GLS with delay"],
+    topics: ["GLS without delay", "GLS with delay", "X-Propagation", "Hands-on experience"],
   },
   {
-    n: 15, phase: "Flows", title: "IP Verification Flow",
+    n: 19, phase: "Flows", title: "IP Verification Flow",
     summary: "Plan, build, regress, close.",
-    topics: ["Test Planning", "Environment Development", "Testcase Development", "Regression Execution", "Coverage Closure"],
+    topics: ["Specs Reading & Testplan Writing", "Test Planning", "Environment Development", "TB Development (Verilog, SV & UVM)", "Testcase Development", "Directed, Random & Corner Testcases", "Regression Execution", "Coverage & Assertions", "Waveform Analysis, Backtracing & Debugging", "Coverage Closure"],
   },
   {
-    n: 16, phase: "Flows", title: "SoC Verification Flow",
-    summary: "Integration-level verification.",
-    topics: ["SoC Verification", "Register Verification"],
+    n: 20, phase: "Flows", title: "SoC — Detailed Coverage",
+    summary: "From SoC basics and clocking through ARM, cache, and verification.",
+    topics: ["SoC Architecture & Basics", "Clocking, Reset & Power", "PLL, Fuses & Boot Pins", "ARM Interrupt Controllers", "Cache Memory Basics", "Basics of Embedded 'C'", "Assembly & Assemblers", "Startup Code & Linker Scripts", "Compilation & Linking Flow", "ELF, Hex & Disassembly", "SoC Verification", "Hardware-Software Interface"],
   },
   {
-    n: 17, phase: "Protocols", title: "Low-Speed Protocols",
+    n: 21, phase: "Protocols", title: "Low-Speed Protocols",
     summary: "The peripherals on every board.",
     topics: ["I2C", "GPIO", "JTAG", "UART", "SPI"],
   },
   {
-    n: 18, phase: "Industry ready", title: "Tools & Industry Environment",
+    n: 22, phase: "Industry ready", title: "Tools & Industry Environment",
     summary: "The stack your future team already uses.",
     topics: ["Synopsys VCS", "Cadence Xcelium", "Siemens QuestaSim", "Git", "Bitbucket", "Confluence", "Linux Environment", "GVIM", "Makefile", "Meld", "Tkdiff", "Gvimdiff"],
   },
   {
-    n: 19, phase: "Industry ready", title: "Industry Projects",
-    summary: "Two capstone environments built end to end.",
-    topics: ["APB Verification Project — SV / UVM", "AXI Verification Project — SV / UVM"],
+    n: 23, phase: "Industry ready", title: "Industry Projects",
+    summary: "Five industry projects built end to end.",
+    topics: [
+      "APB Verification Project — SV / UVM",
+      "AXI Verification Project — SV / UVM",
+      "I2C Verification Project — SV / UVM",
+      "SoC Verification Project",
+      "GLS (Gate-Level Simulation) Project",
+    ],
   },
   {
-    n: 20, phase: "Industry ready", title: "Additional Training",
+    n: 24, phase: "Industry ready", title: "Additional Training",
     summary: "Everything between you and the offer letter.",
     topics: ["Resume Preparation", "Real Interviews", "Aptitude Training", "Debug Sessions", "Placement Preparation"],
   },
@@ -229,6 +258,7 @@ export const protocolFamilies = [
       { name: "APB", line: "Low-power peripheral bus.", points: ["Read/write handshake", "Non-pipelined transfers", "Simple state machine"] },
       { name: "AHB", line: "High-performance system bus.", points: ["Pipelined burst transfers", "Multi-master arbitration", "Split and retry responses"] },
       { name: "AXI", line: "Five-channel high-throughput bus.", points: ["Independent read/write channels", "Out-of-order completion", "QoS and region signalling"] },
+      { name: "ACE", line: "AXI Coherency Extensions for cache-coherent systems.", points: ["Snoop address, response and data channels", "Cache line states and coherency transactions", "Barrier and DVM transactions"] },
     ],
   },
   {
@@ -250,6 +280,7 @@ export const protocolFamilies = [
       { name: "HDMI", line: "Digital display interface.", points: ["Architecture overview", "Pin structure", "Verification testcases"] },
       { name: "DisplayPort", line: "Packetised display link.", points: ["Architecture overview", "Pin structure", "Verification testcases"] },
       { name: "DDR", line: "DDR3 / DDR4 / DDR5 memory.", points: ["Bank / row / column commands", "Training and calibration", "ECC and refresh"] },
+      { name: "Ethernet", line: "1G / 10G / 25G+ networking MAC and PCS.", points: ["MAC frame format and CRC", "MII / GMII / XGMII interfaces", "Flow control and error handling"] },
     ],
   },
 ];
@@ -297,7 +328,15 @@ export const records = [
   { label: "Longest career gap", name: "Dr. Pradeep", detail: "Started at MasterVLSI at 41 — now employed at Microchip (via UST Global).", figure: "Age 41" },
 ];
 
-export const alumni = [
+// Placements shown on the Placements page carousel.
+// Fill in for each student: year (batch, e.g. 2026), role (e.g. "Design Verification Engineer"),
+// company (e.g. "Qualcomm") and photo
+// (put the image in public/media/alumni/ and write "/media/alumni/<file>.jpg").
+export type Alumnus = { name: string; lpa: number; place: string; quote: string; year?: number; role?: string; company?: string; photo?: string };
+
+export const placementYears = [2027, 2026, 2025];
+
+export const alumni: Alumnus[] = [
   { name: "Basavaraj", lpa: 70, place: "Currently in the UK", quote: "" },
   { name: "Anirban Bhuin", lpa: 70, place: "Birbhum, West Bengal", quote: "" },
   { name: "Tejas", lpa: 48, place: "Nagpur", quote: "Good to learn design verification." },
@@ -336,39 +375,7 @@ export const faqs = [
   { q: "How long is the program?", a: "Six months of structured cohort, plus one year of validity for revisions, mock interviews and post-placement support." },
   { q: "Is the course live or recorded?", a: "Live, mentor-led and capped at small batches. Every session is also recorded so you can revisit any topic on your own timeline." },
   { q: "What does the placement process look like?", a: "Direct alumni referrals to hiring managers at partner companies. Most students close their first offer within 30–45 days of completing the core modules." },
-  { q: "What are the fees?", a: "Online and offline training is ₹90,000 + GST, payable in two equal instalments of ₹45,000 + GST. See the Fees page for the complete terms." },
   { q: "Is accommodation available near the institute?", a: "Yes. There are co-living, girls' and boys' PGs within 10 m to 200 m of the institute. The Campus page lists each one with a contact number." },
-];
-
-// ── Fees ─────────────────────────────────────────────────
-export const fee = {
-  total: "₹90,000",
-  suffix: "+ GST",
-  instalments: [
-    { name: "1st instalment (50%)", amount: "₹45,000 + GST", when: "At the time of joining" },
-    { name: "2nd instalment (50%)", amount: "₹45,000 + GST", when: "Within the prescribed timeline" },
-  ],
-  clearance: "2 months from the date of joining",
-};
-
-export const feePolicies = [
-  { title: "Refund policy", body: "Fees paid for the course at MasterVLSI are strictly non-refundable under any circumstances." },
-  { title: "Transferability", body: "Fees are strictly non-transferable and cannot be assigned or shifted to another student." },
-  { title: "Negotiation", body: "Course fees are strictly non-negotiable." },
-  { title: "Fee adjustment", body: "Fees paid cannot be adjusted against any other course, service, batch or charges." },
-  { title: "GST invoice / bill", body: "The GST bill / tax invoice can be collected only after complete payment clearance." },
-  { title: "Re-enrolment after cancellation", body: "Students whose registration is cancelled due to non-payment must re-enrol under the latest/revised fee structure applicable at that time." },
-  { title: "Timely payments", body: "Students are advised to complete all payments on or before the due dates to avoid interruptions in training and placement activities." },
-  { title: "GST", body: "Applicable GST will be charged extra as per government regulations." },
-];
-
-export const lateConsequences = [
-  "Suspension or removal from live classes and recorded classes",
-  "Access to study materials, portals and systems may be restricted",
-  "Removal from official WhatsApp / Telegram groups",
-  "Placement assistance and interview scheduling may be paused",
-  "Registration may be cancelled without prior notice",
-  "Certificate issuance will remain on hold until complete fee clearance",
 ];
 
 // ── Campus ───────────────────────────────────────────────
@@ -401,7 +408,8 @@ export const neighbours = [
   { type: "Services", list: ["Wipro VLSI", "HCLTech", "Tata Elxsi", "L&T Technology Services", "Cyient", "eInfochips", "Sankalp Semiconductor", "Capgemini Engineering", "Tech Mahindra", "Quest Global", "Mphasis", "KPIT Technologies", "Motherson Technology", "Tessolve", "MosChip Technologies"] },
 ];
 
-export type Pg = { name: string; phones: string[] };
+// walk: walking distance from the institute, e.g. "200 m · 3 min walk". Shown on the Campus page when filled in.
+export type Pg = { name: string; phones: string[]; walk?: string };
 export const pgs: { group: string; note: string; list: Pg[] }[] = [
   {
     group: "Co-living PG", note: "Mixed accommodation",
@@ -430,6 +438,11 @@ export const pgs: { group: string; note: string; list: Pg[] }[] = [
       { name: "New SV Deluxe PG", phones: ["9014709170", "7382146647"] },
     ],
   },
+];
+
+export const food = [
+  { type: "Veg food", name: "Mala Home Food", phone: "6360530962" },
+  { type: "Non-veg food", name: "Ajay", phone: "8861660068" },
 ];
 
 export const officeContacts = [
@@ -473,7 +486,7 @@ export const glossary = [
   ["CTS", "Clock Tree Synthesis", "Buffering and balancing clock distribution to minimise skew."],
   ["OCV", "On-Chip Variation", "Derates that account for systematic and random process variation."],
   ["UPF", "Unified Power Format", "Side-file describing power intent — domains, isolation, retention."],
-  ["AMBA", "ARM AMBA", "The standard on-chip bus family — APB, AHB, AXI."],
+  ["AMBA", "ARM AMBA", "The standard on-chip bus family — APB, AHB, AXI, ACE."],
   ["LTSSM", "Link Training and Status State Machine", "The PCIe state machine that brings a link up and manages its power states."],
   ["RAL", "Register Abstraction Layer", "UVM's model of a design's registers, with frontdoor and backdoor access."],
   ["GDSII", "Graphic Design System II", "The binary stream format for chip layout — the file that goes to the foundry."],

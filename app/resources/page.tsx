@@ -24,13 +24,13 @@ export default function Resources() {
       <section className="on-light section">
         <div className="wrap">
           <SectionHead eyebrow="Playlists" title="Pick a starting point." />
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {playlists.map((p) => (
-              <a key={p.title} href={p.href} target="_blank" rel="noopener noreferrer" className="card flex flex-col group">
+              <a key={p.title} href={p.href} target="_blank" rel="noopener noreferrer" className="card !p-4 flex flex-col group">
                 <span className="tag self-start">{p.tag}</span>
-                <h3 className="t-3 mt-5">{p.title}</h3>
-                <p className="text-slate mt-3">{p.body}</p>
-                <p className="mono text-[0.76rem] mt-auto pt-8 flex justify-between text-slate">
+                <h3 className="t-3 mt-2.5">{p.title}</h3>
+                <p className="text-slate mt-1 text-[0.9rem] leading-snug">{p.body}</p>
+                <p className="mono text-[0.76rem] mt-auto pt-3 flex justify-between text-slate">
                   <span>{p.meta}</span>
                   <span className="text-volt-deep group-hover:translate-x-1 transition-transform">YouTube ↗</span>
                 </p>
@@ -47,12 +47,14 @@ export default function Resources() {
             title="VLSI glossary."
             lede="The acronyms that come up in every interview, in one line each."
           />
-          <dl className="border-t border-edge">
+          <dl className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
             {glossary.map(([abbr, full, def]) => (
-              <div key={abbr} className="grid gap-1 md:grid-cols-[140px_300px_1fr] md:gap-6 py-5 border-b border-edge">
-                <dt className="display text-2xl text-volt">{abbr}</dt>
-                <dd className="font-semibold md:pt-1">{full}</dd>
-                <dd className="text-dim md:pt-1">{def}</dd>
+              <div key={abbr} className="rounded-xl bg-white border border-edge px-4 py-3 text-[#1b2124]">
+                <dt className="flex items-baseline gap-2">
+                  <span className="display text-lg text-volt-deep">{abbr}</span>
+                  <span className="font-semibold text-[0.85rem]">{full}</span>
+                </dt>
+                <dd className="text-[#5f6570] text-[0.85rem] leading-snug mt-0.5">{def}</dd>
               </div>
             ))}
           </dl>
