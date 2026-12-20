@@ -90,7 +90,12 @@ export default function Footer() {
       <div className="border-t border-edge">
         <div className="wrap py-4 flex flex-col md:flex-row gap-2 justify-between mono text-[0.72rem] text-dim">
           <span>© {site.year} MasterVLSI. All rights reserved.</span>
-          <span>All company names and trademarks belong to their respective owners.</span>
+          <span className="flex flex-col md:flex-row gap-2 md:gap-4">
+            <Link href="/privacy-policy" className="hover:text-volt transition-colors">
+              Privacy Policy
+            </Link>
+            <span>All company names and trademarks belong to their respective owners.</span>
+          </span>
         </div>
       </div>
     </footer>
