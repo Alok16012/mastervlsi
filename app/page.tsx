@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ChipDie from "@/components/ChipDie";
+import InternshipForm from "@/components/InternshipForm";
 import Logo from "@/components/Logo";
 import { CtaBand, Marquee } from "@/components/ui";
 import { advantages, heroStats, site } from "@/lib/data";
@@ -83,6 +84,10 @@ export default function Home() {
                 <span className="pill-arrow" aria-hidden="true">→</span>
               </Link>
             </div>
+            <a href="#internship" className="inline-flex items-center gap-2 mt-5 text-[0.95rem] font-semibold text-white/90 hover:text-gold">
+              <span className="rounded-full bg-gold text-navy px-2 py-0.5 text-[0.72rem] font-bold uppercase tracking-[0.04em]">New</span>
+              Looking for an internship? AICTE · VTU · MSME — apply here →
+            </a>
           </div>
 
           {/* Laptop mockup */}
@@ -132,6 +137,35 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── Internship ────────────────────────────────────── */}
+      <section id="internship" className="bg-white scroll-mt-28 pt-8 pb-4 lg:pt-10">
+        <div className="wrap">
+          <div className="rounded-3xl bg-navy text-white p-6 lg:p-8 grid gap-6 lg:grid-cols-[0.85fr_1.15fr] lg:items-center [&>*]:min-w-0">
+            <div>
+              <p className="inline-flex rounded-full bg-gold text-navy px-3 py-1 text-[0.75rem] font-bold uppercase tracking-[0.05em]">Internships</p>
+              <h2 className="display t-2 mt-3">
+                AICTE, VTU, MSME and university internships at <span className="text-gold">MasterVLSI.</span>
+              </h2>
+              <p className="mt-3 text-white/80 text-[0.95rem] leading-relaxed">
+                Looking for an internship? Apply here. Fill in your details and download your
+                internship offer letter instantly.
+              </p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {["AICTE", "VTU", "MSME", "Other universities"].map((t) => (
+                  <li key={t} className="rounded-full border border-white/25 bg-white/10 px-3 py-1 text-[0.85rem] font-semibold">{t}</li>
+                ))}
+              </ul>
+              <ul className="mt-4 grid gap-1.5 text-[0.9rem] text-white/85">
+                <li>✓ VLSI Design & Verification projects with industry mentors</li>
+                <li>✓ Lab access during the internship</li>
+                <li>✓ Completion certificate on finishing your project</li>
+              </ul>
+            </div>
+            <InternshipForm />
+          </div>
+        </div>
+      </section>
+
       <Marquee />
 
       {/* ── Why we're different ────────────────────────────── */}
@@ -148,7 +182,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr] items-start">
+          <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr] items-start [&>*]:min-w-0">
             {/* Industry demand */}
             <div>
               <h3 className="t-3 mb-3">What the industry is hiring for today</h3>
