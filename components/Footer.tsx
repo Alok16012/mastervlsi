@@ -14,7 +14,7 @@ export default function Footer() {
     <footer className="on-night">
       <div className="wrap py-9 grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr] text-[0.92rem]">
         <div>
-          <Logo />
+          <Logo onDark height={48} />
           <p className="muted mt-3 max-w-sm">
             {site.tagline}. Training the engineers who build the chips — RTL design and UVM
             verification with real-time industry mentors and a 24/7 lab.

@@ -3,7 +3,7 @@ import ChipDie from "@/components/ChipDie";
 import InternshipForm from "@/components/InternshipForm";
 import Logo from "@/components/Logo";
 import { CtaBand, Marquee } from "@/components/ui";
-import { advantages, heroStats, site } from "@/lib/data";
+import { advantages, heroStats } from "@/lib/data";
 
 const demand = [
   { tag: "3Y", title: "Experience-level skills from day one", body: "Own a testbench, debug failing regressions and close coverage — the work of a 2–3 year engineer." },
@@ -94,8 +94,7 @@ export default function Home() {
           <div className="hidden md:block w-full max-w-[560px] mx-auto lg:mr-0 [transform:perspective(1400px)_rotateY(-8deg)]">
             <div className="laptop-screen">
               <div className="laptop-display px-8 py-8 lg:px-10 lg:py-9">
-                <div className="flex justify-center"><Logo onDark /></div>
-                <p className="text-center text-[0.8rem] text-white/70 mt-1">{site.tagline}</p>
+                <div className="flex justify-center"><Logo onDark height={58} /></div>
                 <div className="mt-7 grid grid-cols-[auto_1fr] gap-6 items-center">
                   <div className="w-[120px] lg:w-[150px]"><ChipDie /></div>
                   <ul className="space-y-3">

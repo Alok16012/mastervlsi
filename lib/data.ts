@@ -10,7 +10,7 @@ export const site = {
   phoneHref: "tel:+917338429473",
   whatsapp: "917338429473",
   email: "hr@mastervlsi.com",
-  hours: "9:30 AM – 6:30 PM, Monday to Saturday",
+  hours: "6:00 AM – 8:00 PM, Monday to Saturday",
   addressLines: [
     "MasterVLSI Institute, 1st Floor,",
     "Opposite Vinayaka Temple, Udayanagar Main Road,",
@@ -446,9 +446,8 @@ export const food = [
 ];
 
 export const officeContacts = [
-  { name: "Sushil", phone: "7338429473", role: "Admissions and general enquiries" },
-  { name: "Sharmila", phone: "8431520978", role: "Admissions and general enquiries" },
-  { name: "Lipsa Madam", phone: "9019232425", role: "Payment, placement or other concerns, if unresolved by Sushil / Sharmila Madam" },
+  { name: "HR", phone: "8431520978", role: "Admissions and general enquiries" },
+  { name: "Lipsa Madam", phone: "9019232425", role: "Payment, placement or other concerns, if unresolved by HR" },
   { name: "Nitesh Sir", phone: "9844982345", role: "Only for technical discussions" },
 ];
 

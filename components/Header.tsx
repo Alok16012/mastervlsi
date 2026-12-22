@@ -58,11 +58,11 @@ export default function Header() {
 
       <div className="bg-navy/95 backdrop-blur-md border-b border-white/10">
         <div className="wrap flex items-center justify-between h-[76px]">
-          <Link href="/" aria-label="MasterVLSI home" onClick={() => setOpen(false)}>
-            <Logo onDark />
+          <Link href="/" aria-label="MasterVLSI home" onClick={() => setOpen(false)} className="shrink-0 mr-4">
+            <Logo onDark height={46} />
           </Link>
 
-          <nav aria-label="Primary" className="hidden xl:flex items-center gap-8">
+          <nav aria-label="Primary" className="hidden xl:flex items-center gap-6 whitespace-nowrap mx-4">
             {nav.map((item) => (
               <Link
                 key={item.href}

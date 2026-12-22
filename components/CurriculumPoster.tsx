@@ -1,13 +1,12 @@
 import Logo from "./Logo";
-import { modules, site, verificationLevels } from "@/lib/data";
+import { modules, verificationLevels } from "@/lib/data";
 
 // Curriculum poster, generated from lib/data.ts so it always matches the course content.
 export default function CurriculumPoster({ compact = false }: { compact?: boolean }) {
   return (
     <div className="poster rounded-2xl overflow-hidden bg-[#071430] text-white">
       <div className="px-6 pt-7 pb-5 text-center bg-[radial-gradient(70%_120%_at_50%_0%,#13306b_0%,#071430_70%)]">
-        <div className="flex justify-center scale-125 origin-center"><Logo onDark /></div>
-        <p className="mt-3 text-[0.85rem] text-white/75">{site.tagline}</p>
+        <div className="flex justify-center"><Logo onDark height={72} /></div>
       </div>
       <p className="bg-gold text-navy text-center font-extrabold tracking-[0.02em] uppercase px-4 py-2.5 text-[clamp(0.85rem,1.6vw,1.2rem)]">
         Complete VLSI Design &amp; Verification Training Program

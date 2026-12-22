@@ -34,7 +34,7 @@ export default function Campus() {
             </div>
             <p className="text-[0.92rem] text-slate">
               Need help choosing a PG?{" "}
-              {officeContacts.slice(0, 2).map((c, i) => (
+              {officeContacts.slice(0, 1).map((c, i) => (
                 <span key={c.name}>
                   {i > 0 && " · "}
                   {c.name}{" "}

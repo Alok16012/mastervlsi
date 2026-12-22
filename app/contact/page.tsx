@@ -21,7 +21,7 @@ export default function Contact() {
       <section className="on-light section">
         <div className="wrap">
           <SectionHead eyebrow="Office contact" title="Who to call, and for what." />
-          <ul className="cells grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="cells grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {officeContacts.map((c, i) => (
               <li key={c.name} className="bg-paper p-7 flex flex-col">
                 <span className="mono text-sm text-volt-deep">{String(i + 1).padStart(2, "0")}</span>
