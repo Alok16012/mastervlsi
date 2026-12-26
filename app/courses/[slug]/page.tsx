@@ -71,26 +71,26 @@ async function CourseContent({ params }: { params: Promise<{ slug: string }> }) 
             </dl>
           </div>
 
-          <aside className="rounded-2xl bg-navy text-white p-5 lg:sticky lg:top-28">
-            <p className="text-[0.75rem] font-bold uppercase tracking-[0.05em] text-gold">Join this course</p>
+          <aside className="rounded-2xl border border-[#dfe3f7] bg-gradient-to-br from-[#f5f4ff] to-[#eef4ff] text-[#1b2124] p-5 shadow-[0_12px_32px_rgba(90,75,218,0.08)] lg:sticky lg:top-28">
+            <p className="text-[0.75rem] font-bold uppercase tracking-[0.05em] text-volt">Join this course</p>
             <p className="mt-1.5 text-[1.05rem] font-bold leading-snug">{c.title}</p>
-            <p className="mt-1 text-[0.85rem] text-white/75">Live classroom in Bangalore, taught by working industry mentors.</p>
+            <p className="mt-1 text-[0.85rem] text-[#5f6570]">Live classroom in Bangalore, taught by working industry mentors.</p>
             <div className="mt-4 grid gap-2">
               <Link href="/demo" className="btn-pill btn-gold justify-center">Book a free demo <span className="pill-arrow" aria-hidden="true">→</span></Link>
               <a
                 href={waLink(`Hi MasterVLSI, I'd like details about the "${c.title}" course (batch dates and timings).`)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-full border border-white/30 px-4 py-2.5 text-center text-[0.92rem] font-semibold hover:bg-white/10"
+                className="rounded-full border border-edge-2 bg-white px-4 py-2.5 text-center text-[0.92rem] font-semibold hover:border-volt hover:text-volt-deep"
               >
                 Ask on WhatsApp ↗
               </a>
-              <a href={brochureHref} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/30 px-4 py-2.5 text-center text-[0.92rem] font-semibold hover:bg-white/10">
+              <a href={brochureHref} target="_blank" rel="noopener noreferrer" className="rounded-full border border-edge-2 bg-white px-4 py-2.5 text-center text-[0.92rem] font-semibold hover:border-volt hover:text-volt-deep">
                 Download full syllabus (PDF)
               </a>
             </div>
-            <p className="mt-4 text-[0.82rem] text-white/70">
-              Or call <a href={site.phoneHref} className="font-semibold text-white">{site.phone}</a>
+            <p className="mt-4 text-[0.82rem] text-[#5f6570]">
+              Or call <a href={site.phoneHref} className="font-semibold text-volt-deep">{site.phone}</a>
             </p>
           </aside>
         </div>
@@ -108,7 +108,7 @@ async function CourseContent({ params }: { params: Promise<{ slug: string }> }) 
             {c.modules.map((m, i) => (
               <li key={m.title} className="rounded-2xl border border-edge bg-white p-4 text-[#1b2124]">
                 <div className="flex items-start gap-3">
-                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-navy text-[0.85rem] font-bold text-gold">
+                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-[#ecebff] text-[0.85rem] font-bold text-volt-deep">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
@@ -177,14 +177,14 @@ async function CourseContent({ params }: { params: Promise<{ slug: string }> }) 
               </div>
             )}
             {c.debug.length > 0 && (
-              <div className="rounded-2xl bg-navy text-white p-5 lg:col-span-2">
-                <p className="text-[0.75rem] font-bold uppercase tracking-[0.05em] text-gold">Debug clinic</p>
+              <div className="rounded-2xl border border-[#dfe3f7] bg-gradient-to-br from-[#f5f4ff] to-[#eef4ff] text-[#1b2124] p-5 lg:col-span-2">
+                <p className="text-[0.75rem] font-bold uppercase tracking-[0.05em] text-volt">Debug clinic</p>
                 <h2 className="display t-2 mt-2">Real failures, found with a method.</h2>
                 <dl className="mt-3 grid gap-3 md:grid-cols-2">
                   {c.debug.map((d) => (
-                    <div key={d.symptom} className="rounded-xl border border-white/15 bg-white/5 p-4">
+                    <div key={d.symptom} className="rounded-xl border border-edge bg-white p-4">
                       <dt className="font-semibold">{d.symptom}</dt>
-                      <dd className="mt-1 text-[0.9rem] text-white/80 leading-snug">{d.fix}</dd>
+                      <dd className="mt-1 text-[0.9rem] text-[#5f6570] leading-snug">{d.fix}</dd>
                     </div>
                   ))}
                 </dl>

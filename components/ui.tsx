@@ -105,15 +105,15 @@ export function CtaBand({
   return (
     <section className="bg-white py-6 lg:py-8">
       <div className="wrap">
-        <div className="rounded-3xl bg-gradient-to-br from-[#5a4bda] to-[#7a5af8] text-white p-6 lg:p-7 grid gap-5 lg:grid-cols-[0.7fr_2fr] lg:items-center">
+        <div className="rounded-3xl border border-[#dfe3f7] bg-gradient-to-br from-[#f5f4ff] to-[#eef4ff] text-[#1b2124] p-6 lg:p-7 grid gap-5 lg:grid-cols-[0.7fr_2fr] lg:items-center">
           <div>
             <h2 className="display t-2">{title}</h2>
-            <p className="mt-2 text-[0.95rem] text-white/90 leading-snug">{body}</p>
+            <p className="mt-2 text-[0.95rem] text-[#5f6570] leading-snug">{body}</p>
             <a
               href={waLink("Hi MasterVLSI, I'd like to talk to a counsellor about the VLSI course.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block mt-3 text-[0.9rem] font-semibold underline underline-offset-4"
+              className="inline-block mt-3 text-[0.9rem] font-semibold text-volt-deep underline underline-offset-4"
             >
               Or chat with a counsellor ↗
             </a>

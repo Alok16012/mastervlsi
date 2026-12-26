@@ -70,7 +70,7 @@ export default function Courses() {
           />
           <CourseCatalog />
           <Link href="/curriculum" className="mt-6 flex flex-wrap items-center gap-4 rounded-2xl border border-edge bg-[#f5f4ff] px-5 py-4 text-[#1b2124] hover:border-volt">
-            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-navy font-extrabold text-gold">{modules.length}</span>
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#ecebff] font-extrabold text-volt-deep">{modules.length}</span>
             <span className="flex-1 min-w-[220px]">
               <span className="block font-bold">Flagship: complete Design Verification program</span>
               <span className="block text-[0.88rem] text-[#5f6570]">All {modules.length} modules, from digital design to SoC and industry projects, on one printable sheet.</span>

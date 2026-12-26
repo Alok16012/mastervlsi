@@ -15,7 +15,7 @@ export default function LearningPaths() {
               const c = courseByTitle(t);
               return (
                 <li key={t} className="flex gap-2 text-[0.88rem] leading-snug">
-                  <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-navy text-[0.68rem] font-bold text-gold">{j + 1}</span>
+                  <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#ecebff] text-[0.68rem] font-bold text-volt-deep">{j + 1}</span>
                   {c ? (
                     <Link href={`/courses/${c.slug}`} className="hover:text-volt-deep hover:underline underline-offset-2">{t}</Link>
                   ) : (

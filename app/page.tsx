@@ -62,15 +62,15 @@ export default function Home() {
 
         <div className="wrap relative grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:items-center pt-8 pb-24 lg:pt-10 lg:pb-28">
           <div>
-            <p className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-[0.82rem] font-semibold tracking-[0.03em] text-white/90 backdrop-blur">
+            <p className="inline-flex items-center gap-2 rounded-full border border-[#dcd8fb] bg-white px-4 py-1.5 text-[0.82rem] font-semibold tracking-[0.03em] text-volt-deep shadow-sm">
               <span className="w-2 h-2 rounded-full bg-gold animate-pulse" />
               Cohort 2026 · Design Verification enrolling now
             </p>
-            <h1 className="display mt-5 text-[clamp(2.2rem,4.4vw,3.6rem)] leading-[1.06] tracking-[-0.025em]">
+            <h1 className="display mt-5 text-[clamp(2.2rem,4.4vw,3.6rem)] leading-[1.06] tracking-[-0.025em] text-[#0a1a3a]">
               We don&apos;t sell certificates.
-              <span className="block text-gold">We ship engineers.</span>
+              <span className="block text-volt">We ship engineers.</span>
             </h1>
-            <p className="mt-6 max-w-[34rem] border-l-4 border-gold pl-5 text-[clamp(1rem,1.3vw,1.18rem)] leading-relaxed text-white/85">
+            <p className="mt-6 max-w-[34rem] border-l-4 border-gold pl-5 text-[clamp(1rem,1.3vw,1.18rem)] leading-relaxed text-[#3d4550]">
               RTL, SystemVerilog, UVM and the protocols silicon teams actually hire for — taught
               lab-first by working industry mentors in Bangalore, with RTL reviews, regression debug
               and interview prep built into every cohort.
@@ -85,7 +85,7 @@ export default function Home() {
                 <span className="pill-arrow" aria-hidden="true">→</span>
               </Link>
             </div>
-            <a href="#internship" className="inline-flex items-center gap-2 mt-5 text-[0.95rem] font-semibold text-white/90 hover:text-gold">
+            <a href="#internship" className="inline-flex items-center gap-2 mt-5 text-[0.95rem] font-semibold text-[#1b2124] hover:text-volt">
               <span className="rounded-full bg-gold text-navy px-2 py-0.5 text-[0.72rem] font-bold uppercase tracking-[0.04em]">New</span>
               Looking for an internship? AICTE · VTU · MSME — apply here →
             </a>
@@ -95,13 +95,13 @@ export default function Home() {
           <div className="hidden md:block w-full max-w-[560px] mx-auto lg:mr-0 [transform:perspective(1400px)_rotateY(-8deg)]">
             <div className="laptop-screen">
               <div className="laptop-display px-8 py-8 lg:px-10 lg:py-9">
-                <div className="flex justify-center"><Logo onDark height={58} /></div>
+                <div className="flex justify-center"><Logo height={58} /></div>
                 <div className="mt-7 grid grid-cols-[auto_1fr] gap-6 items-center">
                   <div className="w-[120px] lg:w-[150px]"><ChipDie /></div>
                   <ul className="space-y-3">
                     {heroChecks.map((c) => (
                       <li key={c} className="flex items-start gap-2.5 text-[0.95rem] font-semibold leading-snug">
-                        <span className="mt-0.5 grid place-items-center w-5 h-5 rounded bg-gold text-navy text-[0.75rem] shrink-0" aria-hidden="true">✓</span>
+                        <span className="mt-0.5 grid place-items-center w-5 h-5 rounded bg-volt text-white text-[0.75rem] shrink-0" aria-hidden="true">✓</span>
                         {c}
                       </li>
                     ))}
@@ -140,22 +140,22 @@ export default function Home() {
       {/* ── Internship ────────────────────────────────────── */}
       <section id="internship" className="bg-white scroll-mt-28 pt-8 pb-4 lg:pt-10">
         <div className="wrap">
-          <div className="rounded-3xl bg-navy text-white p-6 lg:p-8 grid gap-6 lg:grid-cols-[0.85fr_1.15fr] lg:items-center [&>*]:min-w-0">
+          <div className="rounded-3xl border border-[#dfe3f7] bg-gradient-to-br from-[#f5f4ff] to-[#eef4ff] text-[#1b2124] p-6 lg:p-8 grid gap-6 lg:grid-cols-[0.85fr_1.15fr] lg:items-center [&>*]:min-w-0">
             <div>
               <p className="inline-flex rounded-full bg-gold text-navy px-3 py-1 text-[0.75rem] font-bold uppercase tracking-[0.05em]">Internships</p>
               <h2 className="display t-2 mt-3">
-                AICTE, VTU, MSME and university internships at <span className="text-gold">MasterVLSI.</span>
+                AICTE, VTU, MSME and university internships at <span className="text-volt">MasterVLSI.</span>
               </h2>
-              <p className="mt-3 text-white/80 text-[0.95rem] leading-relaxed">
+              <p className="mt-3 text-[#3d4550] text-[0.95rem] leading-relaxed">
                 Looking for an internship? Apply here. Fill in your details and download your
                 internship offer letter instantly.
               </p>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {["AICTE", "VTU", "MSME", "Other universities"].map((t) => (
-                  <li key={t} className="rounded-full border border-white/25 bg-white/10 px-3 py-1 text-[0.85rem] font-semibold">{t}</li>
+                  <li key={t} className="rounded-full border border-[#dcd8fb] bg-white px-3 py-1 text-[0.85rem] font-semibold">{t}</li>
                 ))}
               </ul>
-              <ul className="mt-4 grid gap-1.5 text-[0.9rem] text-white/85">
+              <ul className="mt-4 grid gap-1.5 text-[0.9rem] text-[#3d4550]">
                 <li>✓ VLSI Design & Verification projects with industry mentors</li>
                 <li>✓ Lab access during the internship</li>
                 <li>✓ Completion certificate on finishing your project</li>
@@ -203,9 +203,9 @@ export default function Home() {
               </Link>
             </li>
             <li>
-              <a href={brochureHref} target="_blank" rel="noopener noreferrer" className="flex h-full flex-col justify-center rounded-2xl bg-navy px-4 py-3.5 text-white hover:opacity-90">
+              <a href={brochureHref} target="_blank" rel="noopener noreferrer" className="flex h-full flex-col justify-center rounded-2xl border border-[#f5d68a] bg-[#fff8e6] px-4 py-3.5 text-[#1b2124] hover:border-gold-hot">
                 <span className="font-bold">Detailed syllabus (PDF) ↓</span>
-                <span className="mt-1 text-[0.84rem] text-white/75">All 50 courses, one page each.</span>
+                <span className="mt-1 text-[0.84rem] text-[#5f6570]">All 50 courses, one page each.</span>
               </a>
             </li>
           </ul>
@@ -226,7 +226,7 @@ export default function Home() {
                 ["Explain it", "You answer the interview questions on the same topic before moving ahead."],
               ].map(([t, b], i) => (
                 <li key={t} className="flex gap-3 rounded-2xl border border-edge bg-white p-4 text-[#1b2124]">
-                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-navy text-[0.85rem] font-bold text-gold">{i + 1}</span>
+                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-[#ecebff] text-[0.85rem] font-bold text-volt-deep">{i + 1}</span>
                   <span>
                     <span className="block font-bold">{t}</span>
                     <span className="block text-[0.88rem] leading-snug text-[#5f6570]">{b}</span>
@@ -235,16 +235,16 @@ export default function Home() {
               ))}
             </ol>
           </div>
-          <div className="rounded-2xl bg-navy p-6 text-white flex flex-col">
-            <p className="text-[0.75rem] font-bold uppercase tracking-[0.05em] text-gold">Your trainer</p>
+          <div className="rounded-2xl border border-[#dfe3f7] bg-gradient-to-br from-[#f5f4ff] to-[#eef4ff] p-6 text-[#1b2124] flex flex-col">
+            <p className="text-[0.75rem] font-bold uppercase tracking-[0.05em] text-volt">Your trainer</p>
             <p className="mt-2 text-[1.4rem] font-bold">Nitesh</p>
-            <p className="mt-2 text-[0.95rem] leading-relaxed text-white/85">
+            <p className="mt-2 text-[0.95rem] leading-relaxed text-[#3d4550]">
               More than 13 years in design verification. He has worked at Intel, Qualcomm, SanDisk and AMD,
               and teaches from the bugs he has debugged.
             </p>
             <ul className="mt-4 flex flex-wrap gap-1.5">
               {["Intel", "Qualcomm", "SanDisk", "AMD"].map((c) => (
-                <li key={c} className="rounded-full border border-white/25 bg-white/10 px-3 py-1 text-[0.82rem] font-semibold">{c}</li>
+                <li key={c} className="rounded-full border border-[#dcd8fb] bg-white px-3 py-1 text-[0.82rem] font-semibold">{c}</li>
               ))}
             </ul>
             <Link href="/demo" className="btn-pill btn-gold mt-6 self-start">
@@ -293,10 +293,10 @@ export default function Home() {
                 <table className="w-full min-w-[520px] text-[0.92rem]">
                   <caption className="sr-only">Comparison of MasterVLSI with typical VLSI training institutes</caption>
                   <thead>
-                    <tr className="bg-navy text-white text-left">
+                    <tr className="bg-[#f1efff] text-[#1b2124] text-left">
                       <th scope="col" className="px-4 py-3 font-semibold">What you get</th>
-                      <th scope="col" className="px-4 py-3 font-semibold text-gold">MasterVLSI</th>
-                      <th scope="col" className="px-4 py-3 font-semibold text-white/75">Typical institutes</th>
+                      <th scope="col" className="px-4 py-3 font-semibold text-volt-deep">MasterVLSI</th>
+                      <th scope="col" className="px-4 py-3 font-semibold text-[#5f6570]">Typical institutes</th>
                     </tr>
                   </thead>
                   <tbody>

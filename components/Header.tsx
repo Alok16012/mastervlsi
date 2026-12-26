@@ -8,7 +8,7 @@ import { nav, site } from "@/lib/data";
 
 function Ico({ d }: { d: string }) {
   return (
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="text-gold shrink-0">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="text-volt shrink-0">
       <path d={d} />
     </svg>
   );
@@ -38,30 +38,30 @@ export default function Header({ courseMenu = [], courseCount = 0 }: { courseMen
   const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/"));
 
   return (
-    <header className="site-header sticky top-0 z-50 text-white">
+    <header className="site-header sticky top-0 z-50 text-[#1b2124]">
       {/* Utility bar */}
-      <div className="hidden lg:block bg-navy-2 border-b border-white/10">
-        <div className="wrap flex items-center justify-center h-10 text-[0.84rem] text-white/85">
-          <ul className="flex items-center divide-x divide-white/25">
+      <div className="hidden lg:block bg-[#f5f4ff] border-b border-edge">
+        <div className="wrap flex items-center justify-center h-10 text-[0.84rem] text-[#5f6570]">
+          <ul className="flex items-center divide-x divide-edge-2">
             <li className="flex items-center gap-2 px-5"><Ico d={icons.pin} />Udayanagar, Bangalore</li>
             <li className="flex items-center gap-2 px-5"><Ico d={icons.clock} />{site.hours}</li>
             <li className="px-5">
-              <a href={site.phoneHref} className="flex items-center gap-2 hover:text-gold transition-colors"><Ico d={icons.phone} />{site.phone}</a>
+              <a href={site.phoneHref} className="flex items-center gap-2 hover:text-volt transition-colors"><Ico d={icons.phone} />{site.phone}</a>
             </li>
             <li className="px-5">
-              <a href={`mailto:${site.email}`} className="flex items-center gap-2 hover:text-gold transition-colors"><Ico d={icons.mail} />{site.email}</a>
+              <a href={`mailto:${site.email}`} className="flex items-center gap-2 hover:text-volt transition-colors"><Ico d={icons.mail} />{site.email}</a>
             </li>
             <li className="px-5">
-              <a href={site.community} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-gold transition-colors"><Ico d={icons.chat} />WhatsApp community ↗</a>
+              <a href={site.community} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-volt transition-colors"><Ico d={icons.chat} />WhatsApp community ↗</a>
             </li>
           </ul>
         </div>
       </div>
 
-      <div className="bg-navy/95 backdrop-blur-md border-b border-white/10">
+      <div className="bg-white/95 backdrop-blur-md border-b border-edge shadow-[0_4px_18px_rgba(10,26,58,0.05)]">
         <div className="wrap flex items-center justify-between h-[76px]">
           <Link href="/" aria-label="MasterVLSI home" onClick={() => setOpen(false)} className="shrink-0 mr-4">
-            <Logo onDark height={46} />
+            <Logo height={46} />
           </Link>
 
           <nav aria-label="Primary" className="hidden xl:flex items-center gap-6 whitespace-nowrap mx-4">
@@ -71,8 +71,8 @@ export default function Header({ courseMenu = [], courseCount = 0 }: { courseMen
                 href={item.href}
                 aria-current={isActive(item.href) ? "page" : undefined}
                 aria-haspopup={item.href === "/courses" && courseMenu.length ? "true" : undefined}
-                className={`relative block py-7 text-[0.98rem] font-medium transition-colors hover:text-gold ${
-                  isActive(item.href) ? "text-gold" : "text-white/90"
+                className={`relative block py-7 text-[0.98rem] font-medium transition-colors hover:text-volt ${
+                  isActive(item.href) ? "text-volt" : "text-[#1b2124]"
                 }`}
               >
                 <span>{item.href === "/" && (
@@ -82,7 +82,7 @@ export default function Header({ courseMenu = [], courseCount = 0 }: { courseMen
                 )}
                 {item.label}</span>
                 {item.href === "/courses" && courseMenu.length > 0 && <span aria-hidden="true" className="ml-1 text-[0.7rem]">▾</span>}
-                {isActive(item.href) && <span className="absolute left-0 right-0 bottom-0 h-[3px] rounded-t bg-gold" />}
+                {isActive(item.href) && <span className="absolute left-0 right-0 bottom-0 h-[3px] rounded-t bg-volt" />}
               </Link>
               {item.href === "/courses" && courseMenu.length > 0 && (
                 <div className="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition absolute left-1/2 top-full -translate-x-1/2 w-[560px] pt-1 z-50">
@@ -115,16 +115,16 @@ export default function Header({ courseMenu = [], courseCount = 0 }: { courseMen
             </Link>
             <button
               type="button"
-              className="xl:hidden w-11 h-11 grid place-items-center rounded-lg border border-white/25"
+              className="xl:hidden w-11 h-11 grid place-items-center rounded-lg border border-edge-2"
               aria-expanded={open}
               aria-controls="mobile-nav"
               aria-label={open ? "Close menu" : "Open menu"}
               onClick={() => setOpen((v) => !v)}
             >
               <span className="relative block w-5 h-3.5">
-                <span className={`absolute left-0 right-0 h-0.5 bg-white transition-all ${open ? "top-1.5 rotate-45" : "top-0"}`} />
-                <span className={`absolute left-0 right-0 top-1.5 h-0.5 bg-white transition-opacity ${open ? "opacity-0" : ""}`} />
-                <span className={`absolute left-0 right-0 h-0.5 bg-white transition-all ${open ? "top-1.5 -rotate-45" : "top-3"}`} />
+                <span className={`absolute left-0 right-0 h-0.5 bg-[#1b2124] transition-all ${open ? "top-1.5 rotate-45" : "top-0"}`} />
+                <span className={`absolute left-0 right-0 top-1.5 h-0.5 bg-[#1b2124] transition-opacity ${open ? "opacity-0" : ""}`} />
+                <span className={`absolute left-0 right-0 h-0.5 bg-[#1b2124] transition-all ${open ? "top-1.5 -rotate-45" : "top-3"}`} />
               </span>
             </button>
           </div>
@@ -132,15 +132,15 @@ export default function Header({ courseMenu = [], courseCount = 0 }: { courseMen
       </div>
 
       {open && (
-        <div id="mobile-nav" className="xl:hidden fixed inset-x-0 top-[77px] bottom-0 bg-navy overflow-y-auto border-t border-white/10">
+        <div id="mobile-nav" className="xl:hidden fixed inset-x-0 top-[77px] bottom-0 bg-white overflow-y-auto border-t border-edge">
           <nav aria-label="Mobile" className="wrap py-6">
             {nav.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className={`flex items-center justify-between py-4 border-b border-white/10 font-semibold text-lg ${
-                  isActive(item.href) ? "text-gold" : "text-white"
+                className={`flex items-center justify-between py-4 border-b border-edge font-semibold text-lg ${
+                  isActive(item.href) ? "text-volt" : "text-[#1b2124]"
                 }`}
               >
                 <span>{item.href === "/" && (
@@ -149,7 +149,7 @@ export default function Header({ courseMenu = [], courseCount = 0 }: { courseMen
                   </svg>
                 )}
                 {item.label}</span>
-                <span className="text-gold">→</span>
+                <span className="text-volt">→</span>
               </Link>
             ))}
             <Link href="/demo" onClick={() => setOpen(false)} className="btn-pill btn-gold w-full mt-8">
