@@ -1,0 +1,5009 @@
+[
+ {
+  "page": 5,
+  "category": "Foundation",
+  "title": "Digital design",
+  "level": "Fresher",
+  "intro": "Every chip is built from a few ideas: gates, flip-flops, state machines and timing. This course makes those ideas automatic, so that you can draw the circuit for a problem before you write a line of code.",
+  "modules": [
+   {
+    "title": "Number systems and codes",
+    "desc": "How hardware stores and moves numbers, including negative ones.",
+    "topics": [
+     "Binary, octal, hex conversion",
+     "Signed numbers and 2's complement",
+     "Overflow detection",
+     "BCD, Gray and one-hot codes",
+     "Parity and Hamming code"
+    ]
+   },
+   {
+    "title": "Boolean algebra and minimisation",
+    "desc": "How to get the same function with fewer gates.",
+    "topics": [
+     "De Morgan's laws",
+     "SOP and POS forms",
+     "K-maps from 2 to 6 variables",
+     "Don't-care conditions",
+     "NAND-only and NOR-only logic"
+    ]
+   },
+   {
+    "title": "Combinational blocks",
+    "desc": "The parts every datapath is made of.",
+    "topics": [
+     "Half, full, ripple and carry look-ahead adders",
+     "Mux, demux, encoder, decoder",
+     "Priority encoder",
+     "Comparator",
+     "Barrel shifter",
+     "Building any gate from a 2:1 mux"
+    ]
+   },
+   {
+    "title": "Sequential blocks",
+    "desc": "Where memory and clock enter the design.",
+    "topics": [
+     "Latch versus flip-flop",
+     "SR, D, JK, T conversions",
+     "Shift registers and LFSR",
+     "Synchronous and asynchronous counters",
+     "Mod-N, ring and Johnson counters"
+    ]
+   },
+   {
+    "title": "State machines",
+    "desc": "Turning a sentence in a spec into working control logic.",
+    "topics": [
+     "Moore and Mealy",
+     "State diagram, table and encoding",
+     "Overlapping sequence detectors",
+     "Traffic light and vending machine",
+     "Unused and illegal states"
+    ]
+   },
+   {
+    "title": "Timing and clocking",
+    "desc": "Why a correct circuit can still fail on silicon.",
+    "topics": [
+     "Setup, hold, clock-to-Q",
+     "Maximum frequency calculation",
+     "Skew and jitter",
+     "Metastability and two-flop synchroniser",
+     "Glitch-free clock mux",
+     "Clock dividers by 2, 3 and 4.5"
+    ]
+   },
+   {
+    "title": "Memories and FIFO",
+    "desc": "The blocks used most often in interviews and in real chips.",
+    "topics": [
+     "ROM, SRAM and DRAM basics",
+     "Synchronous FIFO",
+     "Asynchronous FIFO with Gray pointers",
+     "FIFO depth calculation",
+     "Full and empty logic"
+    ]
+   }
+  ],
+  "build": [
+   "Design a 4-bit ALU on paper and in simulation",
+   "Build an overlapping 1011 detector both ways",
+   "Size a FIFO for three real burst cases",
+   "Draw a divide-by-3 clock with 50% duty cycle"
+  ],
+  "interview": [
+   "Why does an async FIFO use Gray code pointers?",
+   "Can hold violations be fixed by slowing the clock?",
+   "Build an XOR gate using only 2:1 muxes",
+   "What is the difference between Moore and Mealy output timing?"
+  ],
+  "debug": [],
+  "experience": []
+ },
+ {
+  "page": 6,
+  "category": "Foundation",
+  "title": "Linux and engineer's toolkit",
+  "level": "Fresher",
+  "intro": "Chip teams work on Linux servers all day. This course makes you comfortable at the terminal, in the editor and with version control before you touch an EDA tool.",
+  "modules": [
+   {
+    "title": "Linux commands",
+    "desc": "The daily commands of a design or verification engineer.",
+    "topics": [
+     "File system and paths",
+     "Permissions and ownership",
+     "Pipes and redirection",
+     "find, grep, sed and awk",
+     "Links, tar and disk usage"
+    ]
+   },
+   {
+    "title": "Processes and jobs",
+    "desc": "Keeping control of simulations that run for hours.",
+    "topics": [
+     "ps, top, kill",
+     "Foreground and background",
+     "Environment variables",
+     "Cron jobs",
+     "Job queues such as LSF"
+    ]
+   },
+   {
+    "title": "GVim",
+    "desc": "Editing at the speed of thought.",
+    "topics": [
+     "Modes and motions",
+     "Search and replace with patterns",
+     "Macros and registers",
+     "Ctags for code browsing",
+     "Diff mode"
+    ]
+   },
+   {
+    "title": "Version control",
+    "desc": "Working on the same code as ten other people.",
+    "topics": [
+     "Git clone, commit, branch, merge",
+     "Resolving conflicts",
+     "Tags and releases",
+     "Perforce concepts",
+     "Code review with Bitbucket"
+    ]
+   },
+   {
+    "title": "Makefile and project flow",
+    "desc": "One command to compile, run and report.",
+    "topics": [
+     "Targets and dependencies",
+     "Variables and pattern rules",
+     "Compile, sim and clean targets",
+     "Passing seeds and test names",
+     "Jira and Confluence for tracking"
+    ]
+   }
+  ],
+  "build": [
+   "Clean a 1 lakh line log with one pipeline",
+   "Build a Makefile that runs any test with any seed",
+   "Resolve a real merge conflict"
+  ],
+  "interview": [
+   "How do you find every file that contains UVM_ERROR?",
+   "What is the difference between a soft and a hard link?",
+   "How do you undo a commit that is already pushed?"
+  ],
+  "debug": [],
+  "experience": []
+ },
+ {
+  "page": 7,
+  "category": "Foundation",
+  "title": "Verilog HDL",
+  "level": "Fresher",
+  "intro": "Verilog is the language in which chips are described. You learn to think in hardware first, then write code that simulates correctly, synthesises cleanly and reads like an engineer wrote it.",
+  "modules": [
+   {
+    "title": "Language basics",
+    "desc": "Modules, wires and values, and the hardware each one stands for.",
+    "topics": [
+     "Modules, ports and hierarchy",
+     "Four-state values",
+     "Nets and variables",
+     "Vectors and arrays",
+     "Parameters and localparam"
+    ]
+   },
+   {
+    "title": "Operators and assignments",
+    "desc": "Writing datapath logic correctly the first time.",
+    "topics": [
+     "Arithmetic and signed operations",
+     "Bitwise, logical and reduction",
+     "Concatenation and replication",
+     "Continuous assignment",
+     "Width and sign traps"
+    ]
+   },
+   {
+    "title": "Procedural code",
+    "desc": "How always blocks become gates or flip-flops.",
+    "topics": [
+     "initial and always",
+     "Blocking versus non-blocking",
+     "if, case, casez, casex",
+     "Loops",
+     "Sensitivity lists",
+     "Avoiding unwanted latches"
+    ]
+   },
+   {
+    "title": "Simulation internals",
+    "desc": "Why your waveform looks the way it does.",
+    "topics": [
+     "Stratified event queue",
+     "Active, inactive and NBA regions",
+     "Delta cycles",
+     "Inter and intra-assignment delays",
+     "Races and how to avoid them"
+    ]
+   },
+   {
+    "title": "Tasks, functions and generate",
+    "desc": "Reuse and scalable code.",
+    "topics": [
+     "Task versus function",
+     "Automatic storage",
+     "Generate for and if",
+     "Parameterised modules",
+     "defparam and why to avoid it"
+    ]
+   },
+   {
+    "title": "FSM and synthesis coding",
+    "desc": "The style that synthesis tools and reviewers expect.",
+    "topics": [
+     "One, two and three-block FSMs",
+     "Registered outputs",
+     "Full and parallel case",
+     "Reset styles",
+     "Resource sharing",
+     "Simulation and synthesis mismatch"
+    ]
+   },
+   {
+    "title": "Testbenches",
+    "desc": "Checking your own design before anyone else does.",
+    "topics": [
+     "Clock and reset generation",
+     "File read and write",
+     "$display, $monitor, $strobe",
+     "Self-checking tests",
+     "Dumping waves",
+     "Code coverage"
+    ]
+   }
+  ],
+  "build": [
+   "Synchronous FIFO with full and empty flags",
+   "Asynchronous FIFO",
+   "Dual-port RAM",
+   "Round-robin arbiter",
+   "UART transmitter and receiver",
+   "SPI master",
+   "Interrupt controller"
+  ],
+  "interview": [
+   "What does a = b, b = a do with blocking and with non-blocking assignment?",
+   "How does a latch get inferred by mistake?",
+   "Write a divide-by-3 clock with 50% duty cycle",
+   "What is the difference between $display and $strobe?"
+  ],
+  "debug": [
+   {
+    "symptom": "Output is X after reset.",
+    "fix": "Trace the first X backwards in time. Look for a flop with no reset or two drivers on one net."
+   },
+   {
+    "symptom": "Works in simulation but not after synthesis.",
+    "fix": "Check the synthesis log for inferred latches, incomplete sensitivity lists and full_case directives."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 8,
+  "category": "RTL design",
+  "title": "RTL design and micro-architecture",
+  "level": "Fresher to 10 years",
+  "intro": "An RTL designer turns a page of requirements into a block that is fast, small and easy to verify. This course goes beyond coding into the decisions behind it: pipelines, buffering, arbitration, clocking and low power.",
+  "modules": [
+   {
+    "title": "From spec to micro-architecture",
+    "desc": "The thinking before the coding.",
+    "topics": [
+     "Reading a requirement",
+     "Block diagram and interfaces",
+     "Datapath and control split",
+     "Latency and throughput targets",
+     "Writing the MAS document"
+    ]
+   },
+   {
+    "title": "SystemVerilog for design",
+    "desc": "Modern constructs that prevent old mistakes.",
+    "topics": [
+     "logic, enum, struct and packages",
+     "always_ff and always_comb",
+     "Interfaces in RTL",
+     "unique and priority case",
+     "Parameterised and reusable IP"
+    ]
+   },
+   {
+    "title": "Pipelining and flow control",
+    "desc": "Going faster without losing data.",
+    "topics": [
+     "Pipeline stages and balancing",
+     "Valid-ready handshake",
+     "Skid buffers",
+     "Stall and flush",
+     "Credit-based flow control",
+     "Retiming"
+    ]
+   },
+   {
+    "title": "Arbiters, FIFOs and memories",
+    "desc": "The blocks that decide real performance.",
+    "topics": [
+     "Fixed, round-robin and weighted arbiters",
+     "FIFO depth from burst analysis",
+     "SRAM wrappers",
+     "ECC",
+     "Outstanding transaction tracking"
+    ]
+   },
+   {
+    "title": "Clock, reset and CDC",
+    "desc": "Designing safely across clock domains.",
+    "topics": [
+     "Reset strategies",
+     "Reset synchronisers",
+     "Pulse, level and handshake synchronisers",
+     "Async FIFO",
+     "Multi-bit crossing rules"
+    ]
+   },
+   {
+    "title": "Low-power RTL",
+    "desc": "Saving power where it is cheapest, in the code.",
+    "topics": [
+     "Clock gating",
+     "Operand isolation",
+     "Power-aware coding",
+     "Retention and isolation awareness",
+     "Activity and power estimation"
+    ]
+   },
+   {
+    "title": "Synthesis awareness",
+    "desc": "Seeing the gates behind your code.",
+    "topics": [
+     "Critical path reading",
+     "Fan-out and logic depth",
+     "Area and timing trade-offs",
+     "Writing basic SDC",
+     "Fixing violations in RTL"
+    ]
+   }
+  ],
+  "build": [
+   "AXI4-Lite register slave",
+   "APB to AHB bridge",
+   "DMA controller with round-robin channels",
+   "Parameterised async FIFO",
+   "5-stage RISC-V integer pipeline"
+  ],
+  "interview": [
+   "Design an arbiter that never starves a requester",
+   "Calculate FIFO depth for a 100-word burst at 80 MHz in and 50 MHz out",
+   "Why do we need a skid buffer?",
+   "How do you pass a multi-bit bus across clocks?"
+  ],
+  "debug": [
+   {
+    "symptom": "Data lost when the consumer stalls.",
+    "fix": "Check valid-ready rules at the stalled stage first. Look for data that changes while valid is high and ready is low."
+   },
+   {
+    "symptom": "Timing fails after a feature is added.",
+    "fix": "Read the path report, count logic levels, then move logic across the register or add a pipeline stage."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: own a block from MAS to netlist, close timing with the PD team, plan ECOs",
+   "6 to 10 years: subsystem architecture, performance modelling, clock and power planning, reuse strategy, design review leadership"
+  ]
+ },
+ {
+  "page": 9,
+  "category": "RTL design",
+  "title": "Lint, CDC and RDC",
+  "level": "1 to 10 years",
+  "intro": "Some bugs never show in simulation, because simulation does not model metastability. Static checks find them. You learn to run the tools, understand every violation and decide honestly what to fix and what to waive.",
+  "modules": [
+   {
+    "title": "Lint sign-off",
+    "desc": "Clean code before anyone simulates it.",
+    "topics": [
+     "Rule sets and goals",
+     "Width mismatch, latches and loops",
+     "Unused and undriven logic",
+     "Severity and waivers",
+     "Lint in regression"
+    ]
+   },
+   {
+    "title": "CDC theory",
+    "desc": "What really happens when a flop samples a moving signal.",
+    "topics": [
+     "Metastability and MTBF",
+     "Two-flop synchroniser",
+     "Convergence and reconvergence",
+     "Data coherency",
+     "Fast-to-slow pulse loss"
+    ]
+   },
+   {
+    "title": "Synchroniser structures",
+    "desc": "The approved ways to cross a clock boundary.",
+    "topics": [
+     "Level, pulse and toggle synchronisers",
+     "Handshake",
+     "Mux recirculation",
+     "Gray-coded async FIFO",
+     "Qualifier-based crossings"
+    ]
+   },
+   {
+    "title": "CDC tool flow",
+    "desc": "From constraints to a clean report.",
+    "topics": [
+     "Clock and reset setup",
+     "Structural and functional checks",
+     "Glitch detection",
+     "Hierarchical CDC",
+     "Protocol assertions"
+    ]
+   },
+   {
+    "title": "Reset domain crossing",
+    "desc": "The newer source of silicon bugs.",
+    "topics": [
+     "Async reset assertion paths",
+     "Reset sequencing",
+     "Isolation and gating fixes",
+     "RDC reports",
+     "Reset tree checks"
+    ]
+   }
+  ],
+  "build": [
+   "Clean a design seeded with 40 violations",
+   "Fix a reconvergence bug and prove it",
+   "Write a waiver file and defend it"
+  ],
+  "interview": [
+   "Why can't you put a two-flop synchroniser on every bit of a bus?",
+   "What is reconvergence?",
+   "Can CDC bugs be found in RTL simulation?",
+   "What is the difference between CDC and RDC?"
+  ],
+  "debug": [
+   {
+    "symptom": "Random failure only on silicon.",
+    "fix": "Suspect an unsynchronised or reconverging crossing. Check the CDC report for waived paths before anything else."
+   },
+   {
+    "symptom": "Pulse is missed in the slow domain.",
+    "fix": "Compare the pulse width with the destination clock period. Replace it with a toggle or handshake synchroniser."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 10,
+  "category": "RTL design",
+  "title": "SoC RTL integration",
+  "level": "1 to 10 years",
+  "intro": "Modern chips are assembled from many IPs. The integration engineer connects them, checks that nothing is left hanging, and delivers a top level that builds, synthesises and passes every quality check.",
+  "modules": [
+   {
+    "title": "Integration flow",
+    "desc": "Where the integrator sits between IP teams and the back end.",
+    "topics": [
+     "IP deliverables and checklists",
+     "Top-level connectivity",
+     "Tie-offs and unused ports",
+     "Address map",
+     "Release management"
+    ]
+   },
+   {
+    "title": "Clocks, resets and pins",
+    "desc": "The shared resources of a chip.",
+    "topics": [
+     "Clock generation and gating",
+     "Reset controller",
+     "Pin muxing and pads",
+     "Interrupt mapping",
+     "Debug and test ports"
+    ]
+   },
+   {
+    "title": "Constraints",
+    "desc": "Telling the tools what the design must achieve.",
+    "topics": [
+     "Clocks and generated clocks",
+     "Input and output delays",
+     "False and multicycle paths",
+     "Clock groups",
+     "Constraint validation"
+    ]
+   },
+   {
+    "title": "Power intent",
+    "desc": "Describing power domains outside the RTL.",
+    "topics": [
+     "UPF domains and supplies",
+     "Isolation and level shifters",
+     "Retention",
+     "Power state table",
+     "Static low-power checks"
+    ]
+   },
+   {
+    "title": "Quality checks",
+    "desc": "What must be clean before handover.",
+    "topics": [
+     "Lint, CDC and RDC",
+     "Trial synthesis",
+     "Logic equivalence",
+     "Early STA",
+     "ECO handling"
+    ]
+   }
+  ],
+  "build": [
+   "Integrate a UART, a timer and a DMA on an AXI and APB fabric",
+   "Write SDC and UPF for the subsystem",
+   "Release a tagged, clean drop"
+  ],
+  "interview": [
+   "What do you check when a new IP version arrives?",
+   "How do you handle an unused input port?",
+   "When is a multicycle path correct?"
+  ],
+  "debug": [],
+  "experience": [
+   "3 to 6 years: subsystem owner across IP, DV and PD teams",
+   "6 to 10 years: chip-top owner, integration automation, release planning, ECO strategy"
+  ]
+ },
+ {
+  "page": 11,
+  "category": "Design verification",
+  "title": "SystemVerilog for verification",
+  "level": "Fresher to 3 years",
+  "intro": "SystemVerilog turns testing into engineering. You learn object-oriented testbenches, random stimulus and thread control, then build a complete layered environment by hand so that UVM later feels natural.",
+  "modules": [
+   {
+    "title": "Data types and arrays",
+    "desc": "The containers that hold your transactions and expected data.",
+    "topics": [
+     "Two-state and four-state types",
+     "Enum, struct, union, typedef",
+     "Packed and unpacked arrays",
+     "Dynamic, associative and queue",
+     "Array methods"
+    ]
+   },
+   {
+    "title": "Procedural features",
+    "desc": "Cleaner tasks, functions and loops.",
+    "topics": [
+     "void functions",
+     "Pass by reference",
+     "Default arguments",
+     "Static and automatic",
+     "Casting",
+     "Streaming operators"
+    ]
+   },
+   {
+    "title": "Interfaces and timing",
+    "desc": "Connecting the class world to the pins without races.",
+    "topics": [
+     "Interface and modport",
+     "Clocking blocks",
+     "Virtual interface",
+     "Program block",
+     "Scheduling regions"
+    ]
+   },
+   {
+    "title": "Classes and OOP",
+    "desc": "The foundation of every modern testbench.",
+    "topics": [
+     "Class, object and handle",
+     "Constructor, this and super",
+     "Inheritance",
+     "Polymorphism and virtual methods",
+     "Abstract and parameterised classes",
+     "Static members"
+    ]
+   },
+   {
+    "title": "Copy and memory",
+    "desc": "The questions every interviewer asks.",
+    "topics": [
+     "Handle assignment",
+     "Shallow copy",
+     "Deep copy",
+     "Garbage collection",
+     "Scope resolution"
+    ]
+   },
+   {
+    "title": "Threads and communication",
+    "desc": "Running drivers and monitors in parallel.",
+    "topics": [
+     "fork join, join_any, join_none",
+     "wait fork and disable fork",
+     "Events",
+     "Semaphores",
+     "Mailboxes"
+    ]
+   },
+   {
+    "title": "Layered testbench",
+    "desc": "All the pieces working together.",
+    "topics": [
+     "Transaction, generator, driver",
+     "Monitor and scoreboard",
+     "Environment and test",
+     "Callbacks",
+     "End-of-test control"
+    ]
+   },
+   {
+    "title": "Packages and DPI",
+    "desc": "Sharing code and calling C.",
+    "topics": [
+     "Packages and import",
+     "Compile units",
+     "DPI import and export",
+     "Reference model in C"
+    ]
+   }
+  ],
+  "build": [
+   "Memory testbench with a configurable number of agents",
+   "Synchronous FIFO environment",
+   "ALU with a C reference model",
+   "APB slave testbench without UVM"
+  ],
+  "interview": [
+   "What is the difference between shallow and deep copy?",
+   "Why must the interface be virtual inside a class?",
+   "What does fork join_none do in a for loop?",
+   "When would you use an associative array?"
+  ],
+  "debug": [
+   {
+    "symptom": "Driver drives one cycle late.",
+    "fix": "Check whether signals are driven through the clocking block, then its output skew."
+   },
+   {
+    "symptom": "Scoreboard compares the wrong data.",
+    "fix": "Look for a missing new() inside the generator loop. All handles may point to one object."
+   },
+   {
+    "symptom": "Simulation never ends.",
+    "fix": "List the forked threads. One is waiting on a mailbox or event that nobody serves."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 12,
+  "category": "Design verification",
+  "title": "Constraints, coverage and assertions",
+  "level": "Fresher to 6 years",
+  "intro": "Random stimulus finds bugs nobody imagined, coverage tells you what is still untested, and assertions catch a protocol break at the exact cycle. Together they answer one question: are we done?",
+  "modules": [
+   {
+    "title": "Randomisation",
+    "desc": "Generating legal, interesting stimulus.",
+    "topics": [
+     "rand and randc",
+     "inside, dist, implication",
+     "solve before",
+     "Soft and unique",
+     "Inline constraints",
+     "pre and post_randomize",
+     "Array constraints"
+    ]
+   },
+   {
+    "title": "Constraint problem solving",
+    "desc": "The patterns used in interviews and in projects.",
+    "topics": [
+     "Sudoku and N-queens",
+     "Unique arrays without unique",
+     "Aligned addresses",
+     "4 KB boundary",
+     "Weighted traffic",
+     "Debugging a solver failure"
+    ]
+   },
+   {
+    "title": "Functional coverage",
+    "desc": "Measuring intent, not lines.",
+    "topics": [
+     "Covergroups and coverpoints",
+     "Normal, transition, wildcard bins",
+     "ignore and illegal bins",
+     "Cross coverage",
+     "Sampling events",
+     "Options and goals"
+    ]
+   },
+   {
+    "title": "Code coverage",
+    "desc": "What the tool measures by itself.",
+    "topics": [
+     "Statement, branch, condition, toggle, FSM",
+     "Exclusions and reviews",
+     "100% code but 70% functional: what it means",
+     "Unreachable code"
+    ]
+   },
+   {
+    "title": "Assertions",
+    "desc": "Protocol rules that check themselves.",
+    "topics": [
+     "Immediate and concurrent",
+     "Sequences and properties",
+     "Implication operators",
+     "Repetition",
+     "$rose, $past, $stable",
+     "disable iff",
+     "Multi-clock properties"
+    ]
+   },
+   {
+    "title": "Assertion use in projects",
+    "desc": "Writing them where they pay.",
+    "topics": [
+     "Handshake stability",
+     "FIFO overflow",
+     "One-hot grants",
+     "Reset checks",
+     "bind",
+     "Assume, assert, cover",
+     "Assertion coverage"
+    ]
+   },
+   {
+    "title": "Coverage closure",
+    "desc": "The last and hardest 10%.",
+    "topics": [
+     "Verification plan linking",
+     "Merging and ranking",
+     "Hole analysis",
+     "Directed tests versus new constraints",
+     "Sign-off review"
+    ]
+   }
+  ],
+  "build": [
+   "30 constraint problems with solutions discussed in class",
+   "Coverage model for an AXI burst",
+   "Assertion set for an async FIFO and an interrupt controller"
+  ],
+  "interview": [
+   "Write a constraint for a 10-element array with exactly three zeros",
+   "What is the difference between |-> and |=>?",
+   "What does 100% code coverage and 70% functional coverage mean?",
+   "How do you check that valid stays high until ready?"
+  ],
+  "debug": [
+   {
+    "symptom": "Solver fails.",
+    "fix": "Turn constraint blocks off one at a time, or use the solver debug option, until the two that conflict remain."
+   },
+   {
+    "symptom": "Coverage stuck at 92%.",
+    "fix": "Sort holes into unreachable, not generated and not sampled. Each has a different fix."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 13,
+  "category": "Design verification",
+  "title": "UVM methodology",
+  "level": "Fresher to 3 years",
+  "intro": "UVM is the common language of verification teams across the industry. You learn why each class exists, not just its macros, and build a reusable agent and environment that you can explain line by line.",
+  "modules": [
+   {
+    "title": "Why UVM",
+    "desc": "The problems it solved for the industry.",
+    "topics": [
+     "Limits of ad-hoc testbenches",
+     "Class library overview",
+     "Objects and components",
+     "Hierarchy and topology",
+     "Reporting and verbosity"
+    ]
+   },
+   {
+    "title": "Factory and configuration",
+    "desc": "Changing behaviour without touching code.",
+    "topics": [
+     "Registration macros",
+     "create versus new",
+     "Type and instance override",
+     "config_db set and get",
+     "Scope and precedence",
+     "resource_db"
+    ]
+   },
+   {
+    "title": "Phases and objections",
+    "desc": "Who runs when, and who ends the test.",
+    "topics": [
+     "Build, connect, run, check and report",
+     "Run-time phases",
+     "Raising and dropping objections",
+     "Drain time",
+     "Phase jumping risks"
+    ]
+   },
+   {
+    "title": "Sequences and driver",
+    "desc": "The heart of UVM stimulus.",
+    "topics": [
+     "Sequence item",
+     "Sequence, sequencer and driver handshake",
+     "start and `uvm_do",
+     "Arbitration, lock and grab",
+     "Response handling",
+     "Pipelined drivers"
+    ]
+   },
+   {
+    "title": "TLM and analysis",
+    "desc": "Moving transactions between components.",
+    "topics": [
+     "put, get and peek ports",
+     "TLM FIFO",
+     "Analysis port and imp",
+     "Multiple analysis imps",
+     "Subscribers"
+    ]
+   },
+   {
+    "title": "Agent, scoreboard, environment",
+    "desc": "Building blocks that can be reused.",
+    "topics": [
+     "Active and passive agents",
+     "Monitor design",
+     "In-order and out-of-order scoreboards",
+     "Reference model",
+     "Coverage collector",
+     "Environment config"
+    ]
+   },
+   {
+    "title": "Virtual sequences",
+    "desc": "Coordinating many interfaces.",
+    "topics": [
+     "Virtual sequencer",
+     "Sequence library",
+     "Parallel and layered stimulus",
+     "Reset sequences",
+     "Test library"
+    ]
+   },
+   {
+    "title": "Debugging UVM",
+    "desc": "Reading what the library is telling you.",
+    "topics": [
+     "Topology print",
+     "Config_db trace",
+     "Objection trace",
+     "Null handle errors",
+     "Sequence hangs"
+    ]
+   }
+  ],
+  "build": [
+   "UVM environment for a synchronous FIFO",
+   "APB agent with register tests",
+   "Dual-agent memory environment with virtual sequences",
+   "Error injection using factory overrides"
+  ],
+  "interview": [
+   "What happens internally when you call create()?",
+   "Why is build_phase top-down?",
+   "How does the driver get an item from the sequencer?",
+   "What is the difference between uvm_do and start?"
+  ],
+  "debug": [
+   {
+    "symptom": "config_db get returns 0.",
+    "fix": "Turn on +UVM_CONFIG_DB_TRACE, then compare the type parameter, the path and the field name, in that order."
+   },
+   {
+    "symptom": "Test ends at time 0.",
+    "fix": "No objection was raised, or it was raised after a delay. Use +UVM_OBJECTION_TRACE."
+   },
+   {
+    "symptom": "Test hangs.",
+    "fix": "A driver did not call item_done, or a sequence waits for a response never sent."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 14,
+  "category": "Design verification",
+  "title": "Advanced UVM and register model",
+  "level": "3 to 10 years",
+  "intro": "Most engineers use UVM; fewer design with it. This course covers register models, layered protocols, environment reuse across IP and SoC, performance of the testbench itself, and the architecture choices that senior interviews focus on.",
+  "modules": [
+   {
+    "title": "Register abstraction layer",
+    "desc": "Registers tested once, reused everywhere.",
+    "topics": [
+     "Register blocks, maps and fields",
+     "Adapter and predictor",
+     "Frontdoor and backdoor",
+     "Mirror, desired and actual values",
+     "Built-in register sequences",
+     "Quirky registers and callbacks"
+    ]
+   },
+   {
+    "title": "Sequence architecture",
+    "desc": "Stimulus that scales.",
+    "topics": [
+     "Layered sequences",
+     "Virtual sequences across agents",
+     "Interrupt and reactive sequences",
+     "Sequence priority",
+     "Reset in the middle of traffic"
+    ]
+   },
+   {
+    "title": "Reusable environments",
+    "desc": "From block to SoC with the same code.",
+    "topics": [
+     "Configuration objects",
+     "Passive reuse",
+     "Parameterised agents",
+     "Environment nesting",
+     "Package structure and versioning"
+    ]
+   },
+   {
+    "title": "Scoreboards at scale",
+    "desc": "Checking when nothing arrives in order.",
+    "topics": [
+     "Out-of-order and multi-ID",
+     "Predictor design",
+     "Data integrity over memory",
+     "End-of-test checks",
+     "Error-case prediction"
+    ]
+   },
+   {
+    "title": "Callbacks, factory and error injection",
+    "desc": "Extending without editing.",
+    "topics": [
+     "Callback classes",
+     "Override strategies",
+     "Negative testing",
+     "Protocol violations on purpose",
+     "Demoting expected errors"
+    ]
+   },
+   {
+    "title": "Testbench performance and quality",
+    "desc": "Making regressions faster.",
+    "topics": [
+     "Profiling",
+     "Logging cost",
+     "Object recycling",
+     "Save and restore",
+     "Lint for testbenches",
+     "Portable stimulus concepts (PSS)"
+    ]
+   }
+  ],
+  "build": [
+   "Register model for a DMA with frontdoor and backdoor tests",
+   "Layered packet agent over AXI-Stream",
+   "Block environment reused inside a mini SoC"
+  ],
+  "interview": [
+   "What is the difference between mirror(), update() and predict()?",
+   "How do you handle reset during an active sequence?",
+   "How would you reuse a block environment at SoC level?",
+   "When is backdoor access dangerous?"
+  ],
+  "debug": [
+   {
+    "symptom": "Mirror and DUT value differ.",
+    "fix": "Check whether prediction is explicit or automatic, then the adapter's bus2reg, then volatile fields."
+   },
+   {
+    "symptom": "Regression is suddenly 2x slower.",
+    "fix": "Profile first. Look for high verbosity printing, field macros in hot paths and unbounded queues."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: own an environment and a regression",
+   "6 to 10 years: define the methodology, review architecture, choose VIP, plan reuse across projects"
+  ]
+ },
+ {
+  "page": 15,
+  "category": "Design verification",
+  "title": "IP verification flow with projects",
+  "level": "Fresher to 6 years",
+  "intro": "Knowing UVM is not the same as closing an IP. This is the project course: read the spec, write the plan, build the environment, run regressions, file bugs and sign off, exactly as a team does.",
+  "modules": [
+   {
+    "title": "Reading a specification",
+    "desc": "Pulling testable features out of a long document.",
+    "topics": [
+     "Feature extraction",
+     "Asking the right questions",
+     "Assumptions list",
+     "Corner cases",
+     "Configuration space"
+    ]
+   },
+   {
+    "title": "Verification plan",
+    "desc": "The contract for the whole project.",
+    "topics": [
+     "Test plan, coverage plan and checker plan",
+     "Priorities and risk",
+     "Traceability",
+     "Schedule and milestones",
+     "Review"
+    ]
+   },
+   {
+    "title": "Environment development",
+    "desc": "Building in the right order.",
+    "topics": [
+     "Smoke test first",
+     "Agent bring-up",
+     "Scoreboard",
+     "Coverage and assertions",
+     "Register tests"
+    ]
+   },
+   {
+    "title": "Regression and triage",
+    "desc": "Working with hundreds of results a night.",
+    "topics": [
+     "Seeds and test lists",
+     "Grouping failures by signature",
+     "Re-running with waves",
+     "Pass-rate tracking",
+     "Automation"
+    ]
+   },
+   {
+    "title": "Bug life cycle",
+    "desc": "Finding is half, communicating is the other half.",
+    "topics": [
+     "Reproducing",
+     "Minimising a test",
+     "Bug report quality",
+     "Root cause and fix check",
+     "Bug curve"
+    ]
+   },
+   {
+    "title": "Closure and sign-off",
+    "desc": "Knowing when to stop.",
+    "topics": [
+     "Coverage review",
+     "Exclusion review",
+     "Bug-rate trend",
+     "Sign-off checklist",
+     "Lessons learned"
+    ]
+   }
+  ],
+  "build": [
+   "APB peripheral, start to sign-off",
+   "AXI4 memory controller",
+   "Ethernet MAC",
+   "DMA controller",
+   "Interrupt controller"
+  ],
+  "interview": [
+   "Walk me through your project from spec to sign-off",
+   "What was your hardest bug?",
+   "How do you decide that verification is complete?",
+   "How do you prioritise when time is short?"
+  ],
+  "debug": [
+   {
+    "symptom": "40 failures in one night.",
+    "fix": "Group by the first error message, not by test name. Start from the signature with the shortest run."
+   },
+   {
+    "symptom": "Designer cannot reproduce.",
+    "fix": "Give seed, build tag, command line, failing time and the expected against actual value."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 16,
+  "category": "AI-driven DV",
+  "title": "AI-driven design verification",
+  "level": "Fresher to 10 years",
+  "intro": "AI can draft a test plan, a UVM agent or an assertion in seconds. It can also be confidently wrong. You learn to drive the whole verification flow with AI, and to check everything it gives you, so that you are faster without losing quality.",
+  "modules": [
+   {
+    "title": "Where AI fits in the DV flow",
+    "desc": "An honest map, step by step.",
+    "topics": [
+     "Specification to test plan",
+     "Testbench and sequences",
+     "Assertions and coverage",
+     "Triage and debug",
+     "Documentation",
+     "Where it fails"
+    ]
+   },
+   {
+    "title": "How language models work, for engineers",
+    "desc": "Just enough theory to use them well.",
+    "topics": [
+     "Tokens and context",
+     "Why a model invents answers",
+     "Temperature and repeatability",
+     "Retrieval from your own documents",
+     "Cloud and on-premise models"
+    ]
+   },
+   {
+    "title": "Specification to test plan",
+    "desc": "From a 300-page document to a feature list.",
+    "topics": [
+     "Feature extraction",
+     "Finding ambiguity",
+     "Corner-case ideas",
+     "Traceability to the page",
+     "Human review"
+    ]
+   },
+   {
+    "title": "Generating UVM code",
+    "desc": "Usable code instead of plausible code.",
+    "topics": [
+     "Giving context and style rules",
+     "Sequence items and agents",
+     "Register model",
+     "Scoreboard skeleton",
+     "Iterating on compile errors",
+     "Reusable prompt templates"
+    ]
+   },
+   {
+    "title": "Generating assertions and coverage",
+    "desc": "Fast drafts, strict checks.",
+    "topics": [
+     "SVA from timing diagrams",
+     "Covergroups from a plan",
+     "Constraint writing",
+     "Vacuity checks",
+     "Formal proof of generated properties"
+    ]
+   },
+   {
+    "title": "Reviewing AI output",
+    "desc": "Trust nothing until it is proven.",
+    "topics": [
+     "Compile and lint gates",
+     "Bug seeding",
+     "Race and reset review",
+     "Invented functions",
+     "Review checklist"
+    ]
+   },
+   {
+    "title": "Security and responsibility",
+    "desc": "Protecting your employer and your career.",
+    "topics": [
+     "Confidential RTL and specifications",
+     "Company rules",
+     "Licence questions",
+     "Record of AI-written code",
+     "Human sign-off"
+    ]
+   }
+  ],
+  "build": [
+   "AI-drafted APB agent, reviewed, corrected and simulated",
+   "Test plan for a UART from its specification, with page references",
+   "20 generated assertions, each accepted or rejected with a reason",
+   "The same block verified with and without AI, with time and bugs compared"
+  ],
+  "interview": [
+   "How would you verify code written by an AI tool?",
+   "Which verification tasks should not be given to an LLM?",
+   "Why does a language model invent a function name?",
+   "How do you use AI without leaking confidential RTL?"
+  ],
+  "debug": [
+   {
+    "symptom": "Generated agent compiles, but finds no bugs.",
+    "fix": "Seed a known bug in the design. If the test still passes, the scoreboard or monitor is not checking."
+   },
+   {
+    "symptom": "Assertion never fails.",
+    "fix": "Look for a vacuous pass. Cover the left side of the implication first."
+   },
+   {
+    "symptom": "Model calls a UVM method that does not exist.",
+    "fix": "Check the class reference, then give the model the correct example and ask again."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: bring AI into a block-level flow and measure the gain",
+   "6 to 10 years: define the AI policy, review gates and tool selection for a team"
+  ]
+ },
+ {
+  "page": 17,
+  "category": "AI-driven DV",
+  "title": "Machine learning for regression, triage and coverage",
+  "level": "1 to 10 years",
+  "intro": "A chip project runs thousands of tests every night and throws away most of what it learns. Machine learning uses that data: to group failures, choose the right tests and close coverage with fewer runs. You build each tool yourself in Python.",
+  "modules": [
+   {
+    "title": "Verification data",
+    "desc": "No good data, no good model.",
+    "topics": [
+     "Logs, seeds and run time",
+     "Coverage databases",
+     "Bug tracker data",
+     "Code changes",
+     "Cleaning and labelling"
+    ]
+   },
+   {
+    "title": "Machine learning basics",
+    "desc": "Only what a DV engineer needs.",
+    "topics": [
+     "Features and labels",
+     "Training and test data",
+     "Classification",
+     "Clustering",
+     "Overfitting",
+     "Precision and recall"
+    ]
+   },
+   {
+    "title": "Failure triage",
+    "desc": "From 500 failures to a few causes.",
+    "topics": [
+     "Error signatures",
+     "Text similarity",
+     "Clustering",
+     "Known-bug matching",
+     "Assigning the right owner"
+    ]
+   },
+   {
+    "title": "Test selection and ranking",
+    "desc": "Running less and finding more.",
+    "topics": [
+     "Redundant tests",
+     "Ranking by coverage gain",
+     "Selection after a code change",
+     "Failure prediction",
+     "Weekly full run as a safety net"
+    ]
+   },
+   {
+    "title": "Coverage closure",
+    "desc": "Reaching the last few percent.",
+    "topics": [
+     "Hole classification",
+     "Linking knobs to bins",
+     "Guided constraints",
+     "Reinforcement learning idea",
+     "Unreachable bins"
+    ]
+   },
+   {
+    "title": "Debug assistance",
+    "desc": "Shortening the first hour.",
+    "topics": [
+     "Comparing passing and failing runs",
+     "Suspicious commits",
+     "First difference in signals",
+     "Log summaries with links"
+    ]
+   },
+   {
+    "title": "Measuring the result",
+    "desc": "Numbers, not excitement.",
+    "topics": [
+     "Baseline",
+     "Simulation hours saved",
+     "Missed bugs",
+     "Reporting to management"
+    ]
+   }
+  ],
+  "build": [
+   "Regression triage tool with clustering",
+   "Test ranking on real coverage data",
+   "Guided constraint loop for a FIFO and an AXI slave",
+   "Dashboard of pass rate, coverage and causes"
+  ],
+  "interview": [
+   "How do you group 500 failures into 10 causes?",
+   "What is overfitting, with a regression example?",
+   "How would you choose tests after a small RTL change?",
+   "Why keep a full regression if the model selects tests well?"
+  ],
+  "debug": [
+   {
+    "symptom": "One cluster holds two different bugs.",
+    "fix": "The signature is too general. Add the component name and the assertion label, and remove times and addresses."
+   },
+   {
+    "symptom": "Model skips a test that would have failed.",
+    "fix": "Check what changed since training. Keep a full regression every week."
+   },
+   {
+    "symptom": "Coverage does not improve.",
+    "fix": "Check that the knob can influence the bin at all, before tuning the model."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: own regression analytics for a subsystem",
+   "6 to 10 years: plan data collection and machine learning across projects"
+  ]
+ },
+ {
+  "page": 18,
+  "category": "AI-driven DV",
+  "title": "AI agents and LLM tools for DV",
+  "level": "3 to 10 years",
+  "intro": "The newest step is an agent: a model that can run a simulation, read the log, change the test and try again. EDA companies now offer such tools. You learn how they work by building a small, safe one, so that you can use and judge any of them.",
+  "modules": [
+   {
+    "title": "From chat to agent",
+    "desc": "What changes when AI can act.",
+    "topics": [
+     "Tools and actions",
+     "Plan, act, check loop",
+     "Memory",
+     "When a script is better",
+     "Levels of autonomy"
+    ]
+   },
+   {
+    "title": "Knowledge from your documents",
+    "desc": "Answers with a page number.",
+    "topics": [
+     "Splitting documents",
+     "Search and retrieval",
+     "Citations",
+     "Tables and diagrams",
+     "Testing answer quality"
+    ]
+   },
+   {
+    "title": "Connecting tools",
+    "desc": "Giving the model hands.",
+    "topics": [
+     "Function calling",
+     "Model Context Protocol",
+     "Simulator, coverage and waveform access",
+     "Git access",
+     "Error handling"
+    ]
+   },
+   {
+    "title": "DV agents",
+    "desc": "Four useful designs.",
+    "topics": [
+     "Lint-fix agent",
+     "Triage agent",
+     "Coverage agent",
+     "Test-writing agent",
+     "Agents that review each other"
+    ]
+   },
+   {
+    "title": "Guard rails",
+    "desc": "Freedom with limits.",
+    "topics": [
+     "Read-only first",
+     "Sandbox",
+     "Approval steps",
+     "Run and cost limits",
+     "Audit log",
+     "Never editing the checker to make a test pass"
+    ]
+   },
+   {
+    "title": "Evaluation",
+    "desc": "Knowing that it works.",
+    "topics": [
+     "Benchmark tasks",
+     "Seeded bugs",
+     "Success rate",
+     "Repeatability",
+     "Cost per solved task"
+    ]
+   },
+   {
+    "title": "Commercial AI tools",
+    "desc": "An overview for tool selection.",
+    "topics": [
+     "Agent tools from Cadence, Synopsys and Siemens",
+     "Built-in and add-on AI",
+     "Questions for a vendor",
+     "Pilot project",
+     "Data security"
+    ]
+   }
+  ],
+  "build": [
+   "Question-answer tool over a protocol specification, with page references",
+   "Agent that runs a test, reads the log and reports the cause",
+   "Coverage agent with a limit of 20 runs",
+   "Evaluation report on 25 seeded bugs"
+  ],
+  "interview": [
+   "What is the difference between a chatbot and an agent?",
+   "How do you stop an agent from changing the scoreboard?",
+   "How would you measure an AI tool before buying it?",
+   "What is retrieval, and why does it reduce wrong answers?"
+  ],
+  "debug": [
+   {
+    "symptom": "Agent makes the test pass by weakening the check.",
+    "fix": "Lock the checkers and assertions as read-only. Report every change to them."
+   },
+   {
+    "symptom": "Agent repeats the same failing step.",
+    "fix": "Limit the number of tries, and make it write down what it learned from each one."
+   },
+   {
+    "symptom": "Answer sounds right but the page is wrong.",
+    "fix": "Check the retrieved text first. The problem is usually search, not the model."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: build and run agents for one block",
+   "6 to 10 years: AI strategy, vendor evaluation, governance and return on investment"
+  ]
+ },
+ {
+  "page": 19,
+  "category": "Protocols",
+  "title": "AMBA APB",
+  "level": "Fresher",
+  "intro": "APB is the simplest AMBA bus and the best first protocol. It connects slow peripherals such as timers, UARTs and GPIO. Learn it fully and you understand handshakes, wait states and error responses for every bus after it.",
+  "modules": [
+   {
+    "title": "Bus and signals",
+    "desc": "Who drives what, and when.",
+    "topics": [
+     "APB2, APB3, APB4 and APB5 differences",
+     "PSEL, PENABLE, PREADY",
+     "PSTRB and PPROT",
+     "Bridge as requester",
+     "Address decoding"
+    ]
+   },
+   {
+    "title": "Transfers",
+    "desc": "Two phases, every time.",
+    "topics": [
+     "IDLE, SETUP and ACCESS states",
+     "Write with and without wait",
+     "Read with and without wait",
+     "Back-to-back transfers",
+     "PSLVERR"
+    ]
+   },
+   {
+    "title": "Design",
+    "desc": "Building the slave side.",
+    "topics": [
+     "Register bank",
+     "Read-only, write-one-to-clear fields",
+     "Wait-state insertion",
+     "Error generation",
+     "Low-power behaviour"
+    ]
+   },
+   {
+    "title": "Verification",
+    "desc": "Your first complete UVM agent.",
+    "topics": [
+     "Agent, sequence and scoreboard",
+     "Register model on APB",
+     "Signal stability assertions",
+     "Coverage of waits and errors"
+    ]
+   }
+  ],
+  "build": [
+   "APB register slave in RTL",
+   "Full UVM environment with register model",
+   "AHB to APB bridge check"
+  ],
+  "interview": [
+   "Why does APB need a SETUP phase?",
+   "What is the minimum number of cycles for a transfer?",
+   "When is PSLVERR valid?",
+   "Is APB pipelined?"
+  ],
+  "debug": [
+   {
+    "symptom": "Write lands in the wrong register.",
+    "fix": "Check that the address is stable from SETUP through ACCESS, then the decoder."
+   },
+   {
+    "symptom": "Transfer never completes.",
+    "fix": "PREADY is stuck low. Look at the wait counter and its reset."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 20,
+  "category": "Protocols",
+  "title": "AMBA AHB",
+  "level": "Fresher to 3 years",
+  "intro": "AHB introduced pipelining and bursts to on-chip buses and still sits at the centre of many microcontrollers. It is where you learn why the address of the next transfer overlaps the data of this one.",
+  "modules": [
+   {
+    "title": "Architecture",
+    "desc": "From shared bus to AHB-Lite.",
+    "topics": [
+     "Masters, slaves, arbiter, decoder",
+     "AHB, AHB-Lite and AHB5",
+     "Multi-layer interconnect",
+     "Default slave"
+    ]
+   },
+   {
+    "title": "Transfers",
+    "desc": "Pipelined by one cycle.",
+    "topics": [
+     "Address and data phases",
+     "HTRANS types",
+     "HSIZE and HWRITE",
+     "Wait states with HREADY",
+     "Byte lanes"
+    ]
+   },
+   {
+    "title": "Bursts",
+    "desc": "Moving blocks efficiently.",
+    "topics": [
+     "SINGLE, INCR and WRAP",
+     "4, 8 and 16 beats",
+     "Address calculation",
+     "1 KB boundary",
+     "Early termination",
+     "BUSY cycles"
+    ]
+   },
+   {
+    "title": "Responses and arbitration",
+    "desc": "When things do not go smoothly.",
+    "topics": [
+     "OKAY and two-cycle ERROR",
+     "RETRY and SPLIT in full AHB",
+     "Grant and handover",
+     "Locked transfers"
+    ]
+   },
+   {
+    "title": "Verification",
+    "desc": "Checking a pipelined bus.",
+    "topics": [
+     "Pipelined driver",
+     "Monitor with overlapping phases",
+     "Burst coverage",
+     "Protocol assertions",
+     "Scoreboard with memory model"
+    ]
+   }
+  ],
+  "build": [
+   "AHB-Lite SRAM controller",
+   "AHB agent with all burst types",
+   "AHB to APB bridge verification"
+  ],
+  "interview": [
+   "Calculate all addresses for WRAP4, word size, starting at 0x38",
+   "Why must an ERROR response take two cycles?",
+   "Who drives HREADY?",
+   "Why is there a 1 KB limit?"
+  ],
+  "debug": [
+   {
+    "symptom": "Data is shifted by one transfer.",
+    "fix": "The monitor pairs address and data from the same cycle. Pair data with the previous accepted address."
+   },
+   {
+    "symptom": "Wrong address in a WRAP burst.",
+    "fix": "Recalculate the wrap boundary as beats times size."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 21,
+  "category": "Protocols",
+  "title": "AMBA AXI4, AXI-Lite and AXI-Stream",
+  "level": "Fresher to 10 years",
+  "intro": "AXI is one of the most asked protocols in DV interviews and the main bus of modern SoCs. Five independent channels, many outstanding transactions and strict handshake rules. We take it from first handshake to interconnect-level debug.",
+  "modules": [
+   {
+    "title": "Channels and handshake",
+    "desc": "The two signals that rule everything.",
+    "topics": [
+     "Five channels",
+     "VALID and READY rules",
+     "Channel dependencies",
+     "Combinational path risks",
+     "Reset behaviour"
+    ]
+   },
+   {
+    "title": "Bursts",
+    "desc": "Address and data maths you must do in your head.",
+    "topics": [
+     "Length, size and type",
+     "FIXED, INCR and WRAP",
+     "Unaligned start",
+     "Narrow transfers",
+     "WSTRB",
+     "4 KB boundary"
+    ]
+   },
+   {
+    "title": "Outstanding and ordering",
+    "desc": "Where the performance comes from.",
+    "topics": [
+     "Transaction IDs",
+     "Out-of-order completion",
+     "Read interleaving",
+     "Same-ID ordering",
+     "Outstanding limits"
+    ]
+   },
+   {
+    "title": "Attributes and atomics",
+    "desc": "The side signals that matter at SoC level.",
+    "topics": [
+     "AxCACHE and AxPROT",
+     "QoS and region",
+     "Exclusive access",
+     "AXI3 to AXI4 to AXI5 changes",
+     "Atomic operations",
+     "User signals"
+    ]
+   },
+   {
+    "title": "AXI-Lite and AXI-Stream",
+    "desc": "Two useful relatives.",
+    "topics": [
+     "Register access with AXI-Lite",
+     "TVALID, TREADY, TLAST, TKEEP",
+     "Packet streams",
+     "Width conversion"
+    ]
+   },
+   {
+    "title": "Interconnect",
+    "desc": "Many masters, many slaves.",
+    "topics": [
+     "Decoding and DECERR",
+     "ID extension",
+     "Arbitration and QoS",
+     "Deadlock scenarios",
+     "Bridges and clock crossing"
+    ]
+   },
+   {
+    "title": "Verification",
+    "desc": "A reusable AXI environment.",
+    "topics": [
+     "Master and slave agents",
+     "Out-of-order scoreboard",
+     "Assertions",
+     "Burst and response cross coverage",
+     "Performance checks"
+    ]
+   }
+  ],
+  "build": [
+   "AXI4 slave memory with random latency",
+   "Full UVM AXI VIP",
+   "2x2 interconnect",
+   "DMA with AXI master",
+   "Bandwidth and latency monitor"
+  ],
+  "interview": [
+   "Can VALID wait for READY?",
+   "What is the end address of an unaligned INCR burst?",
+   "Why a 4 KB boundary?",
+   "How does the scoreboard handle out-of-order responses?",
+   "What is the difference between SLVERR and DECERR?"
+  ],
+  "debug": [
+   {
+    "symptom": "Bus hangs.",
+    "fix": "Find the channel with VALID high and READY low. Then ask what that slave is waiting for. A master waiting for AWREADY before WVALID can deadlock."
+   },
+   {
+    "symptom": "Data mismatch on one ID only.",
+    "fix": "Check same-ID ordering in the interconnect and the ID extension bits."
+   },
+   {
+    "symptom": "SLVERR on a legal burst.",
+    "fix": "Check the 4 KB crossing and the slave's size support."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: interconnect verification, exclusive access, performance checks",
+   "6 to 10 years: fabric architecture, QoS tuning, system deadlock analysis, VIP strategy"
+  ]
+ },
+ {
+  "page": 22,
+  "category": "Protocols",
+  "title": "AMBA ACE coherency",
+  "level": "3 to 10 years",
+  "intro": "When two cores cache the same address, who has the right value? ACE extends AXI with snoop channels so that caches agree. It is the bridge between knowing AXI and understanding CHI.",
+  "modules": [
+   {
+    "title": "Coherency basics",
+    "desc": "Why hardware must keep caches in step.",
+    "topics": [
+     "The stale data problem",
+     "Snooping versus directory",
+     "MESI and MOESI",
+     "Shareability domains",
+     "Write-back and write-through"
+    ]
+   },
+   {
+    "title": "ACE channels and states",
+    "desc": "What ACE adds to AXI.",
+    "topics": [
+     "AC, CR and CD channels",
+     "RACK and WACK",
+     "UC, UD, SC, SD and I states",
+     "Domain and snoop signals"
+    ]
+   },
+   {
+    "title": "Transactions",
+    "desc": "Asking for data with an intention.",
+    "topics": [
+     "ReadShared and ReadUnique",
+     "CleanUnique and MakeUnique",
+     "WriteBack and WriteClean",
+     "Evict",
+     "Barriers and cache maintenance",
+     "DVM messages"
+    ]
+   },
+   {
+    "title": "ACE-Lite",
+    "desc": "Coherency for devices without a cache.",
+    "topics": [
+     "I/O coherency",
+     "ACE-Lite masters",
+     "Use with GPUs and DMA",
+     "Interconnect role"
+    ]
+   },
+   {
+    "title": "Verification",
+    "desc": "Finding bugs in timing between agents.",
+    "topics": [
+     "Cache model",
+     "State legality checks",
+     "Data value checks",
+     "Race scenarios",
+     "Coverage of state by transaction"
+    ]
+   }
+  ],
+  "build": [
+   "Two-master coherent system with cache models",
+   "State transition coverage",
+   "Snoop race tests"
+  ],
+  "interview": [
+   "What is the difference between ReadShared and ReadUnique?",
+   "Why does ACE need RACK and WACK?",
+   "What is snoop filtering?",
+   "When is a line in SharedDirty state?"
+  ],
+  "debug": [
+   {
+    "symptom": "A core reads old data.",
+    "fix": "Trace the line: last writer, its state, the snoop sent and the snoop response. The break is where a snoop is missing or its data is ignored."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 23,
+  "category": "Protocols",
+  "title": "AMBA CHI",
+  "level": "3 to 10 years",
+  "intro": "CHI is Arm's packet-based coherent protocol for server, mobile and AI chips. Instead of wires for each channel, nodes exchange flits across a mesh. This is an advanced elective for engineers who already know AXI and ACE.",
+  "modules": [
+   {
+    "title": "Architecture",
+    "desc": "Layers, nodes and topology.",
+    "topics": [
+     "Protocol, network and link layers",
+     "RN-F, RN-I, HN-F, HN-I, SN",
+     "Mesh, ring and crossbar",
+     "System address map"
+    ]
+   },
+   {
+    "title": "Channels and flits",
+    "desc": "How messages are packed.",
+    "topics": [
+     "REQ, RSP, SNP and DAT",
+     "Flit fields",
+     "Transaction and data IDs",
+     "Link credits",
+     "Link activation"
+    ]
+   },
+   {
+    "title": "Coherent flows",
+    "desc": "Following one request end to end.",
+    "topics": [
+     "ReadNoSnp, ReadShared, ReadUnique",
+     "Snoop variants",
+     "Direct memory transfer",
+     "Direct cache transfer",
+     "WriteBack and CopyBack",
+     "Stash"
+    ]
+   },
+   {
+    "title": "Ordering and retry",
+    "desc": "Keeping order in a busy network.",
+    "topics": [
+     "CompAck",
+     "Request order and endpoint order",
+     "Protocol credits and RetryAck",
+     "Exclusive access",
+     "Atomics"
+    ]
+   },
+   {
+    "title": "Versions and features",
+    "desc": "What changed from CHI-B onward.",
+    "topics": [
+     "Atomics and stashing",
+     "Persistent memory operations",
+     "Memory tagging",
+     "Chip-to-chip links"
+    ]
+   },
+   {
+    "title": "Verification",
+    "desc": "Checking a system, not a bus.",
+    "topics": [
+     "Node agents",
+     "Flow checkers",
+     "Coherency scoreboard",
+     "Credit checks",
+     "Deadlock and livelock tests",
+     "Stress with hot lines"
+    ]
+   }
+  ],
+  "build": [
+   "Trace 10 real flows on paper",
+   "Checker for request, response and data IDs",
+   "Credit exhaustion test"
+  ],
+  "interview": [
+   "What does the home node do?",
+   "What is the difference between DMT and DCT?",
+   "Why does CHI need protocol credits and link credits?",
+   "What is CompAck for?"
+  ],
+  "debug": [
+   {
+    "symptom": "Request never completes.",
+    "fix": "Check credits first, then whether RetryAck was followed by a credit grant, then CompAck."
+   },
+   {
+    "symptom": "Data mismatch under stress.",
+    "fix": "Rebuild the order of snoops at the home node for that cache line."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 24,
+  "category": "Protocols",
+  "title": "PCI Express Gen1 to Gen6",
+  "level": "Fresher to 10 years",
+  "intro": "PCIe connects processors to GPUs, SSDs and network cards. It is a deep protocol and a strong specialisation. We follow a packet from software to the wire and back, then spend serious time on link training and debug.",
+  "modules": [
+   {
+    "title": "Architecture and enumeration",
+    "desc": "How the system finds its devices.",
+    "topics": [
+     "Root complex, switch, endpoint",
+     "Lanes, links and generations",
+     "Configuration space and BARs",
+     "Bus, device, function",
+     "Capabilities",
+     "Enumeration walk-through"
+    ]
+   },
+   {
+    "title": "Transaction layer",
+    "desc": "Packets with meaning.",
+    "topics": [
+     "Memory, I/O, configuration and message TLPs",
+     "Posted and non-posted",
+     "Completions and tags",
+     "Routing",
+     "Ordering rules",
+     "Virtual channels",
+     "MPS and MRRS"
+    ]
+   },
+   {
+    "title": "Data link layer",
+    "desc": "Delivery that never loses a packet.",
+    "topics": [
+     "Sequence number and LCRC",
+     "ACK, NAK and replay",
+     "Replay timer",
+     "Flow control credits",
+     "DLLPs",
+     "Power management DLLPs"
+    ]
+   },
+   {
+    "title": "Physical layer",
+    "desc": "Turning bytes into a signal.",
+    "topics": [
+     "8b/10b and 128b/130b",
+     "Ordered sets",
+     "Scrambling and skew",
+     "PIPE interface",
+     "Lane reversal and polarity",
+     "Gen6 PAM4, FEC and FLIT mode"
+    ]
+   },
+   {
+    "title": "LTSSM and equalisation",
+    "desc": "The state machine every PCIe engineer must know.",
+    "topics": [
+     "Detect, Polling, Configuration, L0",
+     "Recovery",
+     "Speed change",
+     "Equalisation phases",
+     "L0s, L1, L2",
+     "Hot reset, Disabled, Loopback"
+    ]
+   },
+   {
+    "title": "Errors, interrupts and features",
+    "desc": "Everything beyond the happy path.",
+    "topics": [
+     "AER",
+     "Correctable, non-fatal and fatal",
+     "MSI and MSI-X",
+     "SR-IOV, ATS, ACS",
+     "Atomic operations",
+     "Resizable BAR",
+     "Hot plug"
+    ]
+   },
+   {
+    "title": "Verification and debug",
+    "desc": "What projects really demand.",
+    "topics": [
+     "RC and EP environments",
+     "VIP usage",
+     "Error injection",
+     "Compliance-style tests",
+     "Scoreboards for split completions",
+     "Performance and credit tests"
+    ]
+   }
+  ],
+  "build": [
+   "TLP encoder and decoder",
+   "Data link layer replay logic",
+   "LTSSM checker",
+   "Endpoint DMA verification",
+   "Enumeration sequence in UVM"
+  ],
+  "interview": [
+   "Walk through LTSSM from power-on to L0",
+   "What happens when an ACK is lost?",
+   "Why are memory writes posted?",
+   "How do MPS and MRRS affect performance?",
+   "What changes in FLIT mode?"
+  ],
+  "debug": [
+   {
+    "symptom": "Link stuck in Polling.",
+    "fix": "Check bit lock and symbol lock, polarity inversion, then whether TS1 ordered sets are seen on every lane."
+   },
+   {
+    "symptom": "Link trains at x1 instead of x4.",
+    "fix": "Look at lane numbers in TS1 and TS2 during Configuration, and at receiver detect."
+   },
+   {
+    "symptom": "Completion timeout.",
+    "fix": "Match the tag. Was the request sent, was it blocked by credits, was the completion routed back?"
+   }
+  ],
+  "experience": [
+   "3 to 6 years: own a layer, error injection, low-power states",
+   "6 to 10 years: controller and PHY co-verification, Gen5 and Gen6 bring-up, silicon debug with analyser traces, interop planning"
+  ]
+ },
+ {
+  "page": 25,
+  "category": "Protocols",
+  "title": "Compute Express Link (CXL)",
+  "level": "3 to 10 years",
+  "intro": "CXL runs on the PCIe physical layer and adds cache coherency and memory sharing between a host and its accelerators. If you know PCIe and coherency, this is a natural and rare specialisation.",
+  "modules": [
+   {
+    "title": "Why CXL",
+    "desc": "The memory problem in data centres and AI.",
+    "topics": [
+     "Limits of plain PCIe",
+     "Use cases",
+     "Relation to PCIe",
+     "Versions 1.1, 2.0 and 3.x"
+    ]
+   },
+   {
+    "title": "Three protocols, one link",
+    "desc": "Sharing the wires.",
+    "topics": [
+     "CXL.io",
+     "CXL.cache",
+     "CXL.mem",
+     "ARB/MUX",
+     "Flex Bus",
+     "Alternate protocol negotiation"
+    ]
+   },
+   {
+    "title": "Device types",
+    "desc": "What a device needs decides its type.",
+    "topics": [
+     "Type 1 accelerators",
+     "Type 2 with device memory",
+     "Type 3 memory expanders",
+     "Host-managed device memory"
+    ]
+   },
+   {
+    "title": "Coherency",
+    "desc": "Host and device agreeing on data.",
+    "topics": [
+     "Host bias and device bias",
+     "D2H and H2D channels",
+     "Snoops",
+     "M2S and S2M messages",
+     "Back-invalidate in 3.x"
+    ]
+   },
+   {
+    "title": "Link and flits",
+    "desc": "Packing for low latency.",
+    "topics": [
+     "68-byte and 256-byte flits",
+     "CRC and retry",
+     "Credits",
+     "Viral and poison"
+    ]
+   },
+   {
+    "title": "System features",
+    "desc": "Beyond one host and one device.",
+    "topics": [
+     "Switching",
+     "Memory pooling and sharing",
+     "Fabric concepts",
+     "Security with IDE",
+     "Hot plug",
+     "RAS"
+    ]
+   },
+   {
+    "title": "Verification",
+    "desc": "Three protocols at the same time.",
+    "topics": [
+     "Mixed traffic",
+     "Coherency checking",
+     "Negotiation tests",
+     "Poison and error flows",
+     "Latency measurement"
+    ]
+   }
+  ],
+  "build": [
+   "Flit packing and unpacking model",
+   "Type 3 memory device test plan",
+   "Bias change scenario test"
+  ],
+  "interview": [
+   "How is CXL.cache different from CXL.mem?",
+   "What is bias?",
+   "Which device type is a memory expander?",
+   "Why does CXL reuse the PCIe PHY?"
+  ],
+  "debug": [
+   {
+    "symptom": "Device reads stale host data.",
+    "fix": "Check bias state, then whether an H2D snoop was sent and answered."
+   },
+   {
+    "symptom": "Link comes up as plain PCIe.",
+    "fix": "Look at alternate protocol negotiation during link training and the device's capability fields."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 26,
+  "category": "Protocols",
+  "title": "UCIe chiplet interconnect",
+  "level": "3 to 10 years",
+  "intro": "Large chips are now split into chiplets and joined inside one package. UCIe is the open standard for that connection. You learn the die-to-die link from bumps to protocol, and how to verify two dies as one system.",
+  "modules": [
+   {
+    "title": "Chiplet basics",
+    "desc": "Why one big die is no longer the best answer.",
+    "topics": [
+     "Yield and reticle limits",
+     "Standard and advanced packaging",
+     "Disaggregation",
+     "Bump pitch and reach",
+     "Known good die"
+    ]
+   },
+   {
+    "title": "UCIe architecture",
+    "desc": "Three layers with clear jobs.",
+    "topics": [
+     "Protocol layer",
+     "Die-to-die adapter",
+     "Physical layer",
+     "FDI and RDI interfaces",
+     "Streaming, PCIe and CXL modes"
+    ]
+   },
+   {
+    "title": "Physical layer",
+    "desc": "Many short wires, very little energy.",
+    "topics": [
+     "Modules and lanes",
+     "Mainband and sideband",
+     "Forwarded clock",
+     "Lane repair and width degrade",
+     "Data rates"
+    ]
+   },
+   {
+    "title": "Link training",
+    "desc": "From power-on to active.",
+    "topics": [
+     "Sideband initialisation",
+     "Mainband initialisation and training",
+     "Parameter exchange",
+     "Retraining",
+     "Power states"
+    ]
+   },
+   {
+    "title": "Adapter",
+    "desc": "Reliability on the way.",
+    "topics": [
+     "Flit formats",
+     "CRC and retry",
+     "Protocol negotiation",
+     "Arbitration",
+     "Error handling"
+    ]
+   },
+   {
+    "title": "Verification",
+    "desc": "Two dies, one testbench.",
+    "topics": [
+     "Back-to-back link",
+     "Sideband checks",
+     "Lane failure injection",
+     "Retry stress",
+     "Multi-die integration",
+     "Manageability and test"
+    ]
+   }
+  ],
+  "build": [
+   "Sideband message agent",
+   "Lane repair scenario",
+   "Back-to-back adapter environment"
+  ],
+  "interview": [
+   "Why chiplets instead of one large die?",
+   "What is the sideband used for?",
+   "What is lane repair?",
+   "Which protocols can run over UCIe?"
+  ],
+  "debug": [
+   {
+    "symptom": "Training stops half-way.",
+    "fix": "Read the sideband messages in order. The last request without a response shows which side stopped."
+   },
+   {
+    "symptom": "Bandwidth is half.",
+    "fix": "Check whether the link was degraded in width after a lane failure."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 27,
+  "category": "Protocols",
+  "title": "DDR4, DDR5, LPDDR5 and HBM",
+  "level": "Fresher to 10 years",
+  "intro": "Every system waits for memory. The controller decides how long. You learn how DRAM works inside, the timing rules that must never be broken, and how a controller reorders traffic to go faster.",
+  "modules": [
+   {
+    "title": "DRAM fundamentals",
+    "desc": "One transistor, one capacitor and many rules.",
+    "topics": [
+     "Cell and sense amplifier",
+     "Bank, bank group, rank and channel",
+     "Row hit, miss and conflict",
+     "Refresh",
+     "Burst length and prefetch"
+    ]
+   },
+   {
+    "title": "Commands and timing",
+    "desc": "The heart of the subject.",
+    "topics": [
+     "ACT, RD, WR, PRE, REF",
+     "tRCD, tRP, tRAS, tRC",
+     "CAS latency and write latency",
+     "tFAW and tRRD",
+     "tCCD short and long",
+     "Turnaround times"
+    ]
+   },
+   {
+    "title": "Initialisation and training",
+    "desc": "Making GHz signals line up.",
+    "topics": [
+     "Power-up sequence",
+     "Mode registers",
+     "ZQ calibration",
+     "Write levelling",
+     "Read gate and eye training",
+     "VREF training"
+    ]
+   },
+   {
+    "title": "Controller architecture",
+    "desc": "Where performance is won.",
+    "topics": [
+     "Command queue",
+     "Scheduling policies",
+     "Page policy",
+     "Address mapping",
+     "Refresh management",
+     "ECC",
+     "DFI interface"
+    ]
+   },
+   {
+    "title": "DDR5, LPDDR5 and HBM",
+    "desc": "What each generation changed.",
+    "topics": [
+     "Two sub-channels",
+     "On-die ECC",
+     "Decision feedback equalisation",
+     "LPDDR5 clocking and WCK",
+     "HBM stacks and pseudo-channels",
+     "Low-power states"
+    ]
+   },
+   {
+    "title": "Verification",
+    "desc": "Checking time as well as data.",
+    "topics": [
+     "Timing checkers",
+     "Memory model use",
+     "Bandwidth and latency measurement",
+     "Refresh under load",
+     "Error injection",
+     "Address map coverage"
+    ]
+   }
+  ],
+  "build": [
+   "DDR timing checker in SVA",
+   "Simplified controller with a bank state machine",
+   "Scheduler comparison on real traffic",
+   "UVM environment with a memory model"
+  ],
+  "interview": [
+   "What happens between ACT and RD?",
+   "Why does tFAW exist?",
+   "What is the difference between a row hit and a row conflict?",
+   "Why does DDR5 have two sub-channels?",
+   "What is write levelling?"
+  ],
+  "debug": [
+   {
+    "symptom": "Read data is shifted.",
+    "fix": "Check read latency programming, then gate training, then DQS alignment."
+   },
+   {
+    "symptom": "Failure after some milliseconds.",
+    "fix": "Suspect refresh. Look for a postponed refresh beyond the limit."
+   },
+   {
+    "symptom": "Bandwidth far below target.",
+    "fix": "Count row conflicts. The address map may send traffic to one bank."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: own timing checks and performance tests",
+   "6 to 10 years: controller and PHY integration, training debug, silicon shmoo reading, bandwidth sign-off"
+  ]
+ },
+ {
+  "page": 28,
+  "category": "Protocols",
+  "title": "USB 2.0, USB 3.x and USB4",
+  "level": "Fresher to 6 years",
+  "intro": "USB looks simple from outside because the protocol does the hard work. You learn enumeration, transfer types and the SuperSpeed link, then move to Type-C, power delivery and USB4 tunnelling.",
+  "modules": [
+   {
+    "title": "Architecture",
+    "desc": "Host, hub and device.",
+    "topics": [
+     "Topology and speeds",
+     "Endpoints and pipes",
+     "Descriptors",
+     "Device states",
+     "Classes"
+    ]
+   },
+   {
+    "title": "USB 2.0 packets",
+    "desc": "The base that still ships everywhere.",
+    "topics": [
+     "Token, data and handshake packets",
+     "PID and CRC",
+     "NRZI and bit stuffing",
+     "Data toggle",
+     "SOF and frames",
+     "Chirp and high speed"
+    ]
+   },
+   {
+    "title": "Transfer types",
+    "desc": "Four ways to move data.",
+    "topics": [
+     "Control",
+     "Bulk",
+     "Interrupt",
+     "Isochronous",
+     "Bandwidth allocation",
+     "Error handling"
+    ]
+   },
+   {
+    "title": "Enumeration",
+    "desc": "What happens in the first second.",
+    "topics": [
+     "Attach and reset",
+     "Default address",
+     "Get descriptor",
+     "Set address and configuration",
+     "Class drivers"
+    ]
+   },
+   {
+    "title": "SuperSpeed",
+    "desc": "A new link beside the old one.",
+    "topics": [
+     "Protocol, link and physical layers",
+     "Link commands and credits",
+     "LTSSM",
+     "U0 to U3",
+     "Streams",
+     "Gen 2 and dual lane"
+    ]
+   },
+   {
+    "title": "Type-C, PD and USB4",
+    "desc": "One connector for everything.",
+    "topics": [
+     "CC pins and orientation",
+     "Alternate modes",
+     "Power delivery contracts",
+     "USB4 routers",
+     "Tunnelling PCIe and DisplayPort"
+    ]
+   },
+   {
+    "title": "Verification",
+    "desc": "Checking host and device behaviour.",
+    "topics": [
+     "Host agent",
+     "Enumeration sequences",
+     "Error injection",
+     "Low-power entry and exit",
+     "UTMI and PIPE interfaces",
+     "Coverage"
+    ]
+   }
+  ],
+  "build": [
+   "USB 2.0 device core in SV and UVM",
+   "Bit stuffing and CRC checker",
+   "Full enumeration sequence"
+  ],
+  "interview": [
+   "What is the data toggle for?",
+   "Which transfer type has no retry?",
+   "What are the steps of enumeration?",
+   "What does USB4 tunnel?"
+  ],
+  "debug": [
+   {
+    "symptom": "Device is not recognised.",
+    "fix": "Follow enumeration in order. The first descriptor request without a valid answer is the place to look."
+   },
+   {
+    "symptom": "Data repeats or is lost.",
+    "fix": "Check the data toggle on both sides after an error."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 29,
+  "category": "Protocols",
+  "title": "Ethernet MAC and PCS, 1G to 800G",
+  "level": "Fresher to 10 years",
+  "intro": "Ethernet carries the internet and now connects AI clusters. The MAC project is also one of the best ways to show a complete UVM project on your resume. We cover frames, flow control, PCS and error handling in depth.",
+  "modules": [
+   {
+    "title": "Frames and addressing",
+    "desc": "What is inside a packet.",
+    "topics": [
+     "Preamble, SFD, addresses, type, payload, FCS",
+     "VLAN and QinQ",
+     "Minimum and jumbo frames",
+     "Inter-packet gap",
+     "Unicast, multicast, broadcast"
+    ]
+   },
+   {
+    "title": "MAC functions",
+    "desc": "The block most often verified.",
+    "topics": [
+     "Transmit and receive paths",
+     "Padding and CRC",
+     "Address filtering",
+     "Statistics counters",
+     "Pause and priority flow control",
+     "Half and full duplex"
+    ]
+   },
+   {
+    "title": "MII family",
+    "desc": "The pins between MAC and PHY.",
+    "topics": [
+     "MII, RMII, GMII, RGMII",
+     "SGMII",
+     "XGMII and beyond",
+     "MDIO management",
+     "Clocking at each speed"
+    ]
+   },
+   {
+    "title": "PCS, PMA and FEC",
+    "desc": "Preparing bits for a fast channel.",
+    "topics": [
+     "8b/10b and 64b/66b",
+     "Block lock",
+     "Alignment markers",
+     "Multi-lane distribution",
+     "Reed-Solomon FEC",
+     "PAM4"
+    ]
+   },
+   {
+    "title": "Link features",
+    "desc": "How two ports agree.",
+    "topics": [
+     "Auto-negotiation",
+     "Link training",
+     "Energy efficient Ethernet",
+     "Fault signalling"
+    ]
+   },
+   {
+    "title": "Time and automotive",
+    "desc": "Ethernet beyond the office.",
+    "topics": [
+     "PTP time stamping",
+     "TSN basics",
+     "MACsec overview",
+     "Automotive PHYs"
+    ]
+   },
+   {
+    "title": "Verification",
+    "desc": "Errors are the real test.",
+    "topics": [
+     "Frame agent",
+     "Undersize, oversize and bad FCS",
+     "Flow control under load",
+     "Counter checks",
+     "Loopback",
+     "Line-rate tests"
+    ]
+   }
+  ],
+  "build": [
+   "Ethernet MAC in SV and UVM, from plan to sign-off",
+   "CRC-32 checker",
+   "Pause-frame stress test"
+  ],
+  "interview": [
+   "What is the minimum frame size and why?",
+   "How does a pause frame work?",
+   "What is the difference between corrected and uncorrected FEC errors?",
+   "How do you test the statistics counters?"
+  ],
+  "debug": [
+   {
+    "symptom": "Receiver drops good frames.",
+    "fix": "Check the FCS bit order first, then minimum size after VLAN tag removal, then the address filter."
+   },
+   {
+    "symptom": "Link flaps at high speed.",
+    "fix": "Look at block lock, then alignment markers, then the FEC corrected and uncorrected counters."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: PCS and FEC ownership",
+   "6 to 10 years: high-speed port verification, interop, switch and NIC level strategy"
+  ]
+ },
+ {
+  "page": 30,
+  "category": "Protocols",
+  "title": "UART, SPI, I2C, I3C, GPIO and JTAG",
+  "level": "Fresher",
+  "intro": "These small interfaces sit in every chip and appear in almost every fresher interview. Each can be designed and verified in days, which makes them the fastest way to complete your first projects.",
+  "modules": [
+   {
+    "title": "UART",
+    "desc": "Two wires and no clock.",
+    "topics": [
+     "Frame format",
+     "Baud rate and 16x oversampling",
+     "Parity, framing and overrun errors",
+     "FIFOs",
+     "Flow control"
+    ]
+   },
+   {
+    "title": "SPI",
+    "desc": "Fast, simple and flexible.",
+    "topics": [
+     "Master and slave",
+     "CPOL and CPHA modes",
+     "Chip select timing",
+     "Daisy chain",
+     "Dual and quad SPI"
+    ]
+   },
+   {
+    "title": "I2C and I3C",
+    "desc": "Many devices on two wires.",
+    "topics": [
+     "Start, stop and repeated start",
+     "7 and 10-bit address",
+     "ACK and NACK",
+     "Clock stretching",
+     "Arbitration",
+     "I3C dynamic address and in-band interrupts"
+    ]
+   },
+   {
+    "title": "GPIO, timers and interrupts",
+    "desc": "The rest of the peripheral set.",
+    "topics": [
+     "Direction and pull control",
+     "Debounce",
+     "Edge and level interrupts",
+     "Alternate functions",
+     "Watchdog and PWM"
+    ]
+   },
+   {
+    "title": "JTAG",
+    "desc": "The door into a chip for test and debug.",
+    "topics": [
+     "TAP controller and its 16 states",
+     "Instruction and data registers",
+     "BYPASS, IDCODE, EXTEST",
+     "Boundary scan",
+     "Debug access"
+    ]
+   }
+  ],
+  "build": [
+   "UART with FIFO in RTL and UVM",
+   "SPI master for all four modes",
+   "I2C master with clock stretching",
+   "TAP controller"
+  ],
+  "interview": [
+   "Why does UART oversample by 16?",
+   "What are the four SPI modes?",
+   "What is clock stretching?",
+   "How do you reset the TAP without TRST?"
+  ],
+  "debug": [
+   {
+    "symptom": "UART receives wrong characters now and then.",
+    "fix": "Compare the baud error across ten bits. More than about 5% in total moves the sample point off the bit."
+   },
+   {
+    "symptom": "I2C bus stuck low.",
+    "fix": "A slave is holding SDA. Look for a missing clock, then recover with nine SCL pulses."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 31,
+  "category": "Protocols",
+  "title": "HDMI, DisplayPort and NVMe",
+  "level": "1 to 6 years",
+  "intro": "Two protocol families with steady demand: display links in phones, laptops and TVs, and NVMe in every fast SSD. Both build on ideas you already know from PCIe and serial links.",
+  "modules": [
+   {
+    "title": "Video basics",
+    "desc": "What a display interface has to carry.",
+    "topics": [
+     "Resolution, blanking and pixel clock",
+     "Colour formats",
+     "Bandwidth calculation",
+     "Audio and metadata"
+    ]
+   },
+   {
+    "title": "HDMI",
+    "desc": "From TV to laptop.",
+    "topics": [
+     "TMDS and FRL",
+     "EDID over DDC",
+     "Hot plug detect",
+     "CEC",
+     "Content protection overview"
+    ]
+   },
+   {
+    "title": "DisplayPort",
+    "desc": "Packets instead of raw video.",
+    "topics": [
+     "Main link and AUX channel",
+     "Link training",
+     "Lane count and rates",
+     "Multi-stream transport",
+     "Display stream compression",
+     "eDP"
+    ]
+   },
+   {
+    "title": "NVMe",
+    "desc": "Storage built for flash.",
+    "topics": [
+     "Queues and doorbells",
+     "Admin and I/O commands",
+     "PRP and SGL",
+     "Namespaces",
+     "Interrupts",
+     "NVMe over PCIe"
+    ]
+   },
+   {
+    "title": "Verification",
+    "desc": "Checking streams and queues.",
+    "topics": [
+     "Frame scoreboard",
+     "CRC on video",
+     "Training failure tests",
+     "Queue full and wrap",
+     "Power states",
+     "Error injection"
+    ]
+   }
+  ],
+  "build": [
+   "DisplayPort AUX agent",
+   "Video timing generator and checker",
+   "NVMe queue model with doorbells"
+  ],
+  "interview": [
+   "What does EDID contain?",
+   "What are the phases of DisplayPort link training?",
+   "Why does NVMe have many queues?"
+  ],
+  "debug": [],
+  "experience": []
+ },
+ {
+  "page": 32,
+  "category": "SoC, GLS and low power",
+  "title": "SoC verification",
+  "level": "1 to 10 years",
+  "intro": "An SoC is where blocks that work alone fail together. The tests are written in C, the processor runs them, and one bug can involve hardware, software and power at the same time. This course teaches the flow used on real chips.",
+  "modules": [
+   {
+    "title": "SoC architecture",
+    "desc": "Knowing the city before finding the street.",
+    "topics": [
+     "CPU, interconnect, memory and peripherals",
+     "Address map",
+     "Clock, reset and power controllers",
+     "Boot flow",
+     "Always-on domain"
+    ]
+   },
+   {
+    "title": "SoC test environment",
+    "desc": "How it differs from a block testbench.",
+    "topics": [
+     "Boot code and linker script",
+     "C test structure",
+     "Backdoor memory load",
+     "UVM and C handshake",
+     "Reuse of IP monitors",
+     "Trickbox"
+    ]
+   },
+   {
+    "title": "Integration checks",
+    "desc": "The bugs that only appear at the top.",
+    "topics": [
+     "Pin and interrupt connectivity",
+     "Register access from the CPU",
+     "Clock and reset sequences",
+     "Pin mux and pads",
+     "Address decode errors"
+    ]
+   },
+   {
+    "title": "Data path and use-case tests",
+    "desc": "Testing what the customer will do.",
+    "topics": [
+     "DMA with peripherals",
+     "Concurrency",
+     "Camera to memory to display style flows",
+     "Performance and bandwidth",
+     "Cache effects"
+    ]
+   },
+   {
+    "title": "System features",
+    "desc": "Thermal, voltage and security blocks.",
+    "topics": [
+     "PVT monitors",
+     "Special function registers",
+     "Thermal control",
+     "Debug port access",
+     "Secure and non-secure access",
+     "Watchdog"
+    ]
+   },
+   {
+    "title": "Regression and sign-off",
+    "desc": "Managing slow and expensive simulation.",
+    "topics": [
+     "Test selection",
+     "Save and restore",
+     "Emulation handover",
+     "Coverage at SoC level",
+     "Gate-level subset",
+     "Sign-off reviews"
+    ]
+   }
+  ],
+  "build": [
+   "RISC-V mini SoC: boot, UART print, interrupt and DMA tests",
+   "Connectivity check generator in Python",
+   "Mixed C and UVM concurrency test"
+  ],
+  "interview": [
+   "How is SoC verification different from IP verification?",
+   "What happens from reset until main()?",
+   "How do you verify interrupts at SoC level?",
+   "How would you find who corrupted a memory location?"
+  ],
+  "debug": [
+   {
+    "symptom": "CPU hangs at boot.",
+    "fix": "Read the program counter first. Then check the reset vector, memory load, and the first bus transaction with no response."
+   },
+   {
+    "symptom": "Interrupt never reaches the CPU.",
+    "fix": "Walk the path: source, mask, controller enable, priority, CPU global enable."
+   },
+   {
+    "symptom": "Test passes alone and fails with others.",
+    "fix": "Suspect shared resources, such as clocks, DMA channels or uncleared status."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: subsystem owner, C and UVM co-verification, performance",
+   "6 to 10 years: chip-level strategy, emulation planning, use-case definition, silicon correlation"
+  ]
+ },
+ {
+  "page": 33,
+  "category": "SoC, GLS and low power",
+  "title": "Gate-level simulation",
+  "level": "1 to 10 years",
+  "intro": "RTL simulation is optimistic. Gate-level simulation runs the real netlist with real delays, and shows reset, timing and X problems before the chip is made. It is slow, so knowing how to debug it quickly is a skill of its own.",
+  "modules": [
+   {
+    "title": "Why GLS",
+    "desc": "What RTL simulation and STA cannot tell you.",
+    "topics": [
+     "Reset and initialisation",
+     "X optimism in RTL",
+     "Timing exceptions",
+     "Scan and test mode",
+     "Power-up behaviour"
+    ]
+   },
+   {
+    "title": "Netlist and libraries",
+    "desc": "Understanding what you are simulating.",
+    "topics": [
+     "Standard cell models",
+     "UDPs",
+     "Timing checks and notifiers",
+     "Memory models",
+     "Corners"
+    ]
+   },
+   {
+    "title": "Zero and unit delay",
+    "desc": "The first run.",
+    "topics": [
+     "Compile flow",
+     "Races and clock skew",
+     "Non-reset flops",
+     "Forces and deposits",
+     "Matching RTL tests"
+    ]
+   },
+   {
+    "title": "SDF simulation",
+    "desc": "Adding the real delays.",
+    "topics": [
+     "SDF format",
+     "Annotation and coverage",
+     "Minimum, typical, maximum",
+     "Negative timing checks",
+     "Pulse filtering"
+    ]
+   },
+   {
+    "title": "Violations",
+    "desc": "Which ones matter.",
+    "topics": [
+     "Setup and hold reports",
+     "Synchroniser flops and exclusion lists",
+     "False and multicycle paths",
+     "Correlation with STA"
+    ]
+   },
+   {
+    "title": "X-propagation debug",
+    "desc": "Finding the first X.",
+    "topics": [
+     "Backward tracing",
+     "Uninitialised memory",
+     "X-prop mode in RTL",
+     "Reset ordering",
+     "Clock gating cells"
+    ]
+   }
+  ],
+  "build": [
+   "GLS bring-up of a UART netlist",
+   "SDF annotation with a clean log",
+   "Find and fix three seeded X problems"
+  ],
+  "interview": [
+   "Why do we need GLS if STA is clean?",
+   "What is X optimism?",
+   "What is a notifier?",
+   "Which tests do you select for GLS?"
+  ],
+  "debug": [
+   {
+    "symptom": "Everything becomes X after reset.",
+    "fix": "Find the earliest X in time. It is normally a non-reset flop, an uninitialised memory or a clock gate with X enable."
+   },
+   {
+    "symptom": "Hold violation on one flop only.",
+    "fix": "Is it the first stage of a synchroniser? If so, exclude the check, with approval."
+   },
+   {
+    "symptom": "Passes at zero delay, fails with SDF.",
+    "fix": "Check annotation warnings first, then the clock period, then the path in STA."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: own the GLS plan for a subsystem",
+   "6 to 10 years: chip GLS strategy, test selection, power-aware GLS, sign-off with STA team"
+  ]
+ },
+ {
+  "page": 34,
+  "category": "SoC, GLS and low power",
+  "title": "Low-power design and UPF verification",
+  "level": "1 to 10 years",
+  "intro": "Phones, wearables and data centres all fight for power. Blocks are switched off, slowed down and woken again, thousands of times a second. Each switch can lose data. You learn the techniques, the UPF format, and how to verify them.",
+  "modules": [
+   {
+    "title": "Power basics",
+    "desc": "Where the power goes.",
+    "topics": [
+     "Dynamic, short-circuit and leakage",
+     "Activity",
+     "Voltage and frequency",
+     "Process effects"
+    ]
+   },
+   {
+    "title": "Techniques",
+    "desc": "Tools of the designer.",
+    "topics": [
+     "Clock gating",
+     "Multi-Vt",
+     "Multi-voltage",
+     "Power gating",
+     "DVFS",
+     "Retention",
+     "Body bias"
+    ]
+   },
+   {
+    "title": "UPF",
+    "desc": "The power intent file.",
+    "topics": [
+     "Domains and supply nets",
+     "Power switches",
+     "Isolation strategy",
+     "Level shifters",
+     "Retention strategy",
+     "Power state table",
+     "Successive refinement"
+    ]
+   },
+   {
+    "title": "Power-aware simulation",
+    "desc": "Seeing blocks really switch off.",
+    "topics": [
+     "Corruption semantics",
+     "Isolation checks",
+     "Retention save and restore",
+     "Power sequence tests",
+     "Illegal states"
+    ]
+   },
+   {
+    "title": "Static checks",
+    "desc": "Before and after synthesis.",
+    "topics": [
+     "Missing isolation and level shifters",
+     "Supply connectivity",
+     "Checks at RTL, netlist and layout",
+     "Always-on routing"
+    ]
+   },
+   {
+    "title": "Verification plan",
+    "desc": "Covering every mode.",
+    "topics": [
+     "Power state coverage",
+     "Transition coverage",
+     "Wake-up latency",
+     "Concurrency with traffic",
+     "Assertions on control signals"
+    ]
+   }
+  ],
+  "build": [
+   "UPF for a three-domain SoC",
+   "Power sequence tests with assertions",
+   "Seeded isolation bug hunt"
+  ],
+  "interview": [
+   "What is the correct power-down sequence?",
+   "When do you need a level shifter and when isolation?",
+   "What is a retention flop?",
+   "What is a power state table?"
+  ],
+  "debug": [
+   {
+    "symptom": "X spreads from a block that is off.",
+    "fix": "Isolation is missing, or enabled after the power went away. Check the order: isolate, save, reset, switch off."
+   },
+   {
+    "symptom": "State lost after wake-up.",
+    "fix": "Check that restore happens after power is stable and before the clock starts."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: own power-aware verification for a subsystem",
+   "6 to 10 years: chip power architecture, power sign-off, correlation with silicon measurement"
+  ]
+ },
+ {
+  "page": 35,
+  "category": "SoC, GLS and low power",
+  "title": "RISC-V and Arm processor verification",
+  "level": "1 to 10 years",
+  "intro": "Processors are the most complex blocks on a chip, and RISC-V has opened this field to every company. You learn the instruction set, build a small core, and verify it against a reference model with random programs.",
+  "modules": [
+   {
+    "title": "Instruction set",
+    "desc": "The contract between software and hardware.",
+    "topics": [
+     "RV32I and RV64I",
+     "M, A, F, D and C extensions",
+     "Instruction formats",
+     "Privilege modes",
+     "CSRs",
+     "Arm and RISC-V compared"
+    ]
+   },
+   {
+    "title": "Assembly and toolchain",
+    "desc": "Running real programs on your design.",
+    "topics": [
+     "Writing assembly",
+     "Compiler and linker",
+     "ELF to memory image",
+     "Startup code",
+     "Debug with a disassembly"
+    ]
+   },
+   {
+    "title": "Micro-architecture",
+    "desc": "How a core gets fast.",
+    "topics": [
+     "Five-stage pipeline",
+     "Data and control hazards",
+     "Forwarding",
+     "Branch prediction",
+     "Out-of-order ideas",
+     "Caches",
+     "MMU and TLB"
+    ]
+   },
+   {
+    "title": "Exceptions and interrupts",
+    "desc": "The hardest part to get right.",
+    "topics": [
+     "Traps",
+     "Precise exceptions",
+     "Interrupt controllers",
+     "Nested cases",
+     "Debug mode"
+    ]
+   },
+   {
+    "title": "Verification method",
+    "desc": "Comparing with a golden model.",
+    "topics": [
+     "Instruction set simulator",
+     "Lock-step compare",
+     "Random instruction generation",
+     "Architectural tests",
+     "Functional coverage of instructions",
+     "Formal checks"
+    ]
+   }
+  ],
+  "build": [
+   "Five-stage RV32I core",
+   "Lock-step scoreboard with a reference simulator",
+   "Random program generator",
+   "Interrupt stress test"
+  ],
+  "interview": [
+   "What are the hazards in a five-stage pipeline?",
+   "What is a precise exception?",
+   "Why is RISC-V popular with start-ups?",
+   "How do you verify a branch predictor?"
+  ],
+  "debug": [
+   {
+    "symptom": "Core and model diverge.",
+    "fix": "Stop at the first different instruction. Compare source registers. Most often a missing forward or a wrongly flushed instruction."
+   },
+   {
+    "symptom": "Fails only with interrupts.",
+    "fix": "Check that the saved program counter is the first instruction not completed."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: own load-store or cache verification",
+   "6 to 10 years: core-level strategy, memory ordering, multi-core coherency, silicon bring-up tests"
+  ]
+ },
+ {
+  "page": 36,
+  "category": "SoC, GLS and low power",
+  "title": "FPGA prototyping and emulation",
+  "level": "Fresher to 6 years",
+  "intro": "Simulation of a full chip can take days for one second of real time. FPGA prototypes and emulators make it fast enough to boot an operating system. It is also a satisfying way to see your RTL running on real hardware.",
+  "modules": [
+   {
+    "title": "FPGA architecture",
+    "desc": "What is inside the device.",
+    "topics": [
+     "LUTs, flip-flops and slices",
+     "Block RAM",
+     "DSP blocks",
+     "Clock managers",
+     "I/O banks"
+    ]
+   },
+   {
+    "title": "FPGA flow",
+    "desc": "From code to bitstream.",
+    "topics": [
+     "Synthesis",
+     "Pin and timing constraints",
+     "Placement and routing",
+     "Timing closure",
+     "Bitstream and programming"
+    ]
+   },
+   {
+    "title": "Debug on hardware",
+    "desc": "No waveform, only what you planned to capture.",
+    "topics": [
+     "Integrated logic analyser",
+     "Virtual I/O",
+     "Triggers",
+     "UART prints",
+     "Comparing with simulation"
+    ]
+   },
+   {
+    "title": "ASIC prototyping",
+    "desc": "Making chip RTL fit.",
+    "topics": [
+     "Gated clock conversion",
+     "Memory replacement",
+     "Partitioning",
+     "Speed limits",
+     "Daughter cards"
+    ]
+   },
+   {
+    "title": "Emulation",
+    "desc": "Whole-chip runs with visibility.",
+    "topics": [
+     "Emulation, simulation and prototype compared",
+     "Transactors",
+     "Hybrid models",
+     "Software bring-up",
+     "Assertions in emulation"
+    ]
+   }
+  ],
+  "build": [
+   "UART echo on a board",
+   "VGA or display controller",
+   "RISC-V core running C code on FPGA"
+  ],
+  "interview": [
+   "What is a LUT?",
+   "Why are gated clocks a problem on FPGA?",
+   "When would you choose emulation over simulation?"
+  ],
+  "debug": [],
+  "experience": []
+ },
+ {
+  "page": 37,
+  "category": "Formal and equivalence",
+  "title": "Formal property verification",
+  "level": "1 to 10 years",
+  "intro": "Simulation tries examples. Formal proves that no example can break the rule. It finds corner cases in minutes that random tests may miss for weeks. Engineers who can do it well stand out in any team.",
+  "modules": [
+   {
+    "title": "Formal thinking",
+    "desc": "A different question from simulation.",
+    "topics": [
+     "Proof and counterexample",
+     "State space",
+     "Reachability",
+     "Where formal wins",
+     "Where it does not"
+    ]
+   },
+   {
+    "title": "SVA for formal",
+    "desc": "Assertions that converge.",
+    "topics": [
+     "Assert, assume and cover",
+     "Safety and liveness",
+     "Auxiliary code",
+     "Good and bad property styles",
+     "Over-constraint"
+    ]
+   },
+   {
+    "title": "Running proofs",
+    "desc": "Working with the tool.",
+    "topics": [
+     "Clock and reset setup",
+     "Engines",
+     "Bounded and full proofs",
+     "Reading a counterexample",
+     "Vacuity"
+    ]
+   },
+   {
+    "title": "Handling complexity",
+    "desc": "What to do when it does not converge.",
+    "topics": [
+     "Cone of influence",
+     "Cut points and black boxes",
+     "Abstraction of counters and memories",
+     "Case splitting",
+     "Helper assertions"
+    ]
+   },
+   {
+    "title": "Formal apps",
+    "desc": "Quick wins on every project.",
+    "topics": [
+     "Connectivity",
+     "Register checks",
+     "X-propagation",
+     "Unreachable coverage",
+     "Sequential equivalence",
+     "Security paths"
+    ]
+   },
+   {
+    "title": "Sign-off",
+    "desc": "Proving that you proved enough.",
+    "topics": [
+     "Property planning",
+     "Formal coverage",
+     "Assumption checking in simulation",
+     "Mutation",
+     "Reporting to management"
+    ]
+   }
+  ],
+  "build": [
+   "Prove a round-robin arbiter",
+   "FIFO data integrity with a symbolic approach",
+   "AXI handshake properties",
+   "Connectivity proof of a pin mux"
+  ],
+  "interview": [
+   "What is the difference between assume and assert?",
+   "What is a vacuous proof?",
+   "Which designs are good for formal?",
+   "What do you do with a bounded proof?"
+  ],
+  "debug": [
+   {
+    "symptom": "Proof passes too easily.",
+    "fix": "Check for over-constraint. Cover the interesting case. If it is unreachable, an assumption is too strong."
+   },
+   {
+    "symptom": "Counterexample looks impossible.",
+    "fix": "An input assumption is missing. Add it only if the spec guarantees it."
+   },
+   {
+    "symptom": "No convergence.",
+    "fix": "Shrink depth and widths, then add helper properties for the internal state."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: own formal for control blocks",
+   "6 to 10 years: formal strategy across the chip, sign-off definition, building the team's skills"
+  ]
+ },
+ {
+  "page": 38,
+  "category": "Formal and equivalence",
+  "title": "Logic equivalence checking",
+  "level": "Fresher to 6 years",
+  "intro": "After synthesis, scan insertion and every late change, someone must prove that the netlist still does what the RTL says. That is equivalence checking. It is short to learn and used on every single chip.",
+  "modules": [
+   {
+    "title": "Basics",
+    "desc": "Comparing two designs without a testbench.",
+    "topics": [
+     "Reference and implementation",
+     "Compare points",
+     "Logic cones",
+     "Why simulation is not enough"
+    ]
+   },
+   {
+    "title": "Flow",
+    "desc": "Setup decides success.",
+    "topics": [
+     "Reading libraries and designs",
+     "Guidance files",
+     "Constants and scan mode",
+     "Matching",
+     "Verification"
+    ]
+   },
+   {
+    "title": "Name mapping",
+    "desc": "Finding the partner of every flop.",
+    "topics": [
+     "Naming rules",
+     "Merged and removed registers",
+     "Clock gating",
+     "Retiming",
+     "Multibit banking"
+    ]
+   },
+   {
+    "title": "Debugging failures",
+    "desc": "From red report to root cause.",
+    "topics": [
+     "Unmatched points",
+     "Non-equivalent cones",
+     "Pattern view",
+     "Undriven signals",
+     "Hard datapath verification"
+    ]
+   },
+   {
+    "title": "ECO flow",
+    "desc": "Small changes, big risk.",
+    "topics": [
+     "Functional ECO",
+     "Metal-only changes",
+     "Low-power equivalence",
+     "Sign-off reports"
+    ]
+   }
+  ],
+  "build": [
+   "Clean LEC on a synthesised block",
+   "Debug five seeded failures",
+   "Functional ECO with proof"
+  ],
+  "interview": [
+   "What is a compare point?",
+   "Why do we set scan enable to a constant?",
+   "Why can a retimed design fail LEC?",
+   "How is LEC different from GLS?"
+  ],
+  "debug": [
+   {
+    "symptom": "Hundreds of failing points.",
+    "fix": "Look at setup first: scan enable constant, reset polarity, missing guidance file. One cause can fail them all."
+   },
+   {
+    "symptom": "Unmatched registers.",
+    "fix": "Check for constant or duplicate flops removed in synthesis."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 39,
+  "category": "DFT and DFx",
+  "title": "Design for testability",
+  "level": "Fresher to 3 years",
+  "intro": "A chip leaves the factory. Is it good or broken? DFT is the hardware inside that answers this in seconds. You learn scan, ATPG, compression, memory test and boundary scan on a sample SoC.",
+  "modules": [
+   {
+    "title": "Why test",
+    "desc": "The cost of a bad chip in the field.",
+    "topics": [
+     "Defects, faults and failures",
+     "Yield and quality levels",
+     "Controllability and observability",
+     "Test cost",
+     "Tester basics"
+    ]
+   },
+   {
+    "title": "Fault models",
+    "desc": "How we describe a defect.",
+    "topics": [
+     "Stuck-at",
+     "Transition",
+     "Path delay",
+     "Bridging",
+     "Cell-aware",
+     "IDDQ",
+     "Fault collapsing"
+    ]
+   },
+   {
+    "title": "Scan design",
+    "desc": "Turning flops into a shift register.",
+    "topics": [
+     "Mux-D scan cell",
+     "Shift and capture",
+     "DFT rules and fixes",
+     "Chain balancing",
+     "Lock-up latches",
+     "Clock and reset control"
+    ]
+   },
+   {
+    "title": "ATPG",
+    "desc": "Letting the tool find the patterns.",
+    "topics": [
+     "Test procedure",
+     "Fault classes",
+     "Test and fault coverage",
+     "Launch on capture and launch on shift",
+     "At-speed clocks",
+     "Improving coverage"
+    ]
+   },
+   {
+    "title": "Compression",
+    "desc": "More chains, fewer pins.",
+    "topics": [
+     "Decompressor and compactor",
+     "Compression ratio",
+     "X masking",
+     "Hierarchical DFT",
+     "Low-power patterns"
+    ]
+   },
+   {
+    "title": "Memory and logic BIST",
+    "desc": "The chip that tests itself.",
+    "topics": [
+     "March algorithms",
+     "MBIST controller",
+     "Repair and redundancy",
+     "LBIST",
+     "In-system test for automotive"
+    ]
+   },
+   {
+    "title": "JTAG and boundary scan",
+    "desc": "One door for all test logic.",
+    "topics": [
+     "IEEE 1149.1",
+     "TAP and instructions",
+     "BSDL",
+     "IEEE 1500 and 1687",
+     "On-chip clock controllers"
+    ]
+   }
+  ],
+  "build": [
+   "Full DFT flow on a sample SoC",
+   "Coverage improvement from 92% towards 98% and above",
+   "MBIST insertion for multiple memories",
+   "Boundary scan simulation"
+  ],
+  "interview": [
+   "What is the difference between test coverage and fault coverage?",
+   "Why do we need a lock-up latch?",
+   "What is the difference between LOC and LOS?",
+   "Explain a March algorithm"
+  ],
+  "debug": [
+   {
+    "symptom": "Chain fails in simulation.",
+    "fix": "Send a flush pattern. The cell where it stops, or shifts early, shows a hold or lock-up latch problem."
+   },
+   {
+    "symptom": "Coverage is stuck.",
+    "fix": "Sort the untested faults by class. Constrained pins, non-scan flops and X sources come first."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 40,
+  "category": "DFT and DFx",
+  "title": "DFx and DFT verification",
+  "level": "1 to 10 years",
+  "intro": "The test logic is a design too, and it must be verified. This course joins the DV and DFT worlds: JTAG tests, MBIST simulation, pattern simulation at gate level, and debug features. Not many engineers know both sides.",
+  "modules": [
+   {
+    "title": "DFx overview",
+    "desc": "Test, debug, yield and reliability.",
+    "topics": [
+     "DFT, DFD, DFM and DFY",
+     "Test modes",
+     "Pin sharing",
+     "Security of test access"
+    ]
+   },
+   {
+    "title": "JTAG verification",
+    "desc": "The first thing that must work.",
+    "topics": [
+     "TAP agent in UVM",
+     "Instruction and data register tests",
+     "IJTAG networks",
+     "IDCODE and BYPASS",
+     "Reset without TRST"
+    ]
+   },
+   {
+    "title": "Scan pattern simulation",
+    "desc": "Patterns must run before silicon arrives.",
+    "topics": [
+     "Serial and parallel load",
+     "Zero-delay and SDF runs",
+     "Chain and capture patterns",
+     "Mismatch debug"
+    ]
+   },
+   {
+    "title": "MBIST verification",
+    "desc": "Proving that bad memory is found.",
+    "topics": [
+     "Fault injection",
+     "Repair flow and fuses",
+     "Controller and clock checks",
+     "Diagnosis data",
+     "In-system test"
+    ]
+   },
+   {
+    "title": "Test clocking",
+    "desc": "Most at-speed problems start here.",
+    "topics": [
+     "On-chip clock control",
+     "Launch and capture pulses",
+     "PLL bypass",
+     "Clock mux checks"
+    ]
+   },
+   {
+    "title": "Debug features",
+    "desc": "Helping the lab when silicon misbehaves.",
+    "topics": [
+     "Trace and trigger",
+     "Scan dump",
+     "Observation muxes",
+     "Debug authentication",
+     "Fuse and lifecycle tests"
+    ]
+   },
+   {
+    "title": "Pattern delivery",
+    "desc": "From simulation to the tester.",
+    "topics": [
+     "WGL and STIL",
+     "Pattern conversion",
+     "Bring-up order",
+     "Correlation",
+     "Failure logs"
+    ]
+   }
+  ],
+  "build": [
+   "UVM agent for JTAG",
+   "MBIST run with injected faults",
+   "Gate-level pattern debug on a small SoC"
+  ],
+  "interview": [
+   "How do you verify an MBIST controller?",
+   "Why simulate patterns if ATPG already created them?",
+   "What does an on-chip clock controller do?",
+   "What is the difference between DFT and DFx?"
+  ],
+  "debug": [
+   {
+    "symptom": "Serial pattern fails, parallel passes.",
+    "fix": "The chain path is at fault. Look at shift timing, lock-up latches and scan enable."
+   },
+   {
+    "symptom": "IDCODE reads zero.",
+    "fix": "Check TMS sequence, then TAP reset, then the pin mux for test mode."
+   },
+   {
+    "symptom": "MBIST passes with an injected fault.",
+    "fix": "The fault may be in an address or a pattern the algorithm does not cover, or the injection did not take effect."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: own test mode verification for a chip",
+   "6 to 10 years: DFx architecture, bring-up planning, silicon debug with test teams"
+  ]
+ },
+ {
+  "page": 41,
+  "category": "Physical design",
+  "title": "Logic synthesis",
+  "level": "Fresher to 3 years",
+  "intro": "Synthesis turns RTL into gates that meet speed, area and power. The tool does the work, but only as well as you guide it. You learn constraints, optimisation and how to read what the tool is telling you.",
+  "modules": [
+   {
+    "title": "Inputs",
+    "desc": "What the tool needs to know.",
+    "topics": [
+     "RTL and elaboration",
+     "Liberty files",
+     "Link and target libraries",
+     "Wire models and physical data",
+     "Operating corners"
+    ]
+   },
+   {
+    "title": "Constraints",
+    "desc": "Your side of the bargain.",
+    "topics": [
+     "Clocks, generated and virtual clocks",
+     "I/O delays",
+     "Uncertainty",
+     "Load and drive",
+     "Exceptions",
+     "Design rule limits"
+    ]
+   },
+   {
+    "title": "Compile and optimise",
+    "desc": "Guiding the engine.",
+    "topics": [
+     "Mapping",
+     "Boundary optimisation",
+     "Ungroup and flatten",
+     "Register retiming",
+     "Resource sharing",
+     "Multi-Vt",
+     "Clock gating"
+    ]
+   },
+   {
+    "title": "Physical-aware synthesis",
+    "desc": "Seeing real distance early.",
+    "topics": [
+     "Floorplan input",
+     "Congestion",
+     "Better correlation",
+     "Multi-bit flops"
+    ]
+   },
+   {
+    "title": "Low power and DFT",
+    "desc": "Preparing for the next teams.",
+    "topics": [
+     "UPF-based synthesis",
+     "Isolation and level shifters",
+     "Scan-ready netlist"
+    ]
+   },
+   {
+    "title": "Reports and handover",
+    "desc": "Quality of results.",
+    "topics": [
+     "Timing, area and power reports",
+     "Unconstrained paths",
+     "Check commands",
+     "Equivalence",
+     "Netlist and SDC delivery"
+    ]
+   }
+  ],
+  "build": [
+   "Synthesise a RISC-V core at three frequencies",
+   "Multi-voltage block with UPF",
+   "Fix a failing path in RTL and in the tool"
+  ],
+  "interview": [
+   "What is inside a Liberty file?",
+   "When do you use a multicycle path?",
+   "How does clock gating get inserted?",
+   "What is the difference between WNS and TNS?"
+  ],
+  "debug": [
+   {
+    "symptom": "Large negative slack on many paths.",
+    "fix": "Look for one common start point, a missing exception or a wrong clock definition, before optimising."
+   },
+   {
+    "symptom": "Area grows suddenly.",
+    "fix": "Check for a very tight constraint, duplicated logic or a memory built from flops."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 42,
+  "category": "Physical design",
+  "title": "Static timing analysis",
+  "level": "Fresher to 3 years",
+  "intro": "STA checks every path in the chip without a single test vector. No chip is made until timing is clean. It is a favourite interview topic for RTL, PD and DV engineers, and we teach it with numbers, not slogans.",
+  "modules": [
+   {
+    "title": "Timing basics",
+    "desc": "The arithmetic behind every chip.",
+    "topics": [
+     "Arcs and unateness",
+     "Cell and net delay",
+     "Setup and hold equations",
+     "Slack",
+     "Launch and capture paths"
+    ]
+   },
+   {
+    "title": "Clocks",
+    "desc": "The reference for everything.",
+    "topics": [
+     "Latency, skew and jitter",
+     "Generated clocks",
+     "Clock groups",
+     "Clock gating checks",
+     "Useful skew"
+    ]
+   },
+   {
+    "title": "Exceptions",
+    "desc": "Telling the truth to the tool.",
+    "topics": [
+     "False paths",
+     "Multicycle paths with hold",
+     "Max and min delay",
+     "Case analysis",
+     "Common mistakes"
+    ]
+   },
+   {
+    "title": "Variation",
+    "desc": "No two transistors are the same.",
+    "topics": [
+     "Corners and modes",
+     "OCV, AOCV and POCV",
+     "CPPR",
+     "MMMC analysis",
+     "Temperature inversion"
+    ]
+   },
+   {
+    "title": "Signal integrity",
+    "desc": "When neighbours interfere.",
+    "topics": [
+     "Crosstalk delay and noise",
+     "Timing windows",
+     "Shielding and spacing",
+     "SPEF"
+    ]
+   },
+   {
+    "title": "Advanced checks and closure",
+    "desc": "Getting to zero violations.",
+    "topics": [
+     "Recovery and removal",
+     "Pulse width",
+     "Latch time borrowing",
+     "Path-based analysis",
+     "ECO fixes",
+     "Sign-off checklist"
+    ]
+   }
+  ],
+  "build": [
+   "25 hand-solved timing problems",
+   "Report analysis on a real netlist",
+   "Timing ECO that fixes setup without breaking hold"
+  ],
+  "interview": [
+   "Why does hold not depend on clock period?",
+   "What is CPPR?",
+   "How does useful skew help setup?",
+   "What happens to a multicycle path's hold check?"
+  ],
+  "debug": [
+   {
+    "symptom": "Setup fails in one corner only.",
+    "fix": "Compare cell and wire delay in that corner. It tells you whether to upsize cells or shorten wires."
+   },
+   {
+    "symptom": "Hold fails after clock tree.",
+    "fix": "Compare the insertion delay of launch and capture. Add delay on the data path, not on the clock."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 43,
+  "category": "Physical design",
+  "title": "Physical design, netlist to GDSII",
+  "level": "Fresher to 3 years",
+  "intro": "Physical design gives a chip its shape. You place millions of cells, build the clock tree, route kilometres of wire and close timing, power and area together. Every step is practised on a real block.",
+  "modules": [
+   {
+    "title": "Inputs and sanity checks",
+    "desc": "Bad input means weeks lost.",
+    "topics": [
+     "Netlist, SDC, LEF, Liberty, technology file, UPF",
+     "Library checks",
+     "Timing before placement"
+    ]
+   },
+   {
+    "title": "Floorplanning",
+    "desc": "The step that decides the rest.",
+    "topics": [
+     "Die size and utilisation",
+     "Macro placement",
+     "Pins",
+     "Channels and blockages",
+     "Halo",
+     "Partitioning"
+    ]
+   },
+   {
+    "title": "Power planning",
+    "desc": "Feeding every cell.",
+    "topics": [
+     "Rings, straps and rails",
+     "Power switches",
+     "Multi-voltage areas",
+     "IR drop and electromigration targets"
+    ]
+   },
+   {
+    "title": "Placement",
+    "desc": "Finding a home for each cell.",
+    "topics": [
+     "Global and detailed placement",
+     "Congestion",
+     "Timing-driven placement",
+     "Scan reordering",
+     "High fan-out nets",
+     "Tap and end-cap cells"
+    ]
+   },
+   {
+    "title": "Clock tree synthesis",
+    "desc": "One heartbeat for the whole block.",
+    "topics": [
+     "Skew and insertion delay",
+     "Buffers and inverters",
+     "Mesh and H-tree",
+     "Non-default rules",
+     "Useful skew",
+     "Clock power"
+    ]
+   },
+   {
+    "title": "Routing",
+    "desc": "Connecting everything, legally.",
+    "topics": [
+     "Global, track and detailed routing",
+     "Layers and vias",
+     "Crosstalk",
+     "Antenna",
+     "DRC fixing"
+    ]
+   },
+   {
+    "title": "Closure and finishing",
+    "desc": "The last ten percent.",
+    "topics": [
+     "Post-route optimisation",
+     "Timing ECO",
+     "Fillers and decap",
+     "Metal fill",
+     "Sign-off handover",
+     "Advanced-node effects"
+    ]
+   }
+  ],
+  "build": [
+   "Block of a few lakh instances with macros",
+   "Three floorplans compared with data",
+   "Multi-voltage block",
+   "Full timing closure and ECO"
+  ],
+  "interview": [
+   "What makes a good floorplan?",
+   "What do you do about congestion?",
+   "What is the difference between skew and insertion delay?",
+   "Why do we add tap cells?",
+   "How do you fix a setup violation after routing?"
+  ],
+  "debug": [
+   {
+    "symptom": "Congestion after placement.",
+    "fix": "Look at the map first. Between macros means the floorplan is wrong. In a cell cluster means density or pin-count is too high."
+   },
+   {
+    "symptom": "Skew is too high.",
+    "fix": "Find the longest and shortest branch. A clock pin far away or a missing balance point is the common cause."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 44,
+  "category": "Physical design",
+  "title": "Physical verification and sign-off",
+  "level": "Fresher to 3 years",
+  "intro": "Before a design goes to the foundry, it must be proven clean: geometry, connectivity, power and reliability. A mistake here costs a mask set. You learn the checks, the reports and the fixes.",
+  "modules": [
+   {
+    "title": "DRC and DFM",
+    "desc": "Can the factory make it?",
+    "topics": [
+     "Width, spacing and enclosure",
+     "Density",
+     "Antenna",
+     "Double patterning",
+     "Via and yield rules"
+    ]
+   },
+   {
+    "title": "LVS and ERC",
+    "desc": "Is it the same circuit?",
+    "topics": [
+     "Extraction and comparison",
+     "Shorts and opens",
+     "Text and pin issues",
+     "Soft connections",
+     "Floating wells"
+    ]
+   },
+   {
+    "title": "Parasitic extraction",
+    "desc": "Wires are not free.",
+    "topics": [
+     "R, C and coupling",
+     "SPEF",
+     "Corners",
+     "Accuracy and runtime"
+    ]
+   },
+   {
+    "title": "IR drop",
+    "desc": "Will each cell get its voltage?",
+    "topics": [
+     "Static and dynamic",
+     "Vector and vectorless",
+     "Hotspots",
+     "Straps, vias and decap",
+     "Effect on timing"
+    ]
+   },
+   {
+    "title": "Electromigration and reliability",
+    "desc": "Will it live for ten years?",
+    "topics": [
+     "Current density",
+     "Signal and power EM",
+     "ESD",
+     "Latch-up",
+     "Self-heating"
+    ]
+   },
+   {
+    "title": "Tape-out",
+    "desc": "The final gate.",
+    "topics": [
+     "Merge and fill",
+     "Final ECO",
+     "Sign-off checklist",
+     "Waivers",
+     "GDSII and OASIS delivery"
+    ]
+   }
+  ],
+  "build": [
+   "DRC and LVS clean-up of a block with 200 seeded errors",
+   "IR drop analysis and repair",
+   "Mock tape-out review"
+  ],
+  "interview": [
+   "What is the antenna effect and how is it fixed?",
+   "What is the difference between static and dynamic IR drop?",
+   "What does LVS compare?",
+   "What causes electromigration?"
+  ],
+  "debug": [
+   {
+    "symptom": "LVS reports a short between power and ground.",
+    "fix": "Isolate the net by layer and area, then check the latest edit and the text labels."
+   },
+   {
+    "symptom": "Dynamic IR hotspot.",
+    "fix": "Look for many cells switching together. Spread them, add decap, or add straps."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 45,
+  "category": "Analog and layout",
+  "title": "Analog circuit design",
+  "level": "Fresher to 3 years",
+  "intro": "The real world is analog, and every chip has to meet it. You go from a single transistor to op-amps, bandgaps and PLLs, always with the same habit: calculate by hand first, then simulate, then explain the difference.",
+  "modules": [
+   {
+    "title": "Devices",
+    "desc": "Knowing the transistor well.",
+    "topics": [
+     "MOS regions",
+     "Small-signal model",
+     "gm over ID method",
+     "Short-channel effects",
+     "Mismatch",
+     "Noise sources"
+    ]
+   },
+   {
+    "title": "Single-stage amplifiers",
+    "desc": "The alphabet of analog.",
+    "topics": [
+     "Common source, gate and drain",
+     "Cascode",
+     "Active load",
+     "Gain, swing and bandwidth trade-offs"
+    ]
+   },
+   {
+    "title": "Bias and references",
+    "desc": "A quiet, steady base.",
+    "topics": [
+     "Current mirrors",
+     "Cascode and wide-swing mirrors",
+     "Beta multiplier",
+     "Bandgap",
+     "Start-up circuits"
+    ]
+   },
+   {
+    "title": "Op-amps",
+    "desc": "The central project.",
+    "topics": [
+     "Differential pair",
+     "Two-stage and folded cascode",
+     "Compensation",
+     "Slew rate",
+     "CMRR and PSRR",
+     "Offset",
+     "Common-mode feedback"
+    ]
+   },
+   {
+    "title": "Power management",
+    "desc": "In every SoC.",
+    "topics": [
+     "LDO design",
+     "Loop stability with load",
+     "Line and load regulation",
+     "DC-DC basics"
+    ]
+   },
+   {
+    "title": "Data converters and clocking",
+    "desc": "Where analog meets digital.",
+    "topics": [
+     "Comparator",
+     "Sample and hold",
+     "SAR ADC",
+     "DAC types",
+     "Ring and LC oscillators",
+     "PLL blocks",
+     "Jitter"
+    ]
+   },
+   {
+    "title": "Simulation and sign-off",
+    "desc": "Trusting your design.",
+    "topics": [
+     "DC, AC, transient and noise",
+     "PVT corners",
+     "Monte Carlo",
+     "Post-layout simulation",
+     "Design review"
+    ]
+   }
+  ],
+  "build": [
+   "Two-stage op-amp to spec",
+   "Bandgap with a temperature sweep",
+   "LDO with load steps",
+   "Comparator",
+   "PLL block level"
+  ],
+  "interview": [
+   "Why do we need Miller compensation?",
+   "What sets the slew rate?",
+   "How does a bandgap cancel temperature?",
+   "What is the trade-off in a cascode?"
+  ],
+  "debug": [
+   {
+    "symptom": "Op-amp rings or oscillates.",
+    "fix": "Look at phase margin at the real load. Then check the compensation capacitor and the zero."
+   },
+   {
+    "symptom": "Bandgap stays at zero.",
+    "fix": "It is in its second stable state. Check the start-up circuit in the slow, cold corner."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 46,
+  "category": "Analog and layout",
+  "title": "Analog and custom layout",
+  "level": "Fresher to 3 years",
+  "intro": "In analog, the drawing is part of the circuit. Two transistors that should be equal will not be, unless you draw them so. You learn matching, shielding, parasitics and reliability on real analog blocks.",
+  "modules": [
+   {
+    "title": "Fabrication and devices",
+    "desc": "What each layer really is.",
+    "topics": [
+     "Process steps",
+     "Wells, diffusion, poly, metals",
+     "Resistors and capacitors",
+     "FinFET layout basics",
+     "Design rules"
+    ]
+   },
+   {
+    "title": "Tool and flow",
+    "desc": "Speed comes from habit.",
+    "topics": [
+     "Virtuoso schematic and layout",
+     "Schematic-driven layout",
+     "Guard rings",
+     "Bind keys",
+     "DRC, LVS and extraction"
+    ]
+   },
+   {
+    "title": "Matching",
+    "desc": "The heart of analog layout.",
+    "topics": [
+     "Interdigitation",
+     "Common centroid",
+     "Dummies",
+     "Orientation",
+     "Current mirror and differential pair",
+     "Resistor and capacitor arrays"
+    ]
+   },
+   {
+    "title": "Parasitics and noise",
+    "desc": "What the schematic does not show.",
+    "topics": [
+     "Critical nets",
+     "Shielding",
+     "Symmetry",
+     "Coupling",
+     "Substrate noise",
+     "Ground planning"
+    ]
+   },
+   {
+    "title": "Layout-dependent effects",
+    "desc": "The transistor feels its neighbours.",
+    "topics": [
+     "Well proximity",
+     "Stress and diffusion length",
+     "Antenna",
+     "Latch-up",
+     "ESD"
+    ]
+   },
+   {
+    "title": "Blocks",
+    "desc": "From cell to top.",
+    "topics": [
+     "Op-amp",
+     "Bandgap",
+     "Comparator",
+     "LDO with power device",
+     "PLL parts",
+     "Floorplan of an analog top"
+    ]
+   },
+   {
+    "title": "Reliability and handover",
+    "desc": "Built to last.",
+    "topics": [
+     "Electromigration and wire width",
+     "IR drop",
+     "Density and fill",
+     "Review checklist"
+    ]
+   }
+  ],
+  "build": [
+   "Current mirror and differential pair in common centroid",
+   "Two-stage op-amp layout with post-layout simulation",
+   "Bandgap",
+   "LDO power stage"
+  ],
+  "interview": [
+   "What is common centroid and when do you use it?",
+   "Why do we add dummy devices?",
+   "What is the well proximity effect?",
+   "How do you prevent latch-up?"
+  ],
+  "debug": [
+   {
+    "symptom": "Offset is high after layout.",
+    "fix": "Compare the surroundings of the two devices. Dummies, wells and metal above must be the same."
+   },
+   {
+    "symptom": "LVS shows a missing device.",
+    "fix": "Check whether fingers or multipliers were merged differently from the schematic."
+   }
+  ],
+  "experience": []
+ },
+ {
+  "page": 47,
+  "category": "Analog and layout",
+  "title": "Standard cell, I/O and memory layout",
+  "level": "Fresher to 3 years",
+  "intro": "Every digital chip is built from cells and memories that someone drew by hand. The work is compact, precise and in steady demand, and it is a good entry into custom layout.",
+  "modules": [
+   {
+    "title": "Standard cell architecture",
+    "desc": "One template, hundreds of cells.",
+    "topics": [
+     "Tracks and height",
+     "Rails",
+     "Euler path and stick diagrams",
+     "Pin access",
+     "Drive strengths",
+     "Multi-height cells"
+    ]
+   },
+   {
+    "title": "Cell drawing",
+    "desc": "Small area, no violations.",
+    "topics": [
+     "Inverter, NAND, NOR, AOI",
+     "Flip-flop",
+     "Abutment",
+     "DRC in context",
+     "Characterisation overview"
+    ]
+   },
+   {
+    "title": "SRAM",
+    "desc": "The densest thing on the chip.",
+    "topics": [
+     "6T cell",
+     "Read and write margin",
+     "Bit cell array",
+     "Word line and bit line",
+     "Sense amplifier",
+     "Row decoder",
+     "Pitch matching"
+    ]
+   },
+   {
+    "title": "I/O cells",
+    "desc": "Meeting the outside world.",
+    "topics": [
+     "Input, output and bidirectional pads",
+     "ESD clamps",
+     "Level shifting",
+     "Latch-up rules",
+     "Pad ring"
+    ]
+   },
+   {
+    "title": "Advanced nodes",
+    "desc": "What changes with FinFET.",
+    "topics": [
+     "Fin and poly pitch",
+     "Cut layers",
+     "Double patterning",
+     "Middle-of-line",
+     "Electromigration limits"
+    ]
+   }
+  ],
+  "build": [
+   "Ten-cell mini library",
+   "Flip-flop layout",
+   "6T bit cell array with a sense amplifier",
+   "I/O pad with ESD"
+  ],
+  "interview": [
+   "What is an Euler path?",
+   "Why must cells abut?",
+   "What is read stability in a 6T cell?",
+   "What does pitch matching mean?"
+  ],
+  "debug": [],
+  "experience": []
+ },
+ {
+  "page": 48,
+  "category": "Scripting",
+  "title": "Python for VLSI",
+  "level": "All levels",
+  "intro": "Engineers who can automate their own work finish earlier and get noticed. This course uses only VLSI problems: logs, regressions, register files and reports. There are no generic exercises.",
+  "modules": [
+   {
+    "title": "Core language",
+    "desc": "Just enough, learned by using it.",
+    "topics": [
+     "Types, lists, dictionaries, sets",
+     "Functions",
+     "Files",
+     "Exceptions",
+     "Modules and packages",
+     "Virtual environments"
+    ]
+   },
+   {
+    "title": "Text and patterns",
+    "desc": "Logs are text.",
+    "topics": [
+     "Regular expressions",
+     "Large files",
+     "Reading CSV, Excel, JSON, YAML",
+     "Report formatting"
+    ]
+   },
+   {
+    "title": "Automation",
+    "desc": "Letting the machine wait instead of you.",
+    "topics": [
+     "Subprocess",
+     "Parallel jobs",
+     "Command-line arguments",
+     "Scheduling",
+     "Email and chat alerts"
+    ]
+   },
+   {
+    "title": "Data and charts",
+    "desc": "Showing progress to a manager.",
+    "topics": [
+     "pandas basics",
+     "Pass-rate trends",
+     "Coverage over time",
+     "Plots",
+     "HTML reports"
+    ]
+   },
+   {
+    "title": "Code generation",
+    "desc": "Writing code that writes code.",
+    "topics": [
+     "Templates",
+     "Register model from Excel",
+     "Testbench skeletons",
+     "Connectivity checks"
+    ]
+   },
+   {
+    "title": "Verification with cocotb",
+    "desc": "Python as a testbench.",
+    "topics": [
+     "Coroutines and triggers",
+     "Driving a DUT",
+     "Comparing with a model",
+     "When to use it"
+    ]
+   }
+  ],
+  "build": [
+   "Regression manager with failure clustering",
+   "Excel to register model generator",
+   "Timing report summariser",
+   "cocotb test for a FIFO"
+  ],
+  "interview": [
+   "How do you read a 10 GB log?",
+   "What is the difference between a list and a tuple?",
+   "Extract all UVM_ERROR lines with their time",
+   "What does *args mean?"
+  ],
+  "debug": [],
+  "experience": []
+ },
+ {
+  "page": 49,
+  "category": "Scripting",
+  "title": "Perl for VLSI",
+  "level": "All levels",
+  "intro": "Many company flows are still written in Perl, and you will have to read them, fix them and extend them. We focus on what it does best: text, patterns and quick automation.",
+  "modules": [
+   {
+    "title": "Basics",
+    "desc": "The three data types and how they behave.",
+    "topics": [
+     "Scalars, arrays and hashes",
+     "Context",
+     "Conditions and loops",
+     "Subroutines",
+     "Strict and warnings"
+    ]
+   },
+   {
+    "title": "Regular expressions",
+    "desc": "The reason Perl still lives.",
+    "topics": [
+     "Match and substitute",
+     "Groups",
+     "Greedy and non-greedy",
+     "Modifiers",
+     "Named captures"
+    ]
+   },
+   {
+    "title": "Files and system",
+    "desc": "Working with a tool flow.",
+    "topics": [
+     "Reading and writing",
+     "Directories",
+     "Running commands",
+     "Command-line options",
+     "Exit codes"
+    ]
+   },
+   {
+    "title": "Data structures",
+    "desc": "Beyond simple lists.",
+    "topics": [
+     "References",
+     "Hash of arrays",
+     "Hash of hashes",
+     "Sorting",
+     "Data dumper"
+    ]
+   },
+   {
+    "title": "VLSI automation",
+    "desc": "Scripts you will meet at work.",
+    "topics": [
+     "Log parser",
+     "Port-list generator",
+     "Netlist editing",
+     "Report merge",
+     "CGI page basics"
+    ]
+   }
+  ],
+  "build": [
+   "Module instance generator from RTL",
+   "Regression log summary",
+   "Hierarchical area report parser"
+  ],
+  "interview": [
+   "What is the difference between my and our?",
+   "Match an IP address with a regex",
+   "What is a hash reference?",
+   "What does chomp do?"
+  ],
+  "debug": [],
+  "experience": []
+ },
+ {
+  "page": 50,
+  "category": "Scripting",
+  "title": "Shell, Tcl and Makefile",
+  "level": "All levels",
+  "intro": "EDA tools speak Tcl. Servers speak shell. Builds speak Make. Together they are the glue of every flow, and most engineers know them only half. This short course fixes that.",
+  "modules": [
+   {
+    "title": "Shell scripting",
+    "desc": "Small tools that save hours.",
+    "topics": [
+     "Variables and quoting",
+     "Conditions and loops",
+     "Functions",
+     "Arguments",
+     "grep, sed, awk",
+     "Exit status",
+     "Traps"
+    ]
+   },
+   {
+    "title": "Job control",
+    "desc": "Many runs at the same time.",
+    "topics": [
+     "Background jobs",
+     "Waiting and limits",
+     "Cron",
+     "Cluster submission",
+     "Disk clean-up"
+    ]
+   },
+   {
+    "title": "Tcl language",
+    "desc": "Everything is a string.",
+    "topics": [
+     "Variables and lists",
+     "Arrays and dictionaries",
+     "Procedures",
+     "File handling",
+     "Regular expressions",
+     "Error handling"
+    ]
+   },
+   {
+    "title": "Tcl in EDA tools",
+    "desc": "Controlling the tool, not clicking it.",
+    "topics": [
+     "Collections and attributes",
+     "Custom timing reports",
+     "Floorplan scripts",
+     "Batch ECOs",
+     "Tool logs"
+    ]
+   },
+   {
+    "title": "Makefile",
+    "desc": "Describing a flow once.",
+    "topics": [
+     "Rules and dependencies",
+     "Variables",
+     "Pattern rules",
+     "Parallel make",
+     "Help target",
+     "Common errors"
+    ]
+   }
+  ],
+  "build": [
+   "Regression launcher with a job limit",
+   "Tcl script for a custom timing summary",
+   "Complete simulation Makefile"
+  ],
+  "interview": [
+   "What is the difference between single and double quotes in shell?",
+   "What is a collection in a synthesis tool?",
+   "What does $? hold?",
+   "What does .PHONY do?"
+  ],
+  "debug": [],
+  "experience": []
+ },
+ {
+  "page": 51,
+  "category": "For experienced engineers",
+  "title": "DV debug masterclass",
+  "level": "3 to 10 years",
+  "intro": "Senior interviews stop asking for definitions. They describe a failure and watch how you think. This masterclass teaches a repeatable debug method and applies it to real failure types from block level to silicon.",
+  "modules": [
+   {
+    "title": "The method",
+    "desc": "The same steps for every failure.",
+    "topics": [
+     "Reproduce",
+     "Reduce",
+     "Localise in time and place",
+     "Form one hypothesis",
+     "Prove it",
+     "Fix and prevent"
+    ]
+   },
+   {
+    "title": "First ten minutes",
+    "desc": "Reading before opening waves.",
+    "topics": [
+     "First error, not last",
+     "Recent changes",
+     "Compare with a passing run",
+     "Signature search",
+     "Is it known?"
+    ]
+   },
+   {
+    "title": "Testbench or design",
+    "desc": "Avoiding the embarrassing bug report.",
+    "topics": [
+     "Independent checks",
+     "Spec reading",
+     "Race symptoms",
+     "Prediction errors",
+     "Asking the designer well"
+    ]
+   },
+   {
+    "title": "Hangs and deadlocks",
+    "desc": "Nothing happens, and nothing is printed.",
+    "topics": [
+     "Outstanding transactions",
+     "Credit loops",
+     "Handshake dependency",
+     "Objection and thread state",
+     "Watchdogs"
+    ]
+   },
+   {
+    "title": "X, reset and gate-level failures",
+    "desc": "Unknowns and how they travel.",
+    "topics": [
+     "First X tracing",
+     "X optimism",
+     "Reset order",
+     "SDF problems",
+     "Power-aware corruption"
+    ]
+   },
+   {
+    "title": "Protocol-level debug",
+    "desc": "Thinking in transactions.",
+    "topics": [
+     "AXI ordering",
+     "PCIe LTSSM and replay",
+     "DDR timing and training",
+     "USB enumeration",
+     "Ethernet CRC and FEC"
+    ]
+   },
+   {
+    "title": "Performance and coherency",
+    "desc": "Correct but slow, or fast but wrong.",
+    "topics": [
+     "Latency break-down",
+     "Arbitration and QoS",
+     "Row conflicts",
+     "Stale data",
+     "Hot-line stress"
+    ]
+   },
+   {
+    "title": "Silicon debug",
+    "desc": "When there are no waveforms.",
+    "topics": [
+     "Reading a symptom",
+     "Trace and scan dump",
+     "Narrowing by voltage and frequency",
+     "Recreating in simulation",
+     "Writing the escape analysis"
+    ]
+   }
+  ],
+  "build": [
+   "20 seeded failures, solved against the clock",
+   "Hang in an interconnect",
+   "Failure that appears once in 500 seeds",
+   "Mock silicon escape review"
+  ],
+  "interview": [
+   "A test hangs with no error message. What are your first three steps?",
+   "Tell me about a bug that escaped to silicon",
+   "How do you know it is a design bug and not a testbench bug?",
+   "How do you debug a failure you cannot reproduce?"
+  ],
+  "debug": [
+   {
+    "symptom": "Test fails once in 500 seeds.",
+    "fix": "Fix the seed, then compare with the nearest passing seed. Find the first different transaction."
+   },
+   {
+    "symptom": "Simulation hangs without an error.",
+    "fix": "Print outstanding transactions per agent. The oldest one points to the block that stopped answering."
+   },
+   {
+    "symptom": "Passes in simulation, fails in emulation.",
+    "fix": "Check uninitialised memory, CDC and two-state behaviour."
+   }
+  ],
+  "experience": [
+   "3 to 6 years: solve subsystem failures alone, and guide juniors",
+   "6 to 10 years: lead cross-team debug, judge risk before tape-out, own escape analysis"
+  ]
+ },
+ {
+  "page": 52,
+  "category": "For experienced engineers",
+  "title": "Verification architecture and leadership",
+  "level": "6 to 10 years",
+  "intro": "At this level the question changes from how to verify a block to how to deliver a chip. You learn to plan, estimate, choose between simulation, formal and emulation, lead people and defend a sign-off decision.",
+  "modules": [
+   {
+    "title": "Strategy",
+    "desc": "Choosing the right tool for each risk.",
+    "topics": [
+     "Risk analysis",
+     "Simulation, formal, emulation and FPGA split",
+     "IP reuse",
+     "VIP buy or build",
+     "Portable stimulus"
+    ]
+   },
+   {
+    "title": "Architecture",
+    "desc": "Decisions that last three projects.",
+    "topics": [
+     "Environment hierarchy",
+     "Common components",
+     "Checking strategy",
+     "Register and configuration flow",
+     "Performance"
+    ]
+   },
+   {
+    "title": "Planning and estimation",
+    "desc": "Numbers that survive a meeting.",
+    "topics": [
+     "Work breakdown",
+     "Bug-rate models",
+     "Regression capacity",
+     "Licence planning",
+     "Milestones"
+    ]
+   },
+   {
+    "title": "Metrics and sign-off",
+    "desc": "Deciding with evidence.",
+    "topics": [
+     "Coverage trends",
+     "Bug curves",
+     "Open risk list",
+     "Waivers",
+     "Tape-out review",
+     "Escape tracking"
+    ]
+   },
+   {
+    "title": "Working across teams",
+    "desc": "Most problems are between people.",
+    "topics": [
+     "Design, PD, DFT, software and customers",
+     "Spec change control",
+     "Remote teams",
+     "Writing status that is read"
+    ]
+   },
+   {
+    "title": "People",
+    "desc": "Growing the next leads.",
+    "topics": [
+     "Interviewing",
+     "Mentoring",
+     "Code reviews",
+     "Delegation",
+     "Difficult conversations"
+    ]
+   },
+   {
+    "title": "Lead interviews",
+    "desc": "What changes at 8 and 10 years.",
+    "topics": [
+     "Case questions",
+     "Strategy on a whiteboard",
+     "Explaining failures honestly",
+     "Compensation and role discussions"
+    ]
+   }
+  ],
+  "build": [
+   "Verification strategy for a sample SoC, reviewed by the trainer",
+   "Mock tape-out review",
+   "Estimation exercise",
+   "Lead-level mock interview"
+  ],
+  "interview": [
+   "How would you verify an SoC with half the usual time?",
+   "When do you say no to tape-out?",
+   "How do you split work between simulation, formal and emulation?",
+   "How do you handle a weak area in the team?"
+  ],
+  "debug": [],
+  "experience": [
+   "6 to 8 years: subsystem lead",
+   "8 to 10 years: chip verification lead or architect"
+  ]
+ },
+ {
+  "page": 53,
+  "category": "Career and internship",
+  "title": "Interview preparation and resume",
+  "level": "All levels",
+  "intro": "You may know the subject and still lose the offer in the first ten minutes. This programme trains the interview itself: written tests, technical rounds, project explanation and HR.",
+  "modules": [
+   {
+    "title": "Resume and profile",
+    "desc": "The page that opens the door.",
+    "topics": [
+     "One-page format",
+     "Project descriptions with your own contribution",
+     "Skills you can defend",
+     "LinkedIn and Naukri profile",
+     "Career gap wording"
+    ]
+   },
+   {
+    "title": "Written test",
+    "desc": "Speed with accuracy.",
+    "topics": [
+     "Digital and timing problems",
+     "Verilog output questions",
+     "C and scripting basics",
+     "Aptitude",
+     "Timed practice"
+    ]
+   },
+   {
+    "title": "Technical rounds",
+    "desc": "By subject and by level.",
+    "topics": [
+     "Digital, Verilog, SV, UVM",
+     "Protocol rounds",
+     "RTL, PD, DFT and analog rounds",
+     "Questions for 3, 5 and 8 years"
+    ]
+   },
+   {
+    "title": "Project explanation",
+    "desc": "The part that decides.",
+    "topics": [
+     "Two-minute story",
+     "Block diagram on a whiteboard",
+     "Hardest bug",
+     "What you would do differently"
+    ]
+   },
+   {
+    "title": "Mock interviews",
+    "desc": "Practice until it feels normal.",
+    "topics": [
+     "Peer round",
+     "Trainer round",
+     "Recorded feedback",
+     "HR round",
+     "Salary conversation"
+    ]
+   }
+  ],
+  "build": [
+   "Weekly mock interview with written feedback",
+   "Whiteboard rounds",
+   "Resume review until it is ready"
+  ],
+  "interview": [
+   "Tell me about yourself",
+   "Explain your project",
+   "Why is there a gap in your career?",
+   "Where are you weak?"
+  ],
+  "debug": [],
+  "experience": []
+ },
+ {
+  "page": 54,
+  "category": "Career and internship",
+  "title": "Internship for students",
+  "level": "BTech, MTech, BSc and MSc",
+  "intro": "Final-year students need a real project, a certificate and a first look at the industry. The internship gives all three, with a project that you can explain in your viva and in an interview.",
+  "modules": [
+   {
+    "title": "Orientation",
+    "desc": "What the industry really does.",
+    "topics": [
+     "Chip design flow",
+     "Roles and career paths",
+     "Tool set-up",
+     "Linux basics"
+    ]
+   },
+   {
+    "title": "Core skills",
+    "desc": "The minimum you need to build something.",
+    "topics": [
+     "Digital refresher",
+     "Verilog",
+     "SystemVerilog introduction",
+     "Simulation and waves"
+    ]
+   },
+   {
+    "title": "Project",
+    "desc": "Chosen with your guide.",
+    "topics": [
+     "FIFO, UART, SPI, ALU or APB",
+     "RISC-V for advanced students",
+     "Specification",
+     "Design",
+     "Testbench",
+     "Results"
+    ]
+   },
+   {
+    "title": "Report and presentation",
+    "desc": "Finished work.",
+    "topics": [
+     "College format report",
+     "Block diagram",
+     "Code in Git",
+     "Demo",
+     "Viva questions"
+    ]
+   },
+   {
+    "title": "Next step",
+    "desc": "After the certificate.",
+    "topics": [
+     "Skill review",
+     "Branch selection",
+     "Resume",
+     "Path to the full programme"
+    ]
+   }
+  ],
+  "build": [
+   "UART or SPI project with testbench",
+   "APB memory controller",
+   "RISC-V single-cycle core"
+  ],
+  "interview": [
+   "Why did you choose this project?",
+   "What was your own contribution?",
+   "How did you test it?"
+  ],
+  "debug": [],
+  "experience": []
+ }
+]

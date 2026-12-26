@@ -4,6 +4,7 @@ import InternshipForm from "@/components/InternshipForm";
 import Logo from "@/components/Logo";
 import { CtaBand, Marquee } from "@/components/ui";
 import { advantages, heroStats } from "@/lib/data";
+import { brochureHref, categories, courses } from "@/lib/syllabus";
 
 const demand = [
   { tag: "3Y", title: "Experience-level skills from day one", body: "Own a testbench, debug failing regressions and close coverage — the work of a 2–3 year engineer." },
@@ -166,6 +167,93 @@ export default function Home() {
       </section>
 
       <Marquee />
+
+      {/* ── Courses by track ───────────────────────────────── */}
+      <section className="on-light section">
+        <div className="wrap">
+          <div className="flex flex-wrap items-end justify-between gap-4 mb-5">
+            <div>
+              <p className="eyebrow">Courses</p>
+              <h2 className="display t-1 mt-2">{courses.length} courses. One clear path for your stage.</h2>
+              <p className="mt-2 max-w-2xl text-slate">
+                Every course has a full module-wise syllabus, hands-on builds, interview questions and debug cases.
+              </p>
+            </div>
+            <Link href="/courses" className="arrow-link">Not sure where to start? See the path for your stage →</Link>
+          </div>
+          <ul className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+            {categories.map((c) => (
+              <li key={c.slug}>
+                <Link
+                  href={`/courses#${c.slug}`}
+                  className="group flex h-full flex-col rounded-2xl border border-edge bg-white px-4 py-3.5 text-[#1b2124] transition hover:-translate-y-0.5 hover:border-volt hover:shadow-[0_10px_28px_rgba(90,75,218,0.12)]"
+                >
+                  <span className="flex items-center justify-between gap-2">
+                    <span className="font-bold">{c.name}</span>
+                    <span className="rounded-full bg-[#ecebff] px-2 py-0.5 text-[0.75rem] font-bold text-volt-deep">{c.count}</span>
+                  </span>
+                  <span className="mt-1 text-[0.84rem] leading-snug text-[#5f6570]">{c.blurb}</span>
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link href="/courses#all-courses" className="flex h-full flex-col justify-center rounded-2xl bg-volt px-4 py-3.5 text-white hover:bg-volt-deep">
+                <span className="font-bold">Browse all {courses.length} courses →</span>
+                <span className="mt-1 text-[0.84rem] text-white/85">Search any topic and open its syllabus.</span>
+              </Link>
+            </li>
+            <li>
+              <a href={brochureHref} target="_blank" rel="noopener noreferrer" className="flex h-full flex-col justify-center rounded-2xl bg-navy px-4 py-3.5 text-white hover:opacity-90">
+                <span className="font-bold">Detailed syllabus (PDF) ↓</span>
+                <span className="mt-1 text-[0.84rem] text-white/75">All 50 courses, one page each.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      {/* ── How we teach ───────────────────────────────────── */}
+      <section className="bg-white section">
+        <div className="wrap grid gap-6 lg:grid-cols-[1.5fr_1fr] lg:items-stretch">
+          <div>
+            <p className="eyebrow">How we teach</p>
+            <h2 className="display t-1 mt-2">You learn it, build it, break it, then debug it.</h2>
+            <ol className="mt-5 grid gap-2.5 sm:grid-cols-2">
+              {[
+                ["See it", "Every topic starts with a picture and a one-minute video, so you know what it is for."],
+                ["Build it", "You write the design or the testbench yourself, starting from an empty file."],
+                ["Break it", "We give you a version with a fault. You find it with a method, not by luck."],
+                ["Explain it", "You answer the interview questions on the same topic before moving ahead."],
+              ].map(([t, b], i) => (
+                <li key={t} className="flex gap-3 rounded-2xl border border-edge bg-white p-4 text-[#1b2124]">
+                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-navy text-[0.85rem] font-bold text-gold">{i + 1}</span>
+                  <span>
+                    <span className="block font-bold">{t}</span>
+                    <span className="block text-[0.88rem] leading-snug text-[#5f6570]">{b}</span>
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div className="rounded-2xl bg-navy p-6 text-white flex flex-col">
+            <p className="text-[0.75rem] font-bold uppercase tracking-[0.05em] text-gold">Your trainer</p>
+            <p className="mt-2 text-[1.4rem] font-bold">Nitesh</p>
+            <p className="mt-2 text-[0.95rem] leading-relaxed text-white/85">
+              More than 13 years in design verification. He has worked at Intel, Qualcomm, SanDisk and AMD,
+              and teaches from the bugs he has debugged.
+            </p>
+            <ul className="mt-4 flex flex-wrap gap-1.5">
+              {["Intel", "Qualcomm", "SanDisk", "AMD"].map((c) => (
+                <li key={c} className="rounded-full border border-white/25 bg-white/10 px-3 py-1 text-[0.82rem] font-semibold">{c}</li>
+              ))}
+            </ul>
+            <Link href="/demo" className="btn-pill btn-gold mt-6 self-start">
+              Attend a free demo class
+              <span className="pill-arrow" aria-hidden="true">→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
 
       {/* ── Why we're different ────────────────────────────── */}
       <section className="on-dark section">

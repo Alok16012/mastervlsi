@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Curriculum from "@/components/Curriculum";
+import CourseCatalog from "@/components/CourseCatalog";
+import LearningPaths from "@/components/LearningPaths";
 import { CtaBand, PageHero, SectionHead } from "@/components/ui";
 import { modules, tools, verificationLevels } from "@/lib/data";
+import { brochureHref, categories, courses } from "@/lib/syllabus";
 
 export const metadata: Metadata = {
-  title: "Complete VLSI Design & Verification Training Program",
+  title: "VLSI Courses & Detailed Syllabus — Verification, RTL, Protocols, Physical Design",
   description:
-    "Twenty-four modules from digital design fundamentals to PCIe, USB and CXL verification — Verilog, SystemVerilog, UVM, scripting, ASIC flow and industry projects.",
+    "50 VLSI courses with full module-wise syllabus: digital design, Verilog, SystemVerilog, UVM, AMBA, PCIe, CXL, DDR, Ethernet, SoC, GLS, formal, DFT, physical design, analog layout and scripting.",
 };
 
 const tracks = [
@@ -38,24 +40,43 @@ export default function Courses() {
         </ul>
         <div className="flex flex-col sm:flex-row gap-3 mt-6">
           <Link href="/demo" className="btn btn-primary">Book a Free Demo →</Link>
-          <Link href="#curriculum" className="btn btn-ghost">Explore All Courses</Link>
-          <Link href="/curriculum" className="btn btn-ghost">View Curriculum</Link>
+          <Link href="#all-courses" className="btn btn-ghost">Explore All Courses</Link>
+          <a href={brochureHref} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">Download Syllabus (PDF)</a>
         </div>
       </PageHero>
 
-      <section id="curriculum" className="on-light section scroll-mt-28">
+      <section className="on-mist section">
         <div className="wrap">
           <SectionHead
-            eyebrow="Curriculum"
-            title={`${modules.length} modules, every topic.`}
-            lede="Pick a phase to see its modules: foundations first, then the verification core, protocols, flows and industry readiness."
+            eyebrow="Where are you today?"
+            title="Pick your stage. We suggest the order."
+            lede="Each path lists the courses to take, one after another. Click any course to see its full syllabus."
+          />
+          <LearningPaths />
+        </div>
+      </section>
+
+      <section id="all-courses" className="on-light section scroll-mt-28">
+        <div className="wrap">
+          <SectionHead
+            eyebrow="All courses"
+            title={`${courses.length} courses in ${categories.length} tracks.`}
+            lede="Every course has its own page with modules, topics, hands-on builds, interview questions and debug cases."
             action={
-              <Link href="/curriculum" className="arrow-link">
-                Download the curriculum poster (PDF) →
-              </Link>
+              <a href={brochureHref} target="_blank" rel="noopener noreferrer" className="arrow-link">
+                Download the detailed syllabus (PDF) →
+              </a>
             }
           />
-          <Curriculum />
+          <CourseCatalog />
+          <Link href="/curriculum" className="mt-6 flex flex-wrap items-center gap-4 rounded-2xl border border-edge bg-[#f5f4ff] px-5 py-4 text-[#1b2124] hover:border-volt">
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-navy font-extrabold text-gold">{modules.length}</span>
+            <span className="flex-1 min-w-[220px]">
+              <span className="block font-bold">Flagship: complete Design Verification program</span>
+              <span className="block text-[0.88rem] text-[#5f6570]">All {modules.length} modules, from digital design to SoC and industry projects, on one printable sheet.</span>
+            </span>
+            <span className="font-semibold text-volt-deep">View program →</span>
+          </Link>
         </div>
       </section>
 

@@ -22,7 +22,9 @@ const icons = {
   chat: "M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.2-5.2A8.4 8.4 0 1 1 21 11.5z",
 };
 
-export default function Header() {
+type MenuItem = { name: string; slug: string; count: number };
+
+export default function Header({ courseMenu = [], courseCount = 0 }: { courseMenu?: MenuItem[]; courseCount?: number }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
@@ -64,11 +66,12 @@ export default function Header() {
 
           <nav aria-label="Primary" className="hidden xl:flex items-center gap-6 whitespace-nowrap mx-4">
             {nav.map((item) => (
+              <div key={item.href} className="group relative">
               <Link
-                key={item.href}
                 href={item.href}
                 aria-current={isActive(item.href) ? "page" : undefined}
-                className={`relative py-7 text-[0.98rem] font-medium transition-colors hover:text-gold ${
+                aria-haspopup={item.href === "/courses" && courseMenu.length ? "true" : undefined}
+                className={`relative block py-7 text-[0.98rem] font-medium transition-colors hover:text-gold ${
                   isActive(item.href) ? "text-gold" : "text-white/90"
                 }`}
               >
@@ -78,8 +81,30 @@ export default function Header() {
                   </svg>
                 )}
                 {item.label}</span>
+                {item.href === "/courses" && courseMenu.length > 0 && <span aria-hidden="true" className="ml-1 text-[0.7rem]">▾</span>}
                 {isActive(item.href) && <span className="absolute left-0 right-0 bottom-0 h-[3px] rounded-t bg-gold" />}
               </Link>
+              {item.href === "/courses" && courseMenu.length > 0 && (
+                <div className="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition absolute left-1/2 top-full -translate-x-1/2 w-[560px] pt-1 z-50">
+                  <div className="rounded-2xl bg-white p-3 text-[#1b2124] shadow-[0_24px_60px_rgba(10,26,58,0.25)] border border-edge whitespace-normal">
+                    <ul className="grid grid-cols-2 gap-0.5">
+                      {courseMenu.map((c) => (
+                        <li key={c.slug}>
+                          <Link href={`/courses#${c.slug}`} className="flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-[0.9rem] font-medium hover:bg-[#f5f4ff] hover:text-volt-deep">
+                            {c.name}
+                            <span className="text-[0.75rem] text-[#5f6570]">{c.count}</span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                    <div className="mt-2 flex items-center justify-between gap-2 border-t border-edge px-3 pt-2.5 pb-1 text-[0.88rem] font-semibold">
+                      <Link href="/courses#all-courses" className="text-volt-deep hover:underline">All {courseCount} courses →</Link>
+                      <a href="/media/MasterVLSI-Detailed-Syllabus.pdf" target="_blank" rel="noopener noreferrer" className="text-[#5f6570] hover:text-volt-deep">Syllabus PDF ↓</a>
+                    </div>
+                  </div>
+                </div>
+              )}
+              </div>
             ))}
           </nav>
 

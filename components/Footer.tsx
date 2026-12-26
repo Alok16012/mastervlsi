@@ -6,7 +6,7 @@ const tracks = [
   ["RTL Design", "/courses"],
   ["Design Verification", "/courses"],
   ["SystemVerilog & UVM", "/courses"],
-  ["Protocols", "/courses/protocols"],
+  ["Protocols", "/courses#protocols"],
 ];
 
 export default function Footer() {
