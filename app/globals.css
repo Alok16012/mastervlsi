@@ -575,3 +575,49 @@ body {
   .poster { -webkit-print-color-adjust: exact; print-color-adjust: exact; border-radius: 0; }
   .poster ol { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
 }
+
+/* ── Track animations (components/TrackAnimation.tsx) ───── */
+.ta * { transform-box: fill-box; }
+.ta-flow { stroke-dasharray: 6 10; animation: ta-dash 1.1s linear infinite; }
+@keyframes ta-dash { to { stroke-dashoffset: -32; } }
+.ta-blink { animation: ta-blink 1.6s ease-in-out infinite; }
+@keyframes ta-blink { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+.ta-scroll { animation: ta-scroll 1.2s linear infinite; }
+@keyframes ta-scroll { to { translate: var(--dx) 0; } }
+.ta-step4 { opacity: 0; animation: ta-step4 3s linear infinite backwards; }
+@keyframes ta-step4 { 0% { opacity: 0; } 1%, 24% { opacity: 1; } 25%, 100% { opacity: 0; } }
+.ta-hop { animation: ta-hop 3s steps(1) infinite; }
+@keyframes ta-hop { 0% { translate: 0 0; } 33% { translate: 100px 0; } 66% { translate: 200px 0; } }
+.ta-packet { offset-path: path("M45 47 V117 H160 V83 H218 V47 H275 V117"); offset-rotate: 0deg; animation: ta-packet 3s linear infinite backwards; }
+@keyframes ta-packet { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+.ta-pop { transform-origin: center; animation: ta-pop 4s ease-out infinite backwards; }
+@keyframes ta-pop { 0%, 45% { scale: 0; } 55% { scale: 1.12; } 60%, 90% { scale: 1; } 100% { scale: 0; } }
+.ta-grow { transform-origin: bottom; animation: ta-grow 2.4s ease-in-out infinite alternate backwards; }
+@keyframes ta-grow { from { scale: 1 0.25; } to { scale: 1 1; } }
+.ta-sweep { animation: ta-sweep 4s linear infinite; }
+@keyframes ta-sweep { to { translate: 246px 0; } }
+.ta-bus { animation: ta-bus 3s ease-in-out infinite; }
+.ta-bus-back { animation: ta-bus 3s ease-in-out infinite reverse; }
+@keyframes ta-bus { 0% { translate: 52px 0; } 50% { translate: 268px 0; } 100% { translate: 52px 0; } }
+.ta-dim { animation: ta-dim 3s ease-in-out infinite; }
+@keyframes ta-dim { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+.ta-light { animation: ta-light 4s ease-in-out infinite backwards; }
+@keyframes ta-light { 0% { fill: #ffffff; } 10%, 80% { fill: #5a4bda; } 100% { fill: #ffffff; } }
+.ta-light-text { animation: ta-blink 1.5s ease-in-out infinite backwards; }
+.ta-place { transform-origin: center; animation: ta-place 5s ease-out infinite backwards; }
+@keyframes ta-place { 0% { opacity: 0; scale: 0.5; } 10%, 88% { opacity: 1; scale: 1; } 100% { opacity: 0; scale: 1; } }
+.ta-route { stroke-dasharray: 1; stroke-dashoffset: 1; animation: ta-route 5s ease-in-out infinite; }
+@keyframes ta-route { 0%, 35% { stroke-dashoffset: 1; } 70%, 88% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 1; } }
+.ta-type { transform-origin: right center; animation: ta-type 6s ease-out infinite backwards; }
+@keyframes ta-type { 0% { scale: 1 1; } 15%, 90% { scale: 0 1; } 100% { scale: 1 1; } }
+.ta-cursor { animation: ta-blink 0.9s steps(2) infinite; }
+.ta-lens { animation: ta-lens 4s ease-in-out infinite; }
+@keyframes ta-lens { 0%, 100% { translate: 60px 48px; } 40%, 75% { translate: 134px 80px; } }
+.ta-float { animation: ta-float 3s ease-in-out infinite; }
+@keyframes ta-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -6px; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ta * { animation: none !important; }
+  .ta-type, .ta-packet, .ta-bus, .ta-bus-back, .ta-lens { display: none; }
+  .ta-route { stroke-dashoffset: 0; }
+}

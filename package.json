@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "build:static": "STATIC_EXPORT=1 NEXT_DIST_DIR=.next-export next build",
+    "deploy:cf": "npm run build:static && wrangler deploy"
   },
   "dependencies": {
     "jspdf": "^3.0.4",

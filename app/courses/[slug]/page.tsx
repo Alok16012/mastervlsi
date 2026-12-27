@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import TrackAnimation from "@/components/TrackAnimation";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { CtaBand } from "@/components/ui";
@@ -72,6 +73,7 @@ async function CourseContent({ params }: { params: Promise<{ slug: string }> }) 
           </div>
 
           <aside className="rounded-2xl border border-[#dfe3f7] bg-gradient-to-br from-[#f5f4ff] to-[#eef4ff] text-[#1b2124] p-5 shadow-[0_12px_32px_rgba(90,75,218,0.08)] lg:sticky lg:top-28">
+            <TrackAnimation track={c.category} className="mb-4 rounded-xl border border-[#dfe3f7]" />
             <p className="text-[0.75rem] font-bold uppercase tracking-[0.05em] text-volt">Join this course</p>
             <p className="mt-1.5 text-[1.05rem] font-bold leading-snug">{c.title}</p>
             <p className="mt-1 text-[0.85rem] text-[#5f6570]">Live classroom in Bangalore, taught by working industry mentors.</p>

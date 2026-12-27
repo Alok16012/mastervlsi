@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import TrackAnimation from "./TrackAnimation";
 import { useEffect, useMemo, useState } from "react";
 import { categories, courses } from "@/lib/syllabus";
 
@@ -74,8 +75,9 @@ export default function CourseCatalog() {
             <li key={c.slug}>
               <Link
                 href={`/courses/${c.slug}`}
-                className="group flex h-full flex-col rounded-2xl border border-edge bg-white p-4 text-[#1b2124] transition hover:-translate-y-0.5 hover:border-volt hover:shadow-[0_10px_28px_rgba(90,75,218,0.12)]"
+                className="group flex h-full flex-col overflow-hidden rounded-2xl border border-edge bg-white p-4 text-[#1b2124] transition hover:-translate-y-0.5 hover:border-volt hover:shadow-[0_10px_28px_rgba(90,75,218,0.12)]"
               >
+                <TrackAnimation track={c.category} className="-mx-4 -mt-4 mb-3 rounded-t-2xl border-b border-edge" />
                 <span className="flex items-center justify-between gap-2 text-[0.72rem] font-semibold uppercase tracking-[0.04em] text-volt-deep">
                   {c.category}
                   {c.level && <span className="rounded-full bg-[#fff7e0] px-2 py-0.5 normal-case tracking-normal text-[#8a5a00]">{c.level}</span>}

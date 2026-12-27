@@ -40,7 +40,7 @@ export default function Header({ courseMenu = [], courseCount = 0 }: { courseMen
   return (
     <header className="site-header sticky top-0 z-50 text-[#1b2124]">
       {/* Utility bar */}
-      <div className="hidden lg:block bg-[#f5f4ff] border-b border-edge">
+      <div className="hidden xl:block bg-[#f5f4ff] border-b border-edge">
         <div className="wrap flex items-center justify-center h-10 text-[0.84rem] text-[#5f6570]">
           <ul className="flex items-center divide-x divide-edge-2">
             <li className="flex items-center gap-2 px-5"><Ico d={icons.pin} />Udayanagar, Bangalore</li>

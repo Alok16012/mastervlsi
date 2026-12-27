@@ -49,7 +49,7 @@ export default function Contact() {
             </address>
             <dl className="mt-8 border-t border-edge">
               {[
-                ["Email", <a key="e" href={`mailto:${site.email}`} className="text-volt hover:text-paper transition-colors">{site.email}</a>],
+                ["Email", <a key="e" href={`mailto:${site.email}`} className="text-volt hover:text-volt-deep transition-colors">{site.email}</a>],
                 ["Working hours", site.hours],
                 ["Landmark", "Opposite Vinayaka Temple, 100 m from Tin Factory bus stop"],
               ].map(([k, v]) => (

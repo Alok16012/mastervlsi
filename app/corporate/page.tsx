@@ -64,7 +64,7 @@ export default function Corporate() {
               respond within a business day.
             </p>
             <ul className="mt-8 space-y-2">
-              <li><a href={`mailto:${site.email}`} className="text-volt hover:text-paper transition-colors">{site.email}</a></li>
+              <li><a href={`mailto:${site.email}`} className="text-volt hover:text-volt-deep transition-colors">{site.email}</a></li>
               <li><a href={site.phoneHref} className="hover:text-volt transition-colors">{site.phone}</a></li>
             </ul>
           </div>

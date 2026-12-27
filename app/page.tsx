@@ -2,6 +2,7 @@ import Link from "next/link";
 import ChipDie from "@/components/ChipDie";
 import InternshipForm from "@/components/InternshipForm";
 import Logo from "@/components/Logo";
+import TrackAnimation from "@/components/TrackAnimation";
 import { CtaBand, Marquee } from "@/components/ui";
 import { advantages, heroStats } from "@/lib/data";
 import { brochureHref, categories, courses } from "@/lib/syllabus";
@@ -186,8 +187,9 @@ export default function Home() {
               <li key={c.slug}>
                 <Link
                   href={`/courses#${c.slug}`}
-                  className="group flex h-full flex-col rounded-2xl border border-edge bg-white px-4 py-3.5 text-[#1b2124] transition hover:-translate-y-0.5 hover:border-volt hover:shadow-[0_10px_28px_rgba(90,75,218,0.12)]"
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-edge bg-white px-4 py-3.5 text-[#1b2124] transition hover:-translate-y-0.5 hover:border-volt hover:shadow-[0_10px_28px_rgba(90,75,218,0.12)]"
                 >
+                  <TrackAnimation track={c.name} className="-mx-4 -mt-3.5 mb-2.5 border-b border-edge" />
                   <span className="flex items-center justify-between gap-2">
                     <span className="font-bold">{c.name}</span>
                     <span className="rounded-full bg-[#ecebff] px-2 py-0.5 text-[0.75rem] font-bold text-volt-deep">{c.count}</span>

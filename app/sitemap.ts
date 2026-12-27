@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+export const dynamic = "force-static";
 import { site } from "@/lib/data";
 import { courses } from "@/lib/syllabus";
 
