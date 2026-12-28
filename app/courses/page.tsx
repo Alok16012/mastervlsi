@@ -86,7 +86,7 @@ export default function Courses() {
             <p className="eyebrow">Tools and environment</p>
             <h2 className="display t-2 mt-3">You graduate on the stack your manager uses.</h2>
             <p className="text-slate mt-2 text-[0.95rem]">
-              Simulators from all three major EDA vendors, plus Linux, Git, Makefiles and diff tools.
+              Synopsys, Cadence and Mentor Graphics, plus Linux, Git, Makefiles and diff tools.
             </p>
           </div>
           <div className="grid gap-3">

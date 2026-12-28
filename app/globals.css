@@ -621,3 +621,13 @@ body {
   .ta-type, .ta-packet, .ta-bus, .ta-bus-back, .ta-lens { display: none; }
   .ta-route { stroke-dashoffset: 0; }
 }
+
+.btn-gold-flat {
+  background: #fbbf24;
+  color: #0a1a3a;
+  border-color: #fbbf24;
+}
+.btn-gold-flat:hover {
+  background: #fcd34d;
+  border-color: #fcd34d;
+}

@@ -1,4 +1,3 @@
-import Link from "next/link";
 
 export default function NotFound() {
   return (
@@ -7,7 +6,7 @@ export default function NotFound() {
         <p className="eyebrow">Error 404</p>
         <h1 className="display t-hero mt-6">This page failed timing closure.</h1>
         <p className="lede muted mt-8">The address you opened does not exist. Head back and try another route.</p>
-        <Link href="/" className="btn btn-primary mt-10">Back to home →</Link>
+        <a href="/" className="btn btn-primary mt-10">Back to home →</a>
       </div>
     </section>
   );

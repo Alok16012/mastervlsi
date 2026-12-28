@@ -50,7 +50,7 @@ async function CourseContent({ params }: { params: Promise<{ slug: string }> }) 
         <div className="wrap pt-7 pb-8 lg:pt-9 lg:pb-10 grid gap-8 lg:grid-cols-[1fr_330px] lg:items-start">
           <div>
             <nav aria-label="Breadcrumb" className="text-[0.82rem] text-slate">
-              <Link href="/" className="hover:text-volt">Home</Link>
+              <a href="/" className="hover:text-volt">Home</a>
               <span className="mx-1.5">/</span>
               <Link href="/courses" className="hover:text-volt">Courses</Link>
               <span className="mx-1.5">/</span>

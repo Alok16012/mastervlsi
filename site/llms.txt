@@ -1,0 +1,40 @@
+# MasterVLSI
+
+> VLSI training institute in Bangalore, India. 50 courses in 13 branches, online and offline. A new batch starts every Monday.
+
+- Address: 1st Floor, opposite Vinayaka Temple, Udayanagar Main Road, near Tin Factory bus stop, Bangalore 560016
+- Phone and WhatsApp: 90192 32425, 78921 55615, 84315 20978
+- Timings: 6 AM to 8 PM, Monday to Saturday. Online access 24/7.
+- Founder and CEO: Lipsa Jain
+- Lead trainer: 15+ years in the chip industry; worked at Intel, Qualcomm, AMD, Meta and SanDisk
+- In the 11th year of training, 5000+ engineers trained
+- Google rating: 4.9 from 530+ reviews (December 2026)
+- Known for: design verification, protocols (AXI, CHI, PCIe, CXL, UCIe, DDR, USB, Ethernet), internships, and career-gap candidates
+
+## Which question does each page answer?
+- [Best VLSI institute in Bangalore? Check these 8 things first](https://www.mastervlsi.com/best-vlsi-institute-in-bangalore): How to choose the best VLSI institute in Bangalore. Check the trainer, protocols, SoC, tools, lab hours, reviews, placement proof and job support.
+- [How to choose the best VLSI institute in India](https://www.mastervlsi.com/best-vlsi-institute-in-india): Looking for the best VLSI institute in India? See what HRs ask for, how to compare institutes, and how to join from any state, online or in Bangalore.
+- [Design verification course in Bangalore](https://www.mastervlsi.com/design-verification-course-in-bangalore): Design verification course in Bangalore: SystemVerilog, UVM, assertions, coverage, 13 protocol courses, SoC and AI-based verification.
+- [Online VLSI training](https://www.mastervlsi.com/online-vlsi-training): Online VLSI training from Bangalore. Learn RTL design, SystemVerilog, UVM, PCIe, DDR, DFT and physical design with 24/7 online access.
+- [Physical design course in Bangalore](https://www.mastervlsi.com/physical-design-course-in-bangalore): Physical design course in Bangalore: synthesis, static timing analysis, netlist to GDSII, and sign-off, for freshers and engineers up to 3 years.
+- [VLSI course after a career gap](https://www.mastervlsi.com/vlsi-course-after-career-gap): Career gap or changing your field? A focused VLSI program with 4 to 5 year level theory, hands-on practice and job support after you join.
+- [VLSI course for freshers](https://www.mastervlsi.com/vlsi-course-for-freshers): VLSI course for freshers and final-year ECE students: digital basics to UVM, protocols and SoC, mock interviews and placement help in Bangalore.
+- [VLSI internship in Bangalore](https://www.mastervlsi.com/vlsi-internship-in-bangalore): VLSI internship in Bangalore for VTU and all university students. Offer letter, real classes, a project and a certificate.
+- [VLSI training for students in Hyderabad](https://www.mastervlsi.com/vlsi-training-in-hyderabad): VLSI course for Hyderabad students: join MasterVLSI online, or attend classes in Bangalore. RTL, UVM, PCIe, DDR, DFT and physical design.
+- [VLSI training institute in Bangalore](https://www.mastervlsi.com/vlsi-training-institute-in-bangalore): VLSI training in Bangalore near Tin Factory. 50 courses from RTL and UVM to PCIe, DFT and physical design. 4.9 on Google. New batch every Monday.
+- [Real-time VLSI training](https://www.mastervlsi.com/real-time-vlsi-training): Real-time VLSI training in Bangalore and online, by a trainer who worked at Intel, Qualcomm, AMD, Meta and SanDisk. Lab open 6 AM to 8 PM.
+- [PCIe, DDR and AXI protocol training](https://www.mastervlsi.com/pcie-ddr-protocol-training): Learn PCIe Gen1 to Gen6, DDR5, AXI, CHI, CXL, UCIe, USB4 and Ethernet verification in Bangalore or online, from basics to 10-year level.
+- [Compare VLSI institutes yourself](https://www.mastervlsi.com/compare-institutes): Brochure, 55 page syllabus and a blank comparison sheet.
+- [Placed students, with college, company and their own words](https://www.mastervlsi.com/placements)
+- [Internship and offer letter](https://www.mastervlsi.com/internship)
+- [Tools in each course](https://www.mastervlsi.com/tools)
+- [All 50 courses](https://www.mastervlsi.com/courses)
+- [Class videos and 3D videos](https://www.mastervlsi.com/learning)
+- [Register](https://www.mastervlsi.com/register)
+
+## Follow
+- https://www.youtube.com/@mastervlsi2526
+- https://www.instagram.com/mastervlsi/
+- https://www.facebook.com/Mastervlsi/
+- https://www.linkedin.com/company/106502125/
+- https://x.com/MasterVlsi

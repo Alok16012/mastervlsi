@@ -1,0 +1,13 @@
+{
+  // Cloudflare Workers static-assets deploy of the exported site (out/).
+  // Build: STATIC_EXPORT=1 NEXT_DIST_DIR=.next-export npx next build
+  // Deploy: npx wrangler deploy
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mastervlsi-preview",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

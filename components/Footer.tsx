@@ -1,99 +1,107 @@
-import Link from "next/link";
 import Logo from "./Logo";
-import { nav, site } from "@/lib/data";
+import { site } from "@/lib/data";
 
-const tracks = [
-  ["RTL Design", "/courses"],
-  ["Design Verification", "/courses"],
-  ["SystemVerilog & UVM", "/courses"],
-  ["Protocols", "/courses#protocols"],
+// Mirrors the footer of the client's pages (site/*.html), so every page of the website matches.
+const quick = [
+  ["Brochure and syllabus", "/compare-institutes"],
+  ["Check an internship number", "/verify"],
+  ["For colleges", "/register#college"],
+  ["Corporate training", "/register#corporate"],
+  ["Work with us", "/register#job"],
+  ["Google reviews", "https://search.google.com/local/reviews?placeid=ChIJz6gl3u0RrjsRQpv9WEEXPNo"],
 ];
+
+const guides = [
+  ["Best VLSI institute in Bangalore", "/best-vlsi-institute-in-bangalore"],
+  ["Best VLSI institute in India", "/best-vlsi-institute-in-india"],
+  ["Real-time VLSI training", "/real-time-vlsi-training"],
+  ["VLSI after a career gap", "/vlsi-course-after-career-gap"],
+  ["VLSI for freshers", "/vlsi-course-for-freshers"],
+  ["Design verification", "/design-verification-course-in-bangalore"],
+  ["PCIe, DDR and AXI protocols", "/pcie-ddr-protocol-training"],
+  ["Physical design", "/physical-design-course-in-bangalore"],
+  ["VLSI internship", "/vlsi-internship-in-bangalore"],
+  ["Online VLSI training", "/online-vlsi-training"],
+  ["For Hyderabad students", "/vlsi-training-in-hyderabad"],
+  ["About our institute", "/vlsi-training-institute-in-bangalore"],
+];
+
+const ext = (href: string) => (href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {});
 
 export default function Footer() {
   return (
     <footer className="on-night">
-      <div className="wrap py-9 grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr] text-[0.92rem]">
+      <div className="wrap py-9 grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.9fr_0.9fr_1fr] text-[0.92rem]">
         <div>
-          <Logo height={48} />
+          <Logo height={50} />
           <p className="muted mt-3 max-w-sm">
-            {site.tagline}. Training the engineers who build the chips — RTL design and UVM
-            verification with real-time industry mentors and a 24/7 lab.
+            1st Floor, opposite Vinayaka Temple, Udayanagar Main Road, near Tin Factory bus stop, Bangalore 560016
           </p>
-          <div className="flex flex-wrap gap-x-4 gap-y-1.5 mt-4 mono text-[0.78rem]">
+          <p className="mt-2">
+            <a href="https://www.google.com/maps/place/?q=place_id:ChIJz6gl3u0RrjsRQpv9WEEXPNo" target="_blank" rel="noopener noreferrer" className="text-volt hover:text-volt-deep">
+              Open the map ↗
+            </a>
+          </p>
+          <p className="muted mt-2">Open 6 AM to 8 PM, Monday to Saturday. Sunday holiday. Online access 24/7.</p>
+        </div>
+
+        <div>
+          <h2 className="eyebrow">Call or WhatsApp</h2>
+          <p className="mt-3 text-[1.15rem] font-bold">
+            <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer" className="hover:text-volt">90192 32425</a>
+          </p>
+          <p className="mt-1 space-y-1">
+            <a href="tel:+917892155615" className="block hover:text-volt">78921 55615</a>
+            <a href="tel:+918431520978" className="block hover:text-volt">84315 20978</a>
+          </p>
+          <p className="mt-3">
+            <a href={`mailto:${site.email}`} className="hover:text-volt">{site.email}</a>
+          </p>
+        </div>
+
+        <div>
+          <h2 className="eyebrow">Follow us</h2>
+          <p className="mt-3">
+            <a href="https://www.youtube.com/@mastervlsi2526?sub_confirmation=1" target="_blank" rel="noopener noreferrer" className="btn btn-sm btn-gold-flat">
+              Subscribe on YouTube
+            </a>
+          </p>
+          <ul className="mt-3 space-y-1.5">
             {Object.entries(site.social).map(([name, href]) => (
-              <a key={name} href={href} target="_blank" rel="noopener noreferrer" className="text-dim hover:text-volt transition-colors">
-                {name} ↗
-              </a>
+              <li key={name}>
+                <a href={href} target="_blank" rel="noopener noreferrer" className="hover:text-volt">{name}</a>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
 
         <div>
-          <h2 className="eyebrow">Program</h2>
+          <h2 className="eyebrow">Quick links</h2>
           <ul className="mt-3 space-y-1.5">
-            {tracks.map(([label, href]) => (
+            {quick.map(([label, href]) => (
               <li key={label}>
-                <Link href={href} className="hover:text-volt transition-colors">
-                  {label}
-                </Link>
+                <a href={href} {...ext(href)} className="hover:text-volt">{label}</a>
               </li>
             ))}
           </ul>
         </div>
 
-        <div>
-          <h2 className="eyebrow">Institute</h2>
-          <ul className="mt-3 space-y-1.5">
-            {nav.slice(1).map((item) => (
-              <li key={item.href}>
-                <Link href={item.href} className="hover:text-volt transition-colors">
-                  {item.label}
-                </Link>
+        <div className="sm:col-span-2 lg:col-span-4">
+          <h2 className="eyebrow">Guides</h2>
+          <ul className="mt-3 grid gap-x-6 gap-y-1.5 sm:grid-cols-2 lg:grid-cols-4">
+            {guides.map(([label, href]) => (
+              <li key={href}>
+                <a href={href} className="hover:text-volt">{label}</a>
               </li>
             ))}
-            <li>
-              <Link href="/demo" className="hover:text-volt transition-colors">
-                Free demo
-              </Link>
-            </li>
-          </ul>
-        </div>
-
-        <div>
-          <h2 className="eyebrow">Visit</h2>
-          <address className="not-italic mt-3 muted">
-            {site.addressLines.map((l) => (
-              <span key={l} className="block">
-                {l}
-              </span>
-            ))}
-          </address>
-          <ul className="mt-3 space-y-1">
-            <li>
-              <a href={site.phoneHref} className="hover:text-volt transition-colors">
-                {site.phone}
-              </a>
-            </li>
-            <li>
-              <a href={`mailto:${site.email}`} className="hover:text-volt transition-colors">
-                {site.email}
-              </a>
-            </li>
-            <li>
-              <a href={site.mapUrl} target="_blank" rel="noopener noreferrer" className="text-volt hover:text-volt-deep transition-colors">
-                Open in Google Maps ↗
-              </a>
-            </li>
           </ul>
         </div>
       </div>
       <div className="border-t border-edge">
-        <div className="wrap py-4 flex flex-col md:flex-row gap-2 justify-between mono text-[0.72rem] text-dim">
+        <div className="wrap py-4 flex flex-col md:flex-row gap-2 justify-between text-[0.78rem] text-dim">
           <span>© {site.year} MasterVLSI. All rights reserved.</span>
           <span className="flex flex-col md:flex-row gap-2 md:gap-4">
-            <Link href="/privacy-policy" className="hover:text-volt transition-colors">
-              Privacy Policy
-            </Link>
+            <a href="/privacy-policy" className="hover:text-volt">Privacy Policy</a>
             <span>All company names and trademarks belong to their respective owners.</span>
           </span>
         </div>

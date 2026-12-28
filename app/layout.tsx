@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Reddit_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
-import { categories, courses } from "@/lib/syllabus";
 import Footer from "@/components/Footer";
 import { site } from "@/lib/data";
 
@@ -19,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s — MasterVLSI",
   },
   description:
-    "MasterVLSI is a VLSI design and verification training institute in Bangalore. RTL, SystemVerilog, UVM and protocol training with 24/7 lab access and placement support.",
+    "MasterVLSI is a VLSI design and verification training institute in Bangalore. RTL, SystemVerilog, UVM and protocol training, lab open 6 AM to 8 PM with 24/7 online access, and placement support.",
   openGraph: {
     type: "website",
     siteName: "MasterVLSI",
@@ -46,7 +45,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
-        <Header courseMenu={categories.map(({ name, slug, count }) => ({ name, slug, count }))} courseCount={courses.length} />
+        <Header />
         <main id="main" className="flex-1">
           {children}
         </main>

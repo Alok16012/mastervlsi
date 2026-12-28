@@ -1,0 +1,44 @@
+{
+ "cleanUrls": true,
+ "redirects": [
+  {
+   "source": "/testimonials",
+   "destination": "/placements",
+   "permanent": true
+  },
+  {
+   "source": "/alumni",
+   "destination": "/placements",
+   "permanent": true
+  },
+  {
+   "source": "/placement",
+   "destination": "/placements",
+   "permanent": true
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    }
+   ]
+  },
+  {
+   "source": "/app/version.json",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-store"
+    }
+   ]
+  }
+ ]
+}

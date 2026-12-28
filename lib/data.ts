@@ -6,9 +6,9 @@ export const site = {
   tagline: "Leader in the Semiconductor Industry",
   url: "https://www.mastervlsi.com",
   year: 2026,
-  phone: "+91 90192 32325",
-  phoneHref: "tel:+919019232325",
-  whatsapp: "919019232325",
+  phone: "+91 90192 32425",
+  phoneHref: "tel:+919019232425",
+  whatsapp: "919019232425",
   email: "mastervlsitraining@gmail.com",
   hours: "6:00 AM – 8:00 PM, Monday to Saturday",
   addressLines: [
@@ -47,7 +47,7 @@ export const heroStats = [
   { value: "12+", label: "Years of training" },
   { value: "5000+", label: "Engineers trained" },
   { value: "30–45", label: "Days to placement" },
-  { value: "24/7", label: "Lab access" },
+  { value: "24/7", label: "Online access" },
 ];
 
 export const paths = [
@@ -61,7 +61,7 @@ export const paths = [
     kicker: "Internship",
     title: "Real silicon, real projects",
     body: "Hands-on RTL and verification internship inside a live design house — actual projects, mentor reviews and a portfolio that gets shortlisted.",
-    points: ["Live industry projects", "24/7 EDA lab access", "Internship completion certificate"],
+    points: ["Live industry projects", "Lab access, 6 AM to 8 PM", "Internship completion certificate"],
   },
   {
     kicker: "Apprenticeship",
@@ -90,7 +90,7 @@ export const flow = [
 
 export const advantages = [
   { title: "30–45 day placements", body: "An industry-aligned curriculum so tight that companies hire on a rolling basis from every cohort." },
-  { title: "24/7 lab access", body: "Tool licences and servers running round the clock. Practice the moment inspiration strikes." },
+  { title: "Long lab hours", body: "The lab is open 6 AM to 8 PM, Monday to Saturday, with online access 24/7." },
   { title: "Post-placement support", body: "We mentor you through the first year on the job — promotions, switches, raises." },
   { title: "1-on-1 mentor reviews", body: "Senior engineers review your RTL and testbench like a real pull request: comments, changes, sign-off." },
   { title: "Weekly mock interviews", body: "We dissect every answer and every diagram until the real interview feels like a rehearsal." },
@@ -229,7 +229,7 @@ export const modules: Module[] = [
   {
     n: 22, phase: "Industry ready", title: "Tools & Industry Environment",
     summary: "The stack your future team already uses.",
-    topics: ["Synopsys VCS", "Cadence Xcelium", "Siemens QuestaSim", "Git", "Bitbucket", "Confluence", "Linux Environment", "GVIM", "Makefile", "Meld", "Tkdiff", "Gvimdiff"],
+    topics: ["Synopsys", "Cadence", "Mentor Graphics", "Git", "Bitbucket", "Confluence", "Linux Environment", "GVIM", "Makefile", "Meld", "Tkdiff", "Gvimdiff"],
   },
   {
     n: 23, phase: "Industry ready", title: "Industry Projects",
@@ -286,9 +286,9 @@ export const protocolFamilies = [
 ];
 
 export const tools = [
-  { name: "VCS", vendor: "Synopsys" },
-  { name: "Xcelium", vendor: "Cadence" },
-  { name: "QuestaSim", vendor: "Siemens" },
+  { name: "Synopsys", vendor: "EDA tools" },
+  { name: "Cadence", vendor: "EDA tools" },
+  { name: "Mentor Graphics", vendor: "EDA tools" },
   { name: "Git", vendor: "Version control" },
   { name: "Bitbucket", vendor: "Code hosting" },
   { name: "Confluence", vendor: "Documentation" },
@@ -355,7 +355,7 @@ export const alumni: Alumnus[] = [
   { name: "Hariprasad", lpa: 15, place: "Kollam", quote: "Learning from you is a privilege." },
   { name: "Benaka Prasad", lpa: 15, place: "Bangalore Urban", quote: "The way of teaching is awesome. Sir is always ready to clear your doubts anytime." },
   { name: "Sakkaiyappan", lpa: 15, place: "", quote: "" },
-  { name: "Srikanth", lpa: 14, place: "Karimnagar", quote: "Thanking Nitesh Sir for having me as one of his students." },
+  { name: "Srikanth", lpa: 14, place: "Karimnagar", quote: "Thanking my trainer for having me as one of his students." },
   { name: "Sangamesh", lpa: 14, place: "", quote: "" },
   { name: "Namrata Gupta", lpa: 12, place: "Raipur", quote: "Best VLSI institute for learning." },
   { name: "Bharamu", lpa: 12, place: "Bangalore Urban", quote: "Grateful for your dedication to our learning." },
@@ -446,9 +446,9 @@ export const food = [
 ];
 
 export const officeContacts = [
-  { name: "HR", phone: "8431520978", role: "Admissions and general enquiries" },
-  { name: "Lipsa Madam", phone: "9019232425", role: "Payment, placement or other concerns, if unresolved by HR" },
-  { name: "Nitesh Sir", phone: "9844982345", role: "Only for technical discussions" },
+  { name: "Call or WhatsApp", phone: "9019232425", role: "Admissions, demo classes and general enquiries" },
+  { name: "Office", phone: "7892155615", role: "Call the office" },
+  { name: "HR", phone: "8431520978", role: "Call HR" },
 ];
 
 // ── Corporate ────────────────────────────────────────────
@@ -509,8 +509,8 @@ export const method = [
 ];
 
 export const comparison = [
-  ["Lab access", "24 / 7", "Scheduled slots only"],
-  ["Tool licences", "Industry-grade EDA", "Open-source / FPGA boards"],
+  ["Lab hours", "6 AM – 8 PM, online access 24/7", "Scheduled slots only"],
+  ["Tools taught", "Synopsys / Cadence / Mentor Graphics", "Open-source / FPGA boards"],
   ["Mock interviews", "Weekly, 1-on-1", "Group prep sessions"],
   ["Placement window", "30–45 days post completion", "Self-driven, weeks to months"],
   ["First year on the job", "Mentor support continues", "None"],

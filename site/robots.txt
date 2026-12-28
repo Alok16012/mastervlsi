@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.mastervlsi.com/sitemap.xml
+Sitemap: https://www.mastervlsi.com/sitemap-new.xml
