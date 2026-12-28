@@ -1,0 +1,45 @@
+/* Mobile menu for the client's pages: on phones the menu sits behind a ☰ button.
+   Added by scripts/mobile-menu.mjs. Links, text and colours are the client's own. */
+.mv-burger {
+  display: none;
+}
+@media (max-width: 760px) {
+  header.nav {
+    flex-wrap: wrap;
+    position: relative;
+  }
+  .mv-burger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+    border: 1px solid var(--line, #e5e7eb);
+    border-radius: 10px;
+    background: var(--white, #fff);
+    color: var(--navy, #0a1a3a);
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  header.nav > nav {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    gap: 2px;
+    padding: 6px 0 4px;
+  }
+  header.nav.mv-open > nav {
+    display: flex;
+  }
+  header.nav > nav a {
+    padding: 13px 12px;
+    font-size: 16px;
+  }
+  header.nav > nav a.rg,
+  header.nav > nav a[href="login.html"] {
+    text-align: center;
+    margin-top: 6px;
+  }
+}
