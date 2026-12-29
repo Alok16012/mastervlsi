@@ -3,8 +3,8 @@ export const dynamic = "force-static";
 import { site } from "@/lib/data";
 import { courses } from "@/lib/syllabus";
 
-// "/" and "/placements" are the client's pages, listed in sitemap-new.xml.
-const routes = ["/courses", "/curriculum", "/campus", "/corporate", "/resources", "/about", "/contact", "/demo", "/privacy-policy"];
+// "/", "/placements", "/courses" and the other client pages are listed in sitemap-new.xml.
+const routes = ["/curriculum", "/campus", "/resources", "/about", "/contact", "/demo", "/privacy-policy"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

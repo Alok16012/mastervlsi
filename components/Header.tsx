@@ -9,9 +9,20 @@ const menu = [
   { href: "/", label: "Home" },
   { href: "/#hr", label: "What HRs ask" },
   { href: "/internship", label: "Internship" },
+  { href: "/courses", label: "Courses" },
   { href: "/placements", label: "Placements" },
   { href: "/learning", label: "Videos" },
   { href: "/skill-test", label: "Skill test" },
+];
+
+// The client's "Quick links" bar, shown below the menu on every page.
+const quick = [
+  { href: "/for-colleges", label: "For colleges" },
+  { href: "/corporate-training", label: "Corporate training" },
+  { href: "/careers", label: "Jobs at MasterVLSI" },
+  { href: "/register#stipend", label: "Internship with stipend" },
+  { href: "/internship", label: "Free and paid internship" },
+  { href: "/#regular-course", label: "Regular course" },
 ];
 
 export default function Header() {
@@ -61,6 +72,15 @@ export default function Header() {
             </span>
           </button>
         </div>
+        <nav aria-label="Quick links" className="border-t border-edge">
+          <ul className="wrap flex gap-x-6 overflow-x-auto whitespace-nowrap [scrollbar-width:none] text-[0.95rem] font-semibold">
+            {quick.map((item) => (
+              <li key={item.href}>
+                <a href={item.href} className="block py-2.5 hover:text-volt hover:underline">{item.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </div>
 
       {open && (

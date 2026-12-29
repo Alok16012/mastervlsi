@@ -10,7 +10,7 @@ const VIDEOS = {
   },
   {
    "name": "Thejas B R",
-   "college": "Dr Ambedkar Institute of Technology",
+   "college": "Dr. Ambedkar Institute of Technology",
    "videos": [
     "DKaKdoQ0w6s",
     "L3jY0RVUCd0"
@@ -47,7 +47,7 @@ const VIDEOS = {
   },
   {
    "name": "Kruti G",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "PIImY-Em1g4"
    ]
@@ -68,7 +68,7 @@ const VIDEOS = {
   },
   {
    "name": "Chandana M",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "pkWCm2tda8Q"
    ]
@@ -82,7 +82,7 @@ const VIDEOS = {
   },
   {
    "name": "Jasmith Ara Sayyed",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "4pQGMqLiaZE",
     "N6NuOUUahqo"
@@ -154,7 +154,7 @@ const VIDEOS = {
   },
   {
    "name": "Mukta",
-   "college": "Basaveshwara Engineering College Bagalkot",
+   "college": "Basaveshwara Engineering College, Bagalkot",
    "videos": [
     "zdSIJhjA1b4"
    ]
@@ -204,7 +204,7 @@ const VIDEOS = {
   },
   {
    "name": "Priyanka I A",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "ND0cE68BDqQ"
    ]
@@ -239,7 +239,7 @@ const VIDEOS = {
   },
   {
    "name": "Abbas Nihal",
-   "college": "BIT Mangalore",
+   "college": "BIT, Mangalore",
    "videos": [
     "1eyC4px2uzU",
     "OJEkIihlm3U"
@@ -254,21 +254,21 @@ const VIDEOS = {
   },
   {
    "name": "Spoorthy G",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "T0E7jyGndQA"
    ]
   },
   {
    "name": "Sushma G",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "13yMlmbO5Oo"
    ]
   },
   {
    "name": "Deepak S",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "XvxhMCYkD6M",
     "tP55O_JVEps"
@@ -276,14 +276,14 @@ const VIDEOS = {
   },
   {
    "name": "Karthik N R",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "NcApyLCV44E"
    ]
   },
   {
    "name": "Bhoomika Patil",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "rvk59iHUXXs",
     "AX0bHAoUqe4"
@@ -291,7 +291,7 @@ const VIDEOS = {
   },
   {
    "name": "Nikhitha K G",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "O-Di7MvzTck"
    ]
@@ -362,7 +362,7 @@ const VIDEOS = {
   },
   {
    "name": "Chaithra N G",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "CHZER3g8dtg",
     "ag4S8zx0fws"
@@ -370,7 +370,7 @@ const VIDEOS = {
   },
   {
    "name": "Kruthika D J",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "3T10sDQZ3i8"
    ]
@@ -391,7 +391,7 @@ const VIDEOS = {
   },
   {
    "name": "Sinchana Gadakanahalli",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "PTMVwTOC-Zs"
    ]
@@ -468,7 +468,7 @@ const VIDEOS = {
   },
   {
    "name": "Lavanya K N",
-   "college": "Dr SMCE",
+   "college": "Dr. SMCE",
    "videos": [
     "F3ekanh2TzI"
    ]
@@ -574,7 +574,7 @@ const VIDEOS = {
   },
   {
    "name": "Nandeesh J S",
-   "college": "GMIT Davanagere",
+   "college": "GMIT, Davanagere",
    "videos": [
     "MVB8DMZX56s"
    ]
@@ -589,117 +589,94 @@ const VIDEOS = {
  ],
  "internshipClasses": [
   {
-   "id": "GRIHZAUXKpU",
    "title": "Internship class, day 1",
    "length": "1:10:35"
   },
   {
-   "id": "htUvLbNfyOA",
    "title": "Internship class, day 2",
    "length": "1:32:54"
   },
   {
-   "id": "BgqpnMQTQDs",
    "title": "Internship class, day 3",
    "length": "1:30:42"
   },
   {
-   "id": "2D71oSqDFNM",
    "title": "Internship class, day 4",
    "length": "1:40:35"
   },
   {
-   "id": "qy_CzKkLdMM",
    "title": "Internship class, day 5",
    "length": "1:56:43"
   },
   {
-   "id": "THvnACQFXHI",
    "title": "Internship class, day 6",
    "length": "1:23:09"
   },
   {
-   "id": "ZFPA3WQwBWs",
    "title": "Internship class, day 7",
    "length": "1:39:27"
   },
   {
-   "id": "6QcTX1nMiJI",
    "title": "Internship class, day 8",
    "length": "2:00:01"
   },
   {
-   "id": "U25NgkVKmgQ",
    "title": "Internship class, day 9",
    "length": "1:45:58"
   },
   {
-   "id": "HzLQxxqE0Ic",
    "title": "Internship class, day 10",
    "length": "47:49"
   },
   {
-   "id": "YuFbA9Na0ck",
    "title": "Internship class, day 11",
    "length": "1:45:55"
   },
   {
-   "id": "Cdnuu9wjs48",
    "title": "Internship class, day 12",
    "length": "1:44:52"
   },
   {
-   "id": "MCU3f-vRfMI",
    "title": "Internship class, day 13",
    "length": "1:53:24"
   },
   {
-   "id": "dwUtuOoa9P8",
    "title": "Internship class, day 14",
    "length": "1:44:12"
   },
   {
-   "id": "j1ZjFvRNvXw",
    "title": "Internship class, day 15",
    "length": "1:32:16"
   },
   {
-   "id": "CQOp7sGZBwo",
    "title": "Internship class, day 16",
    "length": "1:34:56"
   },
   {
-   "id": "wMtGKVTuhIA",
    "title": "Internship class, day 17",
    "length": "1:46:15"
   },
   {
-   "id": "hbRIF9txa0s",
    "title": "Internship class, day 18",
    "length": "1:32:57"
   },
   {
-   "id": "zf7wrQDGr38",
    "title": "Internship class, day 19",
    "length": "1:13:04"
   },
   {
-   "id": "c0NtA4IqAUU",
    "title": "Internship class, day 20",
    "length": "1:25:31"
   },
   {
-   "id": "tYw-TSsNYhU",
    "title": "Internship class, day 21",
    "length": "1:37:05"
   },
   {
-   "id": "DtP960iWkbc",
    "title": "Internship class, day 22",
    "length": "1:08:00"
   },
   {
-   "id": "gyzQkr34RX8",
    "title": "Internship class, day 23",
    "length": "1:22:23"
   }
@@ -857,31 +834,8 @@ const VIDEOS = {
   }
  ],
  "instituteTour": [
-  {
-   "id": "YDGIVLTWs0E",
-   "title": "Institute walkthrough",
-   "length": "3:14"
-  },
-  {
-   "id": "GEBNnsaYTvw",
-   "title": "New building tour, 2025",
-   "length": "2:08"
-  },
-  {
-   "id": "Evw07DEl8uE",
-   "title": "Institute tour, 2024",
-   "length": "2:26"
-  },
-  {
-   "id": "EpPlcLGpZgk",
-   "title": "Institute tour, short",
-   "length": "0:32"
-  },
-  {
-   "id": "t7eA7wP-_eg",
-   "title": "Office tour",
-   "length": ""
-  }
+  {"id": "YDGIVLTWs0E", "title": "Institute tour: our new office", "length": "3:14"},
+  {"id": "Evw07DEl8uE", "title": "Old institute, 2024", "length": "2:26"}
  ],
  "howPlacementHappens": [
   {

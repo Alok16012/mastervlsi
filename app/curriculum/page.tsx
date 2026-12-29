@@ -1,5 +1,5 @@
+/* eslint-disable @next/next/no-html-link-for-pages -- /courses is the client's static page (site/courses.html), not a Next route */
 import type { Metadata } from "next";
-import Link from "next/link";
 import CurriculumPoster from "@/components/CurriculumPoster";
 import PrintButton from "@/components/PrintButton";
 
@@ -19,7 +19,7 @@ export default function CurriculumPage() {
           </div>
           <div className="flex flex-wrap gap-3">
             <PrintButton className="btn btn-primary">Download / print as PDF</PrintButton>
-            <Link href="/courses" className="btn btn-ghost">Back to courses</Link>
+            <a href="/courses" className="btn btn-ghost">Back to courses</a>
           </div>
         </div>
         <CurriculumPoster />

@@ -9,7 +9,7 @@ function card(ids,title,sub,len){const c=el('button','vc');c.type='button';const
 const fill=(id,L)=>{if($(id))$(id).append(...L.map(v=>card([v.id],v.title,'',v.length)))};
 fill('tour',VIDEOS.instituteTour);fill('hw',VIDEOS.howPlacementHappens);fill('ms',VIDEOS.moreStudentVideos);fill('vc',VIDEOS.learningVideos);fill('ab',VIDEOS.aboutVideos);
 document.querySelectorAll('[data-img]').forEach(d=>{const i=new Image();i.onload=()=>{d.textContent='';d.style.backgroundImage='url("'+d.dataset.img+'")';d.setAttribute('role','img');d.setAttribute('aria-label',d.dataset.alt)};i.src=d.dataset.img});
-if($('g')){let m=999;const b=$('b'),q=$('q');const draw=()=>{const s=q.value.trim().toLowerCase(),v=b.getAttribute('aria-pressed')==='true';
+if($('g')){let m=24;const b=$('b'),q=$('q');const draw=()=>{const s=q.value.trim().toLowerCase(),v=b.getAttribute('aria-pressed')==='true';
 const L=STUDENTS.filter(x=>x.show&&(!v||x.video)&&(!s||[x.name,x.placedCompany,x.companyToday,x.college,x.place].join(' ').toLowerCase().includes(s)));$('more').hidden=L.length<=m;
 $('g').replaceChildren(...L.slice(0,m).map(x=>{const c=el('article','c'),t=el('div','top');let p;if(x.photo){p=el('img','ph');p.src=x.photo;p.alt=x.name;p.loading='lazy'}else p=el('div','ph in',x.initials);
 const d=el('div');d.append(el('h3','',x.name),el('div','co','Placed in '+x.placedCompany));t.append(p,d);c.append(t);
@@ -18,5 +18,5 @@ if(x.salaryToday)c.append(el('div','sal','Salary today: '+x.salaryToday+' LPA'))
 if(x.journey.length)c.append(el('div','mt','Journey: '+x.journey.join(' \u2192 ')));
 const k=[x.college,x.place].filter(Boolean);if(k.length){const e=el('div','mt');k.forEach((z,j)=>e.append(el('div','',j||!x.college?'From '+z:z)));c.append(e)}
 if(x.testimonial)c.append(el('blockquote','','\u201c'+x.testimonial+'\u201d'));
-const id=x.video&&vidOf(x.video);if(id){const a=el('button','v','\u25b6 Watch video');a.type='button';a.setAttribute('aria-label','Watch video of '+x.name);a.onclick=()=>play([id],x.name);c.append(a)}if(window.story&&(x.wishes||x.letters||x.testimonial)){const z=el('button','v full','Full story');z.type='button';z.onclick=()=>story(x);c.append(z)}return c}))};
-q.oninput=()=>{m=999;draw()};b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');m=999;draw()};$('more').onclick=()=>{m+=48;draw()};draw()}
+const bt=el('div','bt');const id=x.video&&vidOf(x.video);if(id){const a=el('button','v','\u25b6 Watch video');a.type='button';a.setAttribute('aria-label','Watch video of '+x.name);a.onclick=()=>play([id],x.name);bt.append(a)}if(window.story&&(x.wishes||x.letters||x.testimonial)){const z=el('button','v full','Full story');z.type='button';z.onclick=()=>story(x);bt.append(z)}if(bt.children.length)c.append(bt);return c}))};
+q.oninput=()=>{m=24;draw()};b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');m=24;draw()};$('more').onclick=()=>{m+=48;draw()};draw()}

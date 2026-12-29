@@ -115,4 +115,12 @@ export const paths: { stage: string; goal: string; courses: string[] }[] = [
 export const courseByTitle = (title: string) =>
   courses.find((c) => c.title.toLowerCase() === title.toLowerCase());
 
-export const brochureHref = "/media/MasterVLSI-Detailed-Syllabus.pdf";
+/** The client's detailed syllabus PDF (site/syllabus/) for a course's track. The common brochure is not linked any more. */
+export function syllabusHref(category: string): string {
+  const file: Record<string, string> = {
+    "Physical design": "physical-design",
+    "DFT and DFx": "dft",
+    "Analog and layout": "analog-design-and-layout",
+  };
+  return `/syllabus/mastervlsi-${file[category] ?? "design-and-verification"}-detailed.pdf`;
+}

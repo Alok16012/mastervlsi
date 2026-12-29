@@ -50,6 +50,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <Footer />
+        {/* The client's visitor count (README 1.10): every page has count.js before </body>. */}
+        {/* config.js holds FORM_API, which count.js reads. */}
+        <script src="/config.js" defer />
+        <script src="/count.js" defer />
       </body>
     </html>
   );

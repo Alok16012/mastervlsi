@@ -6,5 +6,7 @@ window.MV={
   INTERN_API:'',  // free internship portal. Leave empty: it then uses FORM_API
   VERIFY_API:'',  // checks an internship number. Leave empty: it then uses FORM_API
   FORM_API:'',    // saves the register form in the database, for example '/api/lead'
-  APP_FILE:'app/MasterVLSI.exe'
+  WA_FREE:['https://chat.whatsapp.com/Dx6R8bXKB4y66GclHVAQU8', 'https://chat.whatsapp.com/G1fkwZG8MydKns8VulFcqK', 'https://chat.whatsapp.com/GAxfp9p0Op4CTXVwfJAsQL'],   // WhatsApp groups, free internship. The first one is the main button
+ WA_PAID:['https://chat.whatsapp.com/BQ9421VranAAWfFjV8Jaa9', 'https://chat.whatsapp.com/EeAbEB2qVFxAFtA5Fw8wV4', 'https://chat.whatsapp.com/Kh8Xn6RfgM61e3Hpfr8ydn'],   // paid internship
+ APP_FILE:'app/MasterVLSI.exe'
 };

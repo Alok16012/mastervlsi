@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-html-link-for-pages -- /courses is the client's static page (site/courses.html), not a Next route */
 import type { Metadata } from "next";
 import Link from "next/link";
 import TrackAnimation from "@/components/TrackAnimation";
@@ -5,7 +6,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { CtaBand } from "@/components/ui";
 import { site, waLink } from "@/lib/data";
-import { brochureHref, categories, courseBySlug, courses } from "@/lib/syllabus";
+import { courseBySlug, courses, syllabusHref } from "@/lib/syllabus";
 
 export function generateStaticParams() {
   return courses.map((c) => ({ slug: c.slug }));
@@ -34,7 +35,6 @@ async function CourseContent({ params }: { params: Promise<{ slug: string }> }) 
   const c = courseBySlug(slug);
   if (!c) notFound();
 
-  const cat = categories.find((x) => x.name === c.category);
   const topics = c.modules.reduce((n, m) => n + m.topics.length, 0);
   const related = courses.filter((x) => x.category === c.category && x.slug !== c.slug);
   const facts = [
@@ -52,9 +52,9 @@ async function CourseContent({ params }: { params: Promise<{ slug: string }> }) 
             <nav aria-label="Breadcrumb" className="text-[0.82rem] text-slate">
               <a href="/" className="hover:text-volt">Home</a>
               <span className="mx-1.5">/</span>
-              <Link href="/courses" className="hover:text-volt">Courses</Link>
+              <a href="/courses" className="hover:text-volt">Courses</a>
               <span className="mx-1.5">/</span>
-              <Link href={`/courses#${cat?.slug ?? ""}`} className="hover:text-volt">{c.category}</Link>
+              <span>{c.category}</span>
             </nav>
             <div className="mt-4 flex flex-wrap items-center gap-2">
               <span className="rounded-full bg-[#ecebff] px-3 py-1 text-[0.75rem] font-bold uppercase tracking-[0.04em] text-volt-deep">{c.category}</span>
@@ -87,8 +87,8 @@ async function CourseContent({ params }: { params: Promise<{ slug: string }> }) 
               >
                 Ask on WhatsApp ↗
               </a>
-              <a href={brochureHref} target="_blank" rel="noopener noreferrer" className="rounded-full border border-edge-2 bg-white px-4 py-2.5 text-center text-[0.92rem] font-semibold hover:border-volt hover:text-volt-deep">
-                Download full syllabus (PDF)
+              <a href={syllabusHref(c.category)} target="_blank" rel="noopener noreferrer" className="rounded-full border border-edge-2 bg-white px-4 py-2.5 text-center text-[0.92rem] font-semibold hover:border-volt hover:text-volt-deep">
+                Download the syllabus (PDF)
               </a>
             </div>
             <p className="mt-4 text-[0.82rem] text-[#5f6570]">
@@ -201,7 +201,7 @@ async function CourseContent({ params }: { params: Promise<{ slug: string }> }) 
           <div className="wrap">
             <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
               <h2 className="display t-2">More in {c.category}</h2>
-              <Link href="/courses" className="arrow-link">All courses →</Link>
+              <a href="/courses" className="arrow-link">All courses →</a>
             </div>
             <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {related.map((r) => (

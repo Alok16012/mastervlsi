@@ -8,14 +8,12 @@ const face=(x,on)=>{const c=el('button','fc');c.type='button';if(x.photo){const 
 const FB=INTERNS.map(x=>({id:x.videos[0],t:x.name,s:x.college}));
 rail('fbrow',INTERNS.map((x,i)=>face(x,()=>chain(FB,i,'PLTEW9EvjltsME1Pan9W-8s4BA1c3Tj_b-'))));
 if($('fball'))$('fball').onclick=()=>chain(FB,0,'PLTEW9EvjltsME1Pan9W-8s4BA1c3Tj_b-');
-const CL=VIDEOS.internshipClasses.map(v=>({id:v.id,t:v.title,s:''}));
-rail('clrow',CL.map((v,i)=>{const c=el('button','dy');c.type='button';c.append(el('b','',v.t.replace('Internship class, ','').replace('day','Day')),el('em','','\u25b6 Watch'));c.onclick=()=>chain(CL,i,'PLTEW9EvjltsOV7_m6FrIU8LEFWt24cSeh');return c}));
 /* videos stored on this website */
 document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{const v=el('video');v.src=b.dataset.v;v.controls=v.autoplay=v.playsInline=true;v.muted=true;document.querySelectorAll('video').forEach(x=>x.pause());$('fr').replaceChildren(v);$('cap').textContent=b.dataset.t;$('yt').hidden=true;D.addEventListener('close',()=>$('yt').hidden=false,{once:true});D.showModal()});
 /* everything about one placed student in one place */
 window.story=x=>{const f=el('div','sty'),h=el('div','sh');if(x.photo){const i=new Image();i.src=x.photo;i.alt=x.name;h.append(i)}else h.append(el('span','ini',x.initials));const d=el('div');d.append(el('h3','',x.name),el('p','pco',x.journey.length?x.journey.join(' \u2192 '):x.placedCompany));if(x.college)d.append(el('p','',x.college));if(x.place)d.append(el('p','','From '+x.place));h.append(d);f.append(h);
 if(x.testimonial)f.append(el('h4','','In the student\u2019s words'),el('blockquote','','\u201c'+x.testimonial+'\u201d'));
-if(x.letters){f.append(el('h4','','Call letter and offer letter'));const l=el('div','ls');x.letters.forEach(k=>{const i=new Image();i.src='letters/'+k+'.jpg';i.alt='Letter received by '+x.name+', private details hidden';i.loading='lazy';l.append(i)});f.append(l)}
+if(x.letters){f.append(el('h4','','Call letter and offer letter'));const l=el('div','ls');x.letters.forEach(k=>{const i=new Image();i.src='letters/'+k+'.jpg';i.alt='Letter received by '+x.name+'';i.loading='lazy';l.append(i)});f.append(l)}
 if(x.wishes){f.append(el('h4','','Wishes from our student group'));const w=el('div','ws');x.wishes.forEach(t=>w.append(el('i','',t)));f.append(w)}
 const id=x.video&&vidOf(x.video);if(id){const b=el('button','v','\u25b6 Watch video feedback');b.type='button';b.onclick=()=>{D.close();play([id],x.name)};f.append(b)}
 $('fr').classList.add('st');$('fr').replaceChildren(f);$('cap').textContent='';$('yt').hidden=true;D.addEventListener('close',()=>$('yt').hidden=false,{once:true});D.showModal();D.scrollTop=0};

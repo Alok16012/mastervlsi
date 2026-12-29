@@ -38,7 +38,7 @@ const sections: { title: string; body: ReactNode }[] = [
           <li>Any message you send us through our enquiry forms, WhatsApp, phone or email.</li>
         </ul>
         <p>
-          When you submit a lead form on Facebook or Instagram, Meta shares the answers you provide in that form with
+          When you submit a lead form on Facebook or Instagram, Meta (Facebook) shares the answers you provide in that form with
           us. When you message us on WhatsApp, we receive your WhatsApp number, display name and the messages you send.
         </p>
         <p>

@@ -3,11 +3,12 @@ import { site } from "@/lib/data";
 
 // Mirrors the footer of the client's pages (site/*.html), so every page of the website matches.
 const quick = [
-  ["Brochure and syllabus", "/compare-institutes"],
+  ["Syllabus of each course", "/compare-institutes"],
   ["Check an internship number", "/verify"],
-  ["For colleges", "/register#college"],
-  ["Corporate training", "/register#corporate"],
-  ["Work with us", "/register#job"],
+  ["For colleges", "/for-colleges"],
+  ["Corporate training", "/corporate-training"],
+  ["Jobs at MasterVLSI", "/careers"],
+  ["Internship with stipend", "/register#stipend"],
   ["Google reviews", "https://search.google.com/local/reviews?placeid=ChIJz6gl3u0RrjsRQpv9WEEXPNo"],
 ];
 
@@ -53,9 +54,6 @@ export default function Footer() {
           <p className="mt-1 space-y-1">
             <a href="tel:+917892155615" className="block hover:text-volt">78921 55615</a>
             <a href="tel:+918431520978" className="block hover:text-volt">84315 20978</a>
-          </p>
-          <p className="mt-3">
-            <a href={`mailto:${site.email}`} className="hover:text-volt">{site.email}</a>
           </p>
         </div>
 

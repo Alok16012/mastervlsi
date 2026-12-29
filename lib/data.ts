@@ -22,10 +22,9 @@ export const site = {
   community: "https://chat.whatsapp.com/K5qG7bLUNyh9xKG0Nex52K",
   social: {
     YouTube: "https://www.youtube.com/@mastervlsi2526",
-    LinkedIn: "https://www.linkedin.com/company/106502125/",
     Instagram: "https://www.instagram.com/mastervlsi/",
     Facebook: "https://www.facebook.com/Mastervlsi/",
-    X: "https://x.com/MasterVlsi",
+    LinkedIn: "https://www.linkedin.com/company/106502125/",
   },
 };
 

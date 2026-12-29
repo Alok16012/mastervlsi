@@ -1,0 +1,3 @@
+/* Counts one visitor a day from one browser, and Windows app downloads. Only a number: no name, no phone number. It needs FORM_API in config.js. */
+{const go=()=>{const u=(window.MV||{}).FORM_API;if(!u)return;const d=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'}),c=k=>{try{if(localStorage.getItem('mv-c-'+k)===d)return;localStorage.setItem('mv-c-'+k,d)}catch{}fetch(u,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({count:k}),keepalive:true}).catch(()=>{})};c('site');document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('a[href$=".exe"],#dw'))c('exe')})};
+if(window.MV)go();else{const s=document.createElement('script');s.src='config.js';s.onload=go;document.head.append(s)}}
