@@ -371,7 +371,7 @@ export const journey = [
 
 export const faqs = [
   { q: "I'm from a non-VLSI background. Can I still join?", a: "Yes. We start every cohort with a 3-week digital-electronics and Verilog ramp so anyone with a basic CS/ECE foundation can catch up before the main modules begin." },
-  { q: "How long is the program?", a: "Six months of structured cohort, plus one year of validity for revisions, mock interviews and post-placement support." },
+  { q: "How long is the program?", a: "Six months, with the basics and the advanced topics. Reach your targets on time, and you can get complimentary extra months." },
   { q: "Is the course live or recorded?", a: "Live, mentor-led and capped at small batches. Every session is also recorded so you can revisit any topic on your own timeline." },
   { q: "What does the placement process look like?", a: "Direct alumni referrals to hiring managers at partner companies. Most students close their first offer within 30–45 days of completing the core modules." },
   { q: "Is accommodation available near the institute?", a: "Yes. There are co-living, girls' and boys' PGs within 10 m to 200 m of the institute. The Campus page lists each one with a contact number." },

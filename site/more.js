@@ -13,11 +13,9 @@ document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{const v=el('vide
 /* everything about one placed student in one place */
 window.story=x=>{const f=el('div','sty'),h=el('div','sh');if(x.photo){const i=new Image();i.src=x.photo;i.alt=x.name;h.append(i)}else h.append(el('span','ini',x.initials));const d=el('div');d.append(el('h3','',x.name),el('p','pco',x.journey.length?x.journey.join(' \u2192 '):x.placedCompany));if(x.college)d.append(el('p','',x.college));if(x.place)d.append(el('p','','From '+x.place));h.append(d);f.append(h);
 if(x.testimonial)f.append(el('h4','','In the student\u2019s words'),el('blockquote','','\u201c'+x.testimonial+'\u201d'));
-if(x.letters){f.append(el('h4','','Call letter and offer letter'));const l=el('div','ls');x.letters.forEach(k=>{const i=new Image();i.src='letters/'+k+'.jpg';i.alt='Letter received by '+x.name+'';i.loading='lazy';l.append(i)});f.append(l)}
 if(x.wishes){f.append(el('h4','','Wishes from our student group'));const w=el('div','ws');x.wishes.forEach(t=>w.append(el('i','',t)));f.append(w)}
 const id=x.video&&vidOf(x.video);if(id){const b=el('button','v','\u25b6 Watch video feedback');b.type='button';b.onclick=()=>{D.close();play([id],x.name)};f.append(b)}
 $('fr').classList.add('st');$('fr').replaceChildren(f);$('cap').textContent='';$('yt').hidden=true;D.addEventListener('close',()=>$('yt').hidden=false,{once:true});D.showModal();D.scrollTop=0};
-/* call letters wall */
-if($('lwall')){let all=false;const dr=()=>{$('lwall').replaceChildren(...LETTERS.slice(0,all?999:innerWidth<700?6:12).map(([k,c,w])=>{const f=el('figure'),i=new Image();i.src='letters/'+k+'.jpg';i.alt=c+', '+w;i.loading='lazy';f.append(i);const p=el('figcaption');p.append(el('b','',c),el('span','',w));f.append(p);return f}));$('lmore').hidden=all};dr();$('lmore').onclick=()=>{all=true;dr()}}}
+}
 /* redraw the student cards, now that the full stories are ready */
 if($('q'))$('q').oninput();

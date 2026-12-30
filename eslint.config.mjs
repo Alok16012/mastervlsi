@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    ".next-export/**",
+    // A ready-made library (jsPDF), not our code:
+    "site/js/**",
   ]),
 ]);
 

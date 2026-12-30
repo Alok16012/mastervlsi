@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import NearbyFinder from "@/components/NearbyFinder";
-import { CtaBand, PageHero, SectionHead, fmtPhone, tel } from "@/components/ui";
-import { neighbours, officeContacts, site } from "@/lib/data";
+import { CtaBand, PageHero, SectionHead } from "@/components/ui";
+import { neighbours, site } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Campus, Connectivity & PG Accommodation",
@@ -32,16 +32,7 @@ export default function Campus() {
               <p className="eyebrow">Getting here &amp; staying nearby</p>
               <h2 className="display t-1 mt-3">Nearby locations, PGs and food.</h2>
             </div>
-            <p className="text-[0.92rem] text-slate">
-              Need help choosing a PG?{" "}
-              {officeContacts.slice(0, 1).map((c, i) => (
-                <span key={c.name}>
-                  {i > 0 && " · "}
-                  {c.name}{" "}
-                  <a href={tel(c.phone)} className="mono font-semibold text-volt-deep">{fmtPhone(c.phone)}</a>
-                </span>
-              ))}
-            </p>
+            <p className="text-[0.92rem] text-slate max-w-[46ch]">Call the PG directly. Tell them the date you are coming for your internship or course, and how many days you will stay. Ask for the available beds and the price: the per day rate for a short stay, or the per month rate for a longer stay.</p>
           </div>
           <NearbyFinder />
         </div>
