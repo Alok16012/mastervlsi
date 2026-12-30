@@ -3,29 +3,44 @@ window.MVFAQ=[
 [
 "Internship",
 "Who can attend the internship? Is there any restriction?",
-"There is no restriction. Anyone can attend: any university, any college, any branch and any state. VTU students also apply on the VTU portal. All others register only on this website."
+"There is no restriction. Anyone can attend: any university, any college, any branch and any state. Everyone registers on this website. New VTU students take it as a custom internship."
+],
+[
+"Internship",
+"I registered. Where do I download my offer letter again?",
+"Open www.mastervlsi.com/letter, or press Download my offer letter on the internship page. Type the same mobile number and register number (USN), and press the button. You do not need the app or a full profile for this letter. On the phone, the file is in the Files app, in Downloads. You can also send it to your own WhatsApp or mail from the same page. Submit it to your college now. For the one with seal and signature, complete your profile 100%. It opens at once."
 ],
 [
 "Internship",
 "What is the first step?",
-"If you belong to VTU, apply to MasterVLSI on the VTU Internship Portal, vtu.internyet.in. If you belong to any other university, apply here on our website: press Get My Offer Letter and register."
+"Register on this website: press Get My Offer Letter and fill 8 details. The offer letter opens at once. VTU students: our seats on the VTU portal are full now, so give this letter to your college and ask for a custom internship. If you already applied on vtu.internyet.in, check your offer letter there."
 ],
 [
 "Internship",
 "My status shows Ongoing, but I cannot see my offer letter. What should I do?",
-"Open MasterVLSI in your VTU portal and check for the offer letter there. If you cannot download it, register on this website and take the plain letter at once. For seal and signature, complete your profile 100%. If you still need help, send your name, register number (USN) and a screenshot to Deepika, 84315 20978, or 90192 32425."
+"Open MasterVLSI in your VTU portal and check for the offer letter there. If you cannot download it, register on this website and take the offer letter at once. It is enough to submit to your college. For seal and signature, complete your profile 100%. It opens at once. If you still need help, send your name, register number (USN) and a screenshot to our office, 84315 20978, 90192 32425 or 78921 55615."
 ],
 [
 "Internship",
 "My college needs the letter before a last date. What should I do?",
-"Register on this website and download the plain letter now. Then send your name, register number (USN) and the last date of your college to Deepika, 84315 20978, or 90192 32425, so that we check yours first."
+"Register on this website and download the offer letter now. Then send your name, register number (USN) and the last date of your college to our office, 84315 20978, 90192 32425 or 78921 55615, so that we check yours first."
 ],
 [
 "Internship",
 "The portal says the limit is reached or the applications are closed. How do I apply?",
-"Check the portal again after some time, because seats can open again. Send your name, register number (USN) and a screenshot to Deepika, 84315 20978, or 90192 32425. Meanwhile, register on this website and take the plain letter."
+"Our seats on the VTU portal are full. Please take a custom internship. Register on this website, take the offer letter, and submit it to your college. Then ask your internship coordinator how to proceed. If your college agrees, you can complete your free internship with us."
 ],
 [
+"Internship",
+"Free seats are full. Can I move to the paid internship?",
+"Yes. Apply for the paid internship on the VTU portal and pay there, only on the portal. Our office checks it and approves it at once. First compare free and paid on this website, then decide yourself. After the approval, it cannot be changed."
+],
+[
+"Internship",
+"When will you approve my free internship on the VTU portal?",
+"VTU gave us a limited number of free seats, and all of them are given. We can approve more only when VTU gives us extra free seats. We will inform you in the WhatsApp group."
+],
+["I watched the video. What should I do next?", "Decide free or paid, register, read these questions, and complete your profile 100%. Our office then checks and approves you in the portal. Call only if something is still not clear."],["When should I call the office?", "Only after 3 things: you watched the full video, you read the frequently asked questions, and your profile is 100% complete. Then call any one number, 84315 20978, 90192 32425 or 78921 55615, if your VTU portal still does not show Offer Released, or if your question is not answered. After these 3 things, most doubts are clear, and it is easy for us to help you."],["My college does not need the VTU portal. How do I get my offer letter?", "Register on this website and press Yes to confirm. The offer letter downloads at once, on the same page. No app is needed. You can submit it to your college now. For the one with seal and signature, complete your profile 100%. It opens at once."],["I accepted the offer on the VTU portal. What is next?", "Register on this website also, with the same name and USN. Join any one WhatsApp group, complete your profile in the app, and wait for the start date. The date comes in your WhatsApp group and in your profile."],["What do I do each day in the internship?", "One recorded class opens every working day, Monday to Friday. Watch it, and your attendance is marked by itself. You come to our institute for at least 1 week and do one project. In the paid internship, you also get live classes and the AI-driven lab."],["Will MasterVLSI give the external guide marks for Review 1 and Review 2?", "Yes. Ask your mentor to send the marks format of your college through the mentor link in your app. The evaluation sheet is filled and signed at our office."],["My college has its own form (annexure). Who fills it?", "First complete your profile. The company details for the form are ready in Documents. For our signature and seal, bring the form to our office, or ask your mentor to send it through the mentor link."],[
 "Internship",
 "Is the internship online, offline or hybrid? Do I come to the office daily?",
 "It is hybrid. In the free internship, the recorded classes are online, one every working day, and you come to our institute for at least 1 week. You do not have to come daily. In the paid internship, you also get live classes and the AI-driven lab."
@@ -33,7 +48,7 @@ window.MVFAQ=[
 [
 "Internship",
 "Can I change from Design Verification to Physical Design?",
-"Our posts on the VTU portal are for VLSI and Design Verification. Before you accept or pay, please talk to Deepika, 84315 20978, or 90192 32425."
+"Our posts on the VTU portal are for VLSI and Design Verification. Before you accept or pay, please talk to our office, 84315 20978, 90192 32425 or 78921 55615."
 ],
 [
 "Internship",
@@ -48,7 +63,7 @@ window.MVFAQ=[
 [
 "Internship",
 "Is there a stipend internship?",
-"Yes, for a few positions. Register, complete your profile and open Home in the app. If positions are open, you see \"Do you want a stipend internship?\" there. Apply with your resume. It is only for students who are ready to do all the work given to them. Boys get accommodation. Girls need to arrange their own stay. The office selects after checking your profile and resume."
+"Yes, for a few positions. First join the free or paid internship and complete your profile. If positions are open, you see \"Stipend internship\" on Home in the app. Press Yes, agree to our terms and conditions, and send your resume. Our office checks it. If they like your profile, they contact you with the terms. If you agree, you get one more offer letter, for the stipend internship with the amount. Till then, your present internship continues. It is only for students who are ready to do all the work given to them. Boys get accommodation. Girls need to arrange their own stay. The office selects after checking your profile and resume."
 ],
 [
 "Internship",
@@ -58,27 +73,27 @@ window.MVFAQ=[
 [
 "Internship",
 "How do students of autonomous colleges, deemed and other universities get the offer letter?",
-"The offer letter is made only on this website. Press Get My Offer Letter. Register, and the plain letter opens at once. For seal and signature, complete your profile 100% and send it for verification."
+"The offer letter is made only on this website. Press Get My Offer Letter. Register, and the offer letter opens at once. For the VTU internship it is enough to submit to your college. For the one with seal and signature, complete your profile 100%. It opens at once."
 ],
 [
 "Internship",
 "My offer is not released yet on the VTU portal. What should I do?",
-"Please wait 24 to 36 hours. After that, send your name, register number (USN) and a screenshot of the status to Deepika, 84315 20978, or to 90192 32425. If your college needs a letter now, register on this website and download the plain letter at once. The letter is for your college. The VTU registration is done only on the VTU portal."
+"Please wait 24 to 36 hours. After that, send your name, register number (USN) and a screenshot of the status to our office, 84315 20978, 90192 32425 or 78921 55615. If your college needs a letter now, register on this website and download the offer letter at once. The letter is for your college. The VTU registration is done only on the VTU portal."
 ],
 [
 "Internship",
 "I cannot apply on the VTU portal. What should I do?",
-"Take a screenshot and check your register number (USN) and college name first. Show it to the internship coordinator of your college, because the coordinator can contact VTU for you. Also send it with your register number (USN) to Deepika, 84315 20978, or to 90192 32425. Meanwhile, register here, take the offer letter and show it to your HOD. As per VTU, the registration is open until 11 January 2027."
+"Our seats on the VTU portal are full, so take a custom internship. Register here, take the offer letter, show it to your HOD, and ask your internship coordinator how to proceed. As per VTU, the registration is open until 11 January 2027. For help, message our office, 84315 20978, 90192 32425 or 78921 55615."
 ],
 [
 "Internship",
 "Can I join MasterVLSI as a custom internship?",
-"Please check with the internship coordinator of your college. Last year many colleges added MasterVLSI as a custom internship from the coordinator login. First apply directly on vtu.internyet.in, because MasterVLSI is already listed there. If you cannot apply, give our offer letter to your coordinator and ask. This year VTU gave new rules for custom internships (circular 5392, 21 December 2026), so your coordinator and VTU decide. Start only after you see the VTU approval on the portal, so that your credits are safe."
+"Yes, if your college agrees. Register here, take the offer letter and submit it to your college. Then ask your internship coordinator how to proceed. Last year many colleges added MasterVLSI as a custom internship from the coordinator login. This year VTU gave new rules for custom internships (circular 5392, 21 December 2026), so your college and VTU decide. Start only after they approve, so that your credits are safe."
 ],
 [
 "Internship",
 "I am a VTU student. Is the letter from this website enough?",
-"Please also get your offer released on the VTU portal. VTU follows its own portal, so keep both letters. If you have a doubt, ask the internship coordinator of your college."
+"The letter is for your college. For the VTU credits, your college must also accept it as a custom internship. Ask your internship coordinator. If your offer is already released on the VTU portal, accept it there also."
 ],
 [
 "Internship",
@@ -93,7 +108,7 @@ window.MVFAQ=[
 [
 "Internship",
 "How do I get the offer letter with seal and signature?",
-"Sign in to the MasterVLSI app, complete your profile 100% and send it for verification. Our office checks it. After the approval, you can download it in the app. In the paid internship, the office also checks your payment. The plain letter is there for everybody from the first day."
+"Sign in to the MasterVLSI app and complete your profile 100%. In the free internship, the letter with seal and signature opens at once. In the paid internship, it opens after the office checks your payment. Later our office checks your details, and the word Verified comes on your profile by itself. You do not have to call for it. The offer letter is there for everybody from the first day. For the VTU internship it is enough to submit to your college. For the one with seal and signature, complete your profile 100%. It opens at once."
 ],
 [
 "Internship",
@@ -133,7 +148,7 @@ window.MVFAQ=[
 [
 "Internship",
 "Can I ask a doubt in the app?",
-"Yes. Open Ask a question in the app. Ask one question at a time. Common questions are answered at once, and our team answers the others. If you still have a doubt, speak to our internship coordinator, Deepika, on 84315 20978. If you cannot reach her, 90192 32425."
+"Yes. Open Ask a question in the app. Ask one question at a time. Common questions are answered at once, and our team answers the others. If you still have a doubt, speak to our office on 84315 20978, 90192 32425 or 78921 55615."
 ],
 [
 "Internship",
@@ -143,12 +158,12 @@ window.MVFAQ=[
 [
 "Internship",
 "What is the difference between the free and the paid internship?",
-"The free internship has recorded classes. The paid internship also has live classes with a real chip engineer, and the AI-driven lab, every day. See the table on this page for everything that you get."
+"The free internship has recorded classes. You learn every day only with the portal. The paid internship also has live classes with a real chip engineer, daily interaction with people who work in the industry, and the AI-driven lab. In the free internship you do not get these. See the table on this page for everything that you get."
 ],
 [
 "Internship",
-"Can I change from free to paid in the middle?",
-"No. Decide properly before your classes start. After that, free stays free and paid stays paid. The facilities of each one are clearly mentioned, and they cannot be changed for any reason."
+"Can I change from free to paid?",
+"Yes, but only before our office approves your free internship. Sign in to the student app, open Free, paid and regular course on Home, and press Change me to the paid internship. VTU students pay only on the VTU portal and upload the payment slip in the app. Other students call our office on any one number, 84315 20978, 90192 32425 or 78921 55615, pay, and upload the payment slip. After our office checks it, you become a paid intern. After your free internship is approved, it cannot be changed. Paid to free is also not possible. So decide properly before you submit your full profile. In the free internship you do not get live classes, daily interaction with the trainer and working engineers, or the AI-driven lab. You learn every day only with the portal."
 ],
 [
 "Internship",
@@ -158,7 +173,17 @@ window.MVFAQ=[
 [
 "Internship",
 "Which topics will be covered?",
-"Please check the row What you learn in the table of free and paid on this page."
+"Digital design, Linux, ASIC flow, and an understanding of Verilog, SystemVerilog and UVM, with one project. In the paid internship, also SoC verification and high-speed protocols as per the industry."
+],
+[
+"Internship",
+"What activities and responsibilities do I have during the internship?",
+"Complete the class of each working day in the student portal and practise it, come to our institute for the compulsory week and complete one project, write your internship diary and report in the format of your college, and attend the reviews of your college. Page 2 of your offer letter has all of this."
+],
+[
+"Internship",
+"How many days at the office, and how many days online?",
+"At our institute: at least 1 week, Monday to Friday, compulsory. All other working days are online, with one recorded class a day in the student portal. In the paid internship, you also get live classes and you can use our lab on every working day."
 ],
 [
 "Internship",
@@ -173,12 +198,27 @@ window.MVFAQ=[
 [
 "Internship",
 "When will the internship start?",
-"Normally at the beginning of February. Last year we started around 3 February. This year we wait for the next circular and the go-ahead from VTU. The date comes in your WhatsApp group and in your profile."
+"Last year it started in the first week of February. This year it may be the same. But we wait for the new guidelines of VTU, and if anything changes, we will inform you. The date comes in your WhatsApp group and in your profile."
 ],
 [
 "Internship",
 "How long is the internship? Can I extend it?",
-"It is a 3-month internship. It cannot be extended."
+"Last year it was a 3-month internship. This year it may be the same. If the new VTU guidelines ask for more weeks, we will inform you."
+],
+[
+"Internship",
+"What are the daily working hours of the internship?",
+"Last year it was 2 hours a day. This year it may be the same. If the new VTU guidelines change anything, we will inform you in your WhatsApp group."
+],
+[
+"Internship",
+"I am selected on the VTU portal. What are the joining instructions?",
+"Accept the offer on the VTU portal. Register on this website, join any one WhatsApp group, and complete your profile 100%. We send the joining date and the other instructions after the new VTU guidelines come. Kindly wait till then."
+],
+[
+"Internship",
+"Why can you not tell the exact dates now?",
+"VTU gives new guidelines every year. We can confirm the date, the daily hours and the duration only after VTU tells us. Till then, we can only tell how it was last year: first week of February, 2 hours a day, 3 months."
 ],
 [
 "Internship",
@@ -229,6 +269,51 @@ window.MVFAQ=[
 "Internship",
 "Do I need an internship diary and a report?",
 "Your university decides this. VTU students keep the internship diary as per the VTU rules. Please ask the internship coordinator of your college for the format."
+],
+[
+"Internship",
+"Is it confirmed for 90 working days?",
+"Last year it was a 3-month internship. This year the number of days will be as per the new VTU guidelines. We will inform you as soon as VTU tells us. In your profile, please tell us how many weeks your college asks for."
+],
+[
+"Internship",
+"When are Review 1 and Review 2? Who gives the external guide marks?",
+"Your college decides the dates. Last year Review 1 was in the middle of April for some colleges, and Review 2 in the first week of May. The external guide of MasterVLSI gives the marks. Ask your internal guide to send the date, the meeting link and the marks sheet early, through the mentor link in your app."
+],
+[
+"Internship",
+"What does the external guide look at for the marks?",
+"In the format of one college last year: technical knowledge, completed work, communication, punctuality and work ethics, team work, project planning and self learning. So watch every class, finish your project, write your diary and keep good attendance."
+],
+[
+"Internship",
+"My college asks for a joining report, a visit report or industry feedback. Where do I get them?",
+"Complete your profile. Then open Documents in the app. The joining report, the faculty visit report and the industry feedback form are ready there, with your details. If your college has its own format, print it and bring it to our office, or ask your guide to send it through the mentor link."
+],
+[
+"Internship",
+"How can my mentor, HOD or principal see my progress?",
+"In the student app, open For my college mentor. There are two links: one for the mentor, and one for the HOD or principal. They fill it once with their official email ID. After our office approves it, their private link comes to that email ID. The mentor sees all the students who gave that mentor. The HOD sees all the students of the department. The principal sees all the students of the college."
+],
+[
+"Internship",
+"My college is autonomous or deemed. Do I need the VTU portal?",
+"Ask your HOD or internship coordinator. Many such colleges accept our offer letter directly, and then you do not need the VTU portal. In the registration form, tell us if your college needs it. The portal seats are limited, so we give them to the students whose college needs the portal."
+],
+[
+"Internship",
+"Can my college faculty visit MasterVLSI?",
+"Yes. Your faculty can visit our institute. Please tell our office the date before the visit."
+],
+[
+"Internship",
+"Is there an orientation or a joining meeting?",
+"Last year we had an online session at the end of January, before the classes started. This year it may be the same. We will inform you in the WhatsApp group."
+],
+[
+"Internship",
+"A company asks to verify my internship after some years. What should I do?",
+"Give them your internship number. They can check it on the page Check an internship at any time."
 ],
 [
 "Internship",
