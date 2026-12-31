@@ -40,10 +40,10 @@ window.MVFAQ=[
 "When will you approve my free internship on the VTU portal?",
 "VTU gave us a limited number of free seats, and all of them are given. We can approve more only when VTU gives us extra free seats. We will inform you in the WhatsApp group."
 ],
-["I watched the video. What should I do next?", "Decide free or paid, register, read these questions, and complete your profile 100%. Our office then checks and approves you in the portal. Call only if something is still not clear."],["When should I call the office?", "Only after 3 things: you watched the full video, you read the frequently asked questions, and your profile is 100% complete. Then call any one number, 84315 20978, 90192 32425 or 78921 55615, if your VTU portal still does not show Offer Released, or if your question is not answered. After these 3 things, most doubts are clear, and it is easy for us to help you."],["My college does not need the VTU portal. How do I get my offer letter?", "Register on this website and press Yes to confirm. The offer letter downloads at once, on the same page. No app is needed. You can submit it to your college now. For the one with seal and signature, complete your profile 100%. It opens at once."],["I accepted the offer on the VTU portal. What is next?", "Register on this website also, with the same name and USN. Join any one WhatsApp group, complete your profile in the app, and wait for the start date. The date comes in your WhatsApp group and in your profile."],["What do I do each day in the internship?", "One recorded class opens every working day, Monday to Friday. Watch it, and your attendance is marked by itself. You come to our institute for at least 1 week and do one project. In the paid internship, you also get live classes and the AI-driven lab."],["Will MasterVLSI give the external guide marks for Review 1 and Review 2?", "Yes. Ask your mentor to send the marks format of your college through the mentor link in your app. The evaluation sheet is filled and signed at our office."],["My college has its own form (annexure). Who fills it?", "First complete your profile. The company details for the form are ready in Documents. For our signature and seal, bring the form to our office, or ask your mentor to send it through the mentor link."],[
+["I watched the video. What should I do next?", "Decide free or paid, register, read these questions, and complete your profile 100%. Our office then checks and approves you in the portal. Call only if something is still not clear."],["When should I call the office?", "Only after 3 things: you watched the full video, you read the frequently asked questions, and your profile is 100% complete. Then call any one number, 84315 20978, 90192 32425 or 78921 55615, if your VTU portal still does not show Offer Released, or if your question is not answered. After these 3 things, most doubts are clear, and it is easy for us to help you."],["My college does not need the VTU portal. How do I get my offer letter?", "Register on this website and press Yes to confirm. The offer letter downloads at once, on the same page. No app is needed. You can submit it to your college now. For the one with seal and signature, complete your profile 100%. It opens at once."],["I accepted the offer on the VTU portal. What is next?", "Register on this website also, with the same name and USN. Join any one WhatsApp group, complete your profile in the app, and wait for the start date. The date comes in your WhatsApp group and in your profile."],["What do I do each day in the internship?", "One recorded class opens every working day, Monday to Friday. Watch it, and your attendance is marked by itself. You also have offline classes and one project, as per the VTU norms. In the paid internship, you also get live classes and the AI-driven lab."],["Will MasterVLSI give the external guide marks for Review 1 and Review 2?", "Yes. Ask your mentor to send the marks format of your college through the mentor link in your app. The evaluation sheet is filled and signed at our office."],["My college has its own form (annexure). Who fills it?", "First complete your profile. The company details for the form are ready in Documents. For our signature and seal, bring the form to our office, or ask your mentor to send it through the mentor link."],[
 "Internship",
-"Is the internship online, offline or hybrid? Do I come to the office daily?",
-"It is hybrid. In the free internship, the recorded classes are online, one every working day, and you come to our institute for at least 1 week. You do not have to come daily. In the paid internship, you also get live classes and the AI-driven lab."
+"What is the teaching mode: online, offline or hybrid?",
+"The teaching mode is hybrid. Online and offline classes both are there, as per the VTU norms, or the norms of your own university. You get the schedule in your WhatsApp group and in the student portal."
 ],
 [
 "Internship",
@@ -94,6 +94,11 @@ window.MVFAQ=[
 "Internship",
 "I am a VTU student. Is the letter from this website enough?",
 "The letter is for your college. For the VTU credits, your college must also accept it as a custom internship. Ask your internship coordinator. If your offer is already released on the VTU portal, accept it there also."
+],
+[
+"Internship",
+"I made a mistake in my profile. Can I change it?",
+"Yes, now you can. Sign in to the student app, open Profile, and press Change my profile. You can change it only 3 times, till 7 January 2027. After the third change, or after this date, your profile is locked permanently. So check everything before you save."
 ],
 [
 "Internship",
@@ -177,13 +182,18 @@ window.MVFAQ=[
 ],
 [
 "Internship",
-"What activities and responsibilities do I have during the internship?",
-"Complete the class of each working day in the student portal and practise it, come to our institute for the compulsory week and complete one project, write your internship diary and report in the format of your college, and attend the reviews of your college. Page 2 of your offer letter has all of this."
+"I got the MasterVLSI offer on the VTU portal. By when must I accept it?",
+"Accept it at once. We are getting many requests, because students want to learn from a real industry expert, and the seats are limited. If you do not accept on time, our HR team cancels the offer and gives the seat to another student. After you accept, open the student portal and press \"I accepted it on the VTU portal\"."
 ],
 [
 "Internship",
-"How many days at the office, and how many days online?",
-"At our institute: at least 1 week, Monday to Friday, compulsory. All other working days are online, with one recorded class a day in the student portal. In the paid internship, you also get live classes and you can use our lab on every working day."
+"How do I tell you if I got the offer on the VTU portal?",
+"Sign in to the student portal. On Home, one question asks this. Choose one answer: got the offer, only applied, VTU portal not needed, or not a VTU student. For the first two, send the full screenshot of the VTU portal with your name. If your HOD says that the VTU portal is not needed, our offer letter is enough for you."
+],
+[
+"Internship",
+"What activities and responsibilities do I have during the internship?",
+"Attend the online and offline classes and practise each topic, complete one project, write your internship diary and report in the format of your college, and attend the reviews of your college. Page 2 of your offer letter has all of this."
 ],
 [
 "Internship",
@@ -203,7 +213,7 @@ window.MVFAQ=[
 [
 "Internship",
 "How long is the internship? Can I extend it?",
-"Last year it was a 3-month internship. This year it may be the same. If the new VTU guidelines ask for more weeks, we will inform you."
+"It is for 4 months with holidays. That is 90 working days, without Saturdays, Sundays and government holidays. The 2022 scheme of VTU asks for 14 to 20 weeks. If your college asks for a different number of weeks, tell us in your profile. If VTU gives new guidelines, we follow them."
 ],
 [
 "Internship",
@@ -218,7 +228,7 @@ window.MVFAQ=[
 [
 "Internship",
 "Why can you not tell the exact dates now?",
-"VTU gives new guidelines every year. We can confirm the date, the daily hours and the duration only after VTU tells us. Till then, we can only tell how it was last year: first week of February, 2 hours a day, 3 months."
+"VTU gives new guidelines every year. The internship is for 4 months (90 working days). We confirm the start date and the daily hours only after VTU tells us. Last year we started in the first week of February."
 ],
 [
 "Internship",
@@ -227,18 +237,13 @@ window.MVFAQ=[
 ],
 [
 "Internship",
-"Is the offline class compulsory?",
-"Yes, for free and paid. You must come for at least 1 week, for your project and to collect your certificate. Register your tentative dates in the student portal. You can change them later."
-],
-[
-"Internship",
 "Will there be a project in the free and paid internship?",
 "Yes. You do one project in the free internship, and one project in the paid internship. The project can be on Verilog, SystemVerilog or UVM. The trainer tells you your project during the internship."
 ],
 [
 "Internship",
-"Can I do the project from my home?",
-"No. For the project you must come to our institute for at least 1 week. This is the same for free, paid and online students."
+"How do I do the project?",
+"Your trainer gives you the project and guides you, in the same hybrid mode as the classes."
 ],
 [
 "Internship",
@@ -248,7 +253,7 @@ window.MVFAQ=[
 [
 "Internship",
 "How do I get my completion certificate?",
-"You collect the sealed and signed hard copy yourself at our office. Come for the offline week, show your college ID card, and give a short feedback video. Then we give the certificate."
+"You collect the sealed and signed hard copy yourself at our office. Show your college ID card, and give a short feedback video. Then we give the certificate."
 ],
 [
 "Internship",
@@ -268,12 +273,12 @@ window.MVFAQ=[
 [
 "Internship",
 "Do I need an internship diary and a report?",
-"Your university decides this. VTU students keep the internship diary as per the VTU rules. Please ask the internship coordinator of your college for the format."
+"Yes. VTU students keep the diary in two places: on paper and on the VTU portal. Fill it every working day. For the report, and for other universities, please ask the internship coordinator of your college for the format."
 ],
 [
 "Internship",
-"Is it confirmed for 90 working days?",
-"Last year it was a 3-month internship. This year the number of days will be as per the new VTU guidelines. We will inform you as soon as VTU tells us. In your profile, please tell us how many weeks your college asks for."
+"Is it 90 days or 4 months?",
+"Both are the same. With holidays it is 4 months. Without Saturdays, Sundays and government holidays it is 90 working days. It is also in your offer letter. If VTU gives new guidelines, we follow them and inform you in your WhatsApp group. In your profile, please tell us how many weeks your college asks for."
 ],
 [
 "Internship",
@@ -298,7 +303,7 @@ window.MVFAQ=[
 [
 "Internship",
 "My college is autonomous or deemed. Do I need the VTU portal?",
-"Ask your HOD or internship coordinator. Many such colleges accept our offer letter directly, and then you do not need the VTU portal. In the registration form, tell us if your college needs it. The portal seats are limited, so we give them to the students whose college needs the portal."
+"Autonomous college under VTU: the VTU circular of 11 December 2026 is for autonomous colleges also, and it asks all students to register on the VTU portal. So ask your HOD first. If your HOD says that the portal is not needed, our offer letter is enough for your college. Deemed or another university: you do not need the VTU portal. The portal seats are limited, so we give them to the students whose college needs the portal."
 ],
 [
 "Internship",
