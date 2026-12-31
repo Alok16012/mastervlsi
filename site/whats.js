@@ -1,6 +1,7 @@
 /* What is new, version by version. For a new version: add a line at the top. v: website version, t: name, x: one short line, go: the tab in the app, u: the page on the website.
    A student sees everything that came after the last version he saw, on 3 visits. The website itself does the same with this browser */
 window.MVNEW=[
+{v:'7.7',t:'See who joined from your college',x:'Select your college in the form. You see how many students joined, and you can refer your friends.',go:'Mates',u:'internship.html'},
 {v:'7.6',t:'Correct your USN by yourself',x:'If your USN has a mistake, correct it in your profile.',go:'Profile'},
 {v:'7.5',t:'Correct your name by yourself',x:'If your name has a mistake, correct it in your profile.',go:'Profile'},
 {v:'7.4',t:'Your own start date and end date',x:'The offer letter starts on 15 January 2027, for 4 months. You can change the start date and the end date by yourself.',go:'Letters',u:'internship.html'},
