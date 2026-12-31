@@ -1,6 +1,8 @@
 /* What is new, version by version. For a new version: add a line at the top. v: website version, t: name, x: one short line, go: the tab in the app, u: the page on the website.
    A student sees everything that came after the last version he saw, on 3 visits. The website itself does the same with this browser */
 window.MVNEW=[
+{v:'7.1',t:'Interested in a job with stipend?',x:'Mark Yes, and we inform you here when there is an opening.',go:'Home',u:'intern.html'},
+{v:'7.1',t:'Choose your start date, see your end date',x:'Any day from Monday to Friday. The end date comes by itself, and your new offer letter prints both. Download it again.',go:'Letters',u:'letter.html'},
 {v:'6.10',t:'See which college friends joined',x:'See how many joined free and paid. Say yes once, and your friends can see your name. You see theirs.',go:'Mates',u:'intern.html'},
 {v:'6.10',t:'Register only once',x:'Your phone number is already with us. Just sign in. Free to paid also needs no new registration.',go:'Home'},
 {v:'6.9',t:'VTU portal: confirm again',x:'If students of your college gave us different answers about the VTU portal, the app asks you once more.',go:'Home'},

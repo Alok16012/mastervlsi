@@ -13,7 +13,7 @@ window.MVFAQ=[
 [
 "Internship",
 "What is the first step?",
-"Register on this website: press Get My Offer Letter and fill 8 details. The offer letter opens at once. VTU students: our seats on the VTU portal are full now, so give this letter to your college and ask for a custom internship. If you already applied on vtu.internyet.in, check your offer letter there."
+"Register on this website: press Get My Offer Letter and fill a few details. The offer letter opens at once. VTU students: our seats on the VTU portal are full now, so give this letter to your college and ask for a custom internship. If you already applied on vtu.internyet.in, check your offer letter there."
 ],
 [
 "Internship",
@@ -208,7 +208,7 @@ window.MVFAQ=[
 [
 "Internship",
 "When will the internship start?",
-"Last year it started in the first week of February. This year it may be the same. But we wait for the new guidelines of VTU, and if anything changes, we will inform you. The date comes in your WhatsApp group and in your profile."
+"The tentative start is the third week of January 2027, after Makar Sankranti, or the first week of February 2027. Last year it was the first week of February. The final date depends only on the VTU guidelines. We will inform you in the student portal and in your WhatsApp group."
 ],
 [
 "Internship",
@@ -228,7 +228,7 @@ window.MVFAQ=[
 [
 "Internship",
 "Why can you not tell the exact dates now?",
-"VTU gives new guidelines every year. The internship is for 4 months (90 working days). We confirm the start date and the daily hours only after VTU tells us. Last year we started in the first week of February."
+"VTU gives new guidelines every year. The internship is for 4 months (90 working days). We confirm the start date and the daily hours only after VTU tells us. Now we expect the third week of January or the first week of February 2027."
 ],
 [
 "Internship",
