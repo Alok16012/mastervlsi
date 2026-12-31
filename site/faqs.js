@@ -98,7 +98,7 @@ window.MVFAQ=[
 [
 "Internship",
 "I made a mistake in my profile. Can I change it?",
-"Yes, now you can. Sign in to the student app, open Profile, and press Change my profile. You can change it only 3 times, till 7 January 2027. After the third change, or after this date, your profile is locked permanently. So check everything before you save."
+"Yes, now you can. Sign in to the student app, open Profile, and press Change my profile. You can change any detail, any number of times, till 7 January 2027. After this date, your profile is locked, and you cannot make any changes. So please check all the details before that."
 ],
 [
 "Internship",
@@ -208,7 +208,7 @@ window.MVFAQ=[
 [
 "Internship",
 "When will the internship start?",
-"The tentative start is the third week of January 2027, after Makar Sankranti, or the first week of February 2027. Last year it was the first week of February. The final date depends only on the VTU guidelines. We will inform you in the student portal and in your WhatsApp group."
+"The tentative start date is 15 January 2027, for 4 months. You can also select your own start date and end date in the form or in your portal, and your offer letter prints them. The final date depends only on the VTU guidelines. We will inform you in the student portal and in your WhatsApp group."
 ],
 [
 "Internship",
@@ -228,7 +228,7 @@ window.MVFAQ=[
 [
 "Internship",
 "Why can you not tell the exact dates now?",
-"VTU gives new guidelines every year. The internship is for 4 months (90 working days). We confirm the start date and the daily hours only after VTU tells us. Now we expect the third week of January or the first week of February 2027."
+"VTU gives new guidelines every year. The internship is for 4 months (90 working days). We confirm the start date and the daily hours only after VTU tells us. Our tentative start date is 15 January 2027."
 ],
 [
 "Internship",

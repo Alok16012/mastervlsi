@@ -1,14 +1,17 @@
 /* What is new, version by version. For a new version: add a line at the top. v: website version, t: name, x: one short line, go: the tab in the app, u: the page on the website.
    A student sees everything that came after the last version he saw, on 3 visits. The website itself does the same with this browser */
 window.MVNEW=[
+{v:'7.5',t:'Correct your name by yourself',x:'If your name has a mistake, correct it in your profile.',go:'Profile'},
+{v:'7.4',t:'Your own start date and end date',x:'The offer letter starts on 15 January 2027, for 4 months. You can change the start date and the end date by yourself.',go:'Letters',u:'internship.html'},
+{v:'7.3',t:'Your college friends on the website',x:'Type your college on the registration page, and see who joined this batch. Say yes in the app, and your name and photo come there too.',go:'Mates',u:'internship.html#form'},
+{v:'7.2',t:'Change your profile any number of times',x:'Till 7 January 2027. Check all the details. After that, your profile is locked.',go:'Profile',u:'intern.html#profile'},
 {v:'7.1',t:'Interested in a job with stipend?',x:'Mark Yes, and we inform you here when there is an opening.',go:'Home',u:'intern.html'},
 {v:'7.1',t:'Choose your start date, see your end date',x:'Any day from Monday to Friday. The end date comes by itself, and your new offer letter prints both. Download it again.',go:'Letters',u:'letter.html'},
-{v:'6.10',t:'See which college friends joined',x:'See how many joined free and paid. Say yes once, and your friends can see your name. You see theirs.',go:'Mates',u:'intern.html'},
+{v:'6.10',t:'See which college friends joined',x:'See how many joined. Say yes once, and your friends can see your name. You see theirs.',go:'Mates',u:'intern.html'},
 {v:'6.10',t:'Register only once',x:'Your phone number is already with us. Just sign in. Free to paid also needs no new registration.',go:'Home'},
 {v:'6.9',t:'VTU portal: confirm again',x:'If students of your college gave us different answers about the VTU portal, the app asks you once more.',go:'Home'},
 {v:'6.8',t:'Offer letter downloads by itself',x:'Complete your profile and save. The letter with seal and signature downloads at once.',go:'Letters',u:'letter.html'},
 {v:'6.8',t:'Offer letter says 4 months (90 working days)',x:'Did you download it before? Download the new one.',go:'Letters',u:'letter.html'},
-{v:'6.7',t:'Change my profile',x:'You can correct your profile only 3 times, till 7 January 2027. Then it is locked permanently.',go:'Profile',u:'intern.html#profile'},
 {v:'6.6',t:'Got the VTU offer? Accept it now',x:'Then send the screenshot in the app. The seats are limited.',go:'Home',f:1,u:'intern.html'},
 {v:'6.5',t:'Your photo on the offer letter',x:'Add your photo once. It is printed on the letter with seal.',go:'Profile'},
 {v:'6.5',t:'Compare institutes yourself',x:'Type any institute name. Both brochures download, and you compare them yourself.',go:'Compare',u:'compare-institutes.html'}];
