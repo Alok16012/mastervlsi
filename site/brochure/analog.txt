@@ -1,0 +1,697 @@
+Learn VLSI the way
+chip companies
+work.
+AI-driven courses, from the first basics to full SoC
+level. Online, in the classroom, or both.
+Learn from an engineer
+who works at Meta (Facebook)
+12th 5000+ 4.9 500+
+year going on engineers trained Google, 530+ reviews companies in network
+Your trainer decides your future
+For treatment, you go to a doctor, not to a compounder. Choose
+your trainer in the same way.
+Main founder and trainer
+Works at
+Meta (Facebook)
+15+
+years in the chip industry
+11
+years of teaching
+He has also worked at
+Intel Qualcomm AMD SanDisk
+He teaches from real project work. Even engineers who already work in
+companies come and learn from him.
+Lipsa Jain
+Founder and CEO
+Almost 10 years in the semiconductor industry, handling
+VLSI profiles. She has worked with Wipro, Renesas, Intel,
+Infineon and Western Digital, so she knows what a
+company looks for.
+She guides you on your resume, interview calls and
+placement.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+One chip needs 100 engineers.
+Where are the jobs?
+An example, to make it easy. The numbers change from company
+to company.
+Design verification RTL design
+65
+They check that the chip works before it is
+made.
+DFT
+All other domains together
+25
+1 or 2 in each
+What HRs ask: 2 years back, and now
+2 years back Now, all of that and also
+Verilog PCIe CXL UCIe DDR USB
+SystemVerilog Ethernet SoC verification GLS
+UVM I2C, SPI Formal Low power Debugging
+APB, AXI Python AI tools
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Design and verification is our
+specialty
+We take you from zero to a 10-year experience level. We also
+teach 5 other courses.
+Highest openings
+RTL design and
+verification
+Verilog, SystemVerilog, UVM, all
+protocols, SoC, GLS, formal, low power,
+scripting and AI
+Fresher to 10-year level
+Freshers Career gap Service company
+No VLSI knowledge is We start again with you, engineers
+needed from the basics For those who find the
+client interview difficult
+2 Physical design
+Synthesis, timing analysis, floorplan to GDSII and sign-off
+3 DFT
+Scan, ATPG, MBIST, LBIST, JTAG and DFx verification
+4 Analog design and layout
+Circuit design, custom layout, standard cell, I/O and memory design
+5 Embedded systems
+Embedded C, RTOS, device drivers, embedded Linux, IoT and PCB design
+6 AI and machine learning
+Python, machine learning, deep learning, generative AI and AI agents
+Tools of Synopsys / Cadence / Mentor Graphics
+with Git, Perforce, Jira, GVim and Makefile, as in a company.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+See the chip work. In 3D.
+You see how the data moves inside the chip. Then you write the
+code. This is how a difficult topic becomes easy.
+300 hours of study. How many days?
+2 hours a day, a usual class 150 study days
+14 hours a day, our lab at its maximum 22 study days
+Our AI-driven lab is open from 6 AM to 8 PM, Monday to Saturday.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+From zero to interview ready
+The path of the RTL design and verification course. You need no
+VLSI knowledge to start.
+1 Foundation
+Digital design, Verilog, Linux, GVim
+2 SystemVerilog
+OOP, constraints, coverage, assertions
+3 UVM
+Full testbench, sequences, register model, scoreboard
+4 Protocols
+APB, AHB, AXI, CHI, I2C, SPI, UART, PCIe, CXL, UCIe, DDR, LPDDR,
+HBM, USB, Ethernet, HDMI, DP, NVMe
+5 SoC level
+Subsystem and full SoC, GLS, pattern generation, low power, CDC,
+formal
+6 Work like an engineer
+Debugging, regression, Python, Perl, Shell, Tcl, and AI in daily work
+7 Interview
+Resume, aptitude, mock interviews, company interviews
+The basics take about 1 month. After that, you learn what companies need
+today. The detailed syllabus of 44 pages is in the brochure folder.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Two students. Same dream. Two
+different years.
+Both start on the same day. See what usually happens.
+At many institutes At MasterVLSI
+Month 1 Digital basics. About 2 hours Digital, Verilog and
+a day. SystemVerilog. Practice up to
+14 hours a day.
+Month 2 Verilog basics. UVM. Resume ready.
+Placement support starts.
+Month 3 to SystemVerilog, and a first High-speed protocols, SoC
+5 UVM example. level, GLS and debugging.
+Company interviews go on
+side by side.
+Month 6 The course ends with APB or Still learning and still
+I2C. attending interviews, till the
+job comes.
+Month 7 and The institute takes its own Reach your targets on time,
+8 tests. Only those who clear and you can get
+them get interviews. complimentary extra months.
+After joining No help in the new job. Job support when the real
+project work is difficult.
+The fee is paid once. The lost year does not come back.
+A general example of our regular course and of a usual course, not about any one institute. Your own
+time depends on your study hours, basics and interviews.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+6 points that make the difference
+Many institutes MasterVLSI
+Who teaches you?
+A previous-batch A Meta (Facebook)
+student engineer
+or college faculty who works in the industry today
+Placement support starts
+After 6 to 8 months In 30 to 60 days
+the class is about 2 hours a day you can study 14 hours a day. Fastest
+placement: 21 days
+Study in a day
+About 2 hours Up to 14 hours
+Monday to Friday in the AI-driven lab, 6 AM to 8 PM, with
+breaks
+Who gets interviews?
+Those who clear the Every student
+tests service company, and then the client
+the institute filters first company
+What you learn
+Mostly the basics Basics in 1 month, then
+digital alone can take 3 to 4 months SoC
+PCIe, CXL, DDR, GLS, AI: what HRs ask
+Help after you get the job
+Usually no one Job support
+the support ends when you join like the service and warranty of a new
+mobile
+A general comparison for our regular course, not about any one institute. Institutes differ, so please ask
+each one.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Topic by topic
+Open the syllabus of any institute, and look for each of these
+words.
+What Many institutes MasterVLSI
+SoC verification Usually IP and RTL IP, subsystem and full SoC, with
+level only display subsystem and SoC blocks
+(PVT, SFR)
+Gate-level Usually not covered RTL and GLS, with pattern generation
+simulation
+(GLS)
+Formal Usually not covered Covered, with assertions (SVA)
+verification
+DFT and DFx Usually not part of a DFx and DFT verification
+DV course
+Low power and Usually not covered Low power with UPF, and clock
+CDC domain crossing (CDC)
+Debugging and Usually basic Debugging, functional and code
+coverage examples coverage, regression
+Scripts Mostly Perl only Perl, Python, Shell, Tcl, CGI, VB
+AI Usually not covered AI-driven course: test plans, code,
+regression and debug with AI
+Course level Basic course for Basic and advanced, almost up to a
+freshers 10-year experience level
+Tools Tools of one company, Synopsys / Cadence / Mentor
+GVim Graphics, and GVim, Makefile, Meld,
+Cron, Ctags, TkDiff, Git, Perforce,
+Jira, Confluence, Bitbucket
+Lab A normal computer lab AI-driven lab: AI along with VLSI tools
+Placement Usually starts after 6 Starts within 30 to 60 days of joining
+support months
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+What a brochure says. What you
+should ask.
+Take this page to every institute, and to us also. A good institute
+answers all 8 questions happily.
+You ask
+They say
+Real-time trainer In which chip companies has he worked? Is he
+working now? For how many years?
+They say You ask
+Placement In which month does it start? Is there a test of
+assistance the institute before the interview?
+You ask
+They say
+Will I write a full testbench myself, with register
+Covers UVM model, scoreboard and coverage?
+You ask
+They say
+Which ones? Only APB and I2C, or also PCIe,
+Protocols covered DDR and AXI?
+You ask
+They say
+Is it a small IP or a full SoC? Who finds the
+Live project bugs, me or the trainer?
+You ask
+They say
+Tools access How many hours a day, and for how many
+months?
+You ask
+They say
+How many hours in total? 2 hours a day, 5 days
+6-month course a week, is only about 260 hours.
+They say You ask
+Limited-time Can I first sit in a live class for 2 to 3 hours, and
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+5 facts nobody tells you before you
+join
+1 This is your last training before the industry
+IT companies often train you after joining. Chip companies expect you
+to work on real projects from the first day.
+2 Basic UVM is not enough now
+Interviews ask for debugging, protocols, SoC integration, real projects
+and practical coding.
+3 Service company, and then the client
+Many service companies now send you to a client interview also.
+Prepare for both.
+4 Pay once, for the right training
+Many students choose only by fees. Later they pay for a second or a
+third training, and lose years.
+5 From a village or a small town?
+We teach step by step, with easy diagrams and real examples. Many
+students first say coding is difficult. Later they say it is easy.
+Before you pay any institute
+Sit in a live class for 2 to 3 hours. Ask the trainer to teach a completely new
+topic in front of you. Then talk to old students. At MasterVLSI, we want you to
+check our teaching first.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Records set by our students
+₹2 crore 21 days
+Highest package Fastest placement
+Basavaraj, ARM, Cambridge, UK. ₹1 crore Yaswanth Varma was placed 21 days
+salary and ₹1 crore shares over 4 years. after joining. He later moved to Google.
+He was a college lecturer before VLSI.
+Age 41 30 offers
+New career after 40 Most offer letters
+Dr. Pradeep moved from college teaching Harsha Reddy, a 2021 BTech graduate,
+to a Microchip project. got 30 offers from VLSI and IT
+companies.
+More top packages
+₹70 lakh ₹48 lakh ₹43 lakh ₹33 lakh
+Qualcomm Siemens EDA NVIDIA Samsung
+₹30.5 lakh ₹30 lakh ₹29 lakh ₹27 lakh
+AMD Intel MediaTek L&T
+As offered at that time, in different years. Some students already had work experience. Your package
+depends on your skills, experience and interview.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+They started exactly where you are
+Basavaraj Yaswanth Varma Anirban Bhuin Pooja Shelge Gopi SA
+ARM Cientra Qualcomm AMD AMD
+Anusha Srikanth Avinash Rajesh Andoju Sakkaiyappan K
+Puttaswamy AMD Bhiradikar Samsung Texas Instruments
+AMD Intel
+Tejas Koshatwar Piyush Modi Gunjan Sharma Amrita Yadav Nithya
+Siemens EDA Synopsys Synopsys Cadence Jeevanantham
+Analog Devices
+Hariprasad Shrinidhi Nithin Kamath K Yashas G Jyoti Kumari
+Xilinx MediaTek Bosch BEL L&T Technology
+Vanamala Jaya Ashwini Agashe Shilpa S Nooli Het Choksi Laxman
+Madhuri Tessolve PravegaSemi FrenusTech SmartSoC
+Wipro
+“He elaborates each and every topic in “The way of teaching is very good. Sir is
+a very simple manner. I was not that always ready to clear your doubts
+confident, but now I have much more anytime.”
+knowledge.” Amrita Yadav, Cadence
+Avinash Bhiradikar, Intel
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+500+ companies in our hiring
+network
+Product and service companies where our students work, or
+where our placement team is in touch with HR.
+Product companies
+Qualcomm Intel Samsung AMD NVIDIA MediaTek ARM
+Google Meta Apple Texas Instruments NXP STMicroelectronics
+Analog Devices Infineon Micron Marvell Microchip onsemi
+SanDisk Western Digital GlobalFoundries Altera Cisco Ericsson
+Bosch Rambus Tenstorrent Synopsys Cadence Siemens EDA BEL
+Service companies
+Wipro HCLTech Tech Mahindra L&T Technology Services Capgemini
+Quest Global ACL Digital UST TCS Cyient Sasken Tessolve
+SmartSoC Mirafra SeviTech InSemi Digicomm LeadSoC
+eInfochips Eximietas Design Andgate Technologies Cientra Mobiveil
+Juntran Technologies Incise Truechip
+Internship for VTU and all other universities
+Free Paid
+Recorded classes every day, one Also live classes with the trainer from
+project, offer letter and certificate Meta (Facebook), and the AI-driven lab,
+every working day
+Internship coordinator, Deepika: 84315 20978
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Come from any city. Stay near us.
+The distances below are walking distance. Metro and bus stop are
+within 1 km. For a PG, call the PG directly for the available beds
+and the price.
+Tin Factory bus stop 550 m
+Benniganahalli metro 650 m
+K.R. Pura metro 900 m
+K.R. Puram railway station 1.1 km
+Bangalore airport 32.4 km
+Near these chip companies: Texas
+Instruments, NVIDIA, Samsung,
+Qualcomm, ARM and Synopsys, all
+within 5 km, walking distance.
+PG near the institute
+Girls PG Co-living PG Boys PG
+Sri Venkateswara ladies RR Co-living PG New SV Deluxe PG
+PG 86393 06604 90147 09170
+79753 01798
+Modern Luxury co-living SLV PG
+Sri Durga ladies PG PG 91213 30493
+99727 15534 Phone not confirmed
+SLN gents PG
+Sree Radha ladies PG SLNS Luxury PG 83102 06930
+93462 55220 79756 50248
+Pavan Executive PG
+Omkareshwar ladies PG Samanvi luxury co-living 80889 86316
+77803 00482 PG
+63019 73665 SLV new PG
+88803 46633
+Venkatadri PG
+99852 69640
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Do not believe us.
+Come and check.
+Sit in a class. Ask anything. Then decide.
+Website WhatsApp Way to us
+90192 32425
+Also 78921 55615 and 84315 20978
+mastervlsitraining@gmail.com, www.mastervlsi.com
+1st Floor, opposite Vinayaka Temple, Udayanagar Main Road,
+near Tin Factory bus stop, Bangalore 560016
+A new batch starts every Monday. Registered: MSME (Udyam), GST, AICTE Internship
+Portal and VTU Internship Portal.
+
+THE COURSE, TOPIC BY TOPIC
+Analog design and layout
+The foundation, then circuit design, analog layout, standard cell and
+memory design.
+Detailed syllabus
+What you learn
+Digital design Number systems and codes, Boolean algebra and minimisation,
+Combinational blocks, Sequential blocks, State machines, Timing and
+clocking, Memories and FIFO
+Verilog HDL Language basics, Operators and assignments, Procedural code,
+Simulation internals, Tasks, functions and generate, FSM and synthesis
+coding, Testbenches
+Linux and engineer's toolkit Linux commands, Processes and jobs, GVim, Version control, Makefile
+and project flow
+Analog circuit design Devices, Single-stage amplifiers, Bias and references, Op-amps, Power
+management, Data converters and clocking, Simulation and sign-off
+Analog and custom layout Fabrication and devices, Tool and flow, Matching, Parasitics and noise,
+Layout-dependent effects, Blocks, Reliability and handover
+Standard cell, I/O and Standard cell architecture, Cell drawing, SRAM, I/O cells, Advanced
+memory layout nodes
+Memory design Memory types, Bit cell, Periphery, Low power, Compiler and
+Starting soon characterisation
+Analog design and layout, detailed syllabus www.mastervlsi.com 90192 32425
+Digital design
+Every chip is built from a few ideas: gates, flip-flops, state
+IDLE S1
+State
+machines and timing. This course makes those ideas
+FOUND S10
+S10
+automatic, so that you can draw the circuit for a problem
+before you write a line of code. S1011 S101
+Number systems and codes Sequential blocks Timing and clocking
+How hardware stores and moves Where memory and clock enter the Why a correct circuit can still fail
+numbers, including negative ones. design. on silicon.
+Binary, octal, hex conversion Latch versus flip-flop Setup, hold, clock-to-Q
+Signed numbers and 2's SR, D, JK, T conversions Maximum frequency
+complement Shift registers and LFSR calculation
+Overflow detection Synchronous and Skew and jitter
+BCD, Gray and one-hot codes asynchronous counters Metastability and two-flop
+Parity and Hamming code Mod-N, ring and Johnson synchroniser
+counters Glitch-free clock mux
+Boolean algebra and Clock dividers by 2, 3 and 4.5
+minimisation State machines
+How to get the same function with Turning a sentence in a spec into Memories and FIFO
+fewer gates. working control logic. The blocks used most often in
+De Morgan's laws Moore and Mealy interviews and in real chips.
+SOP and POS forms State diagram, table and ROM, SRAM and DRAM basics
+K-maps from 2 to 6 variables encoding Synchronous FIFO
+Don't-care conditions Overlapping sequence Asynchronous FIFO with Gray
+NAND-only and NOR-only logic detectors pointers
+Traffic light and vending FIFO depth calculation
+Combinational blocks machine Full and empty logic
+The parts every datapath is made Unused and illegal states
+of.
+Half, full, ripple and carry look-
+ahead adders
+Mux, demux, encoder, decoder
+Priority encoder
+Comparator
+Barrel shifter
+Building any gate from a 2:1
+mux
+What you will build Interview questions
+Design a 4-bit ALU on paper and in simulation Why does an async FIFO use Gray code pointers?
+Build an overlapping 1011 detector both ways Can hold violations be fixed by slowing the clock?
+Size a FIFO for three real burst cases Build an XOR gate using only 2:1 muxes
+Draw a divide-by-3 clock with 50% duty cycle What is the difference between Moore and Mealy
+output timing?
+Analog design and layout www.mastervlsi.com 90192 32425
+Verilog HDL
+clk
+rst_n
+Verilog is the language in which chips are described. You learn d
+to think in hardware first, then write code that simulates q
+correctly, synthesises cleanly and reads like an engineer wrote en
+it. count 0 1 2 3 4
+Language basics Procedural code FSM and synthesis coding
+Modules, wires and values, and the How always blocks become gates or The style that synthesis tools and
+hardware each one stands for. flip-flops. reviewers expect.
+Modules, ports and hierarchy initial and always One, two and three-block FSMs
+Four-state values Blocking versus non-blocking Registered outputs
+Nets and variables if, case, casez, casex Full and parallel case
+Vectors and arrays Loops Reset styles
+Parameters and localparam Sensitivity lists Resource sharing
+Avoiding unwanted latches Simulation and synthesis
+Operators and assignments mismatch
+Writing datapath logic correctly the Simulation internals
+first time. Why your waveform looks the way it Testbenches
+Arithmetic and signed operations does. Checking your own design before
+Bitwise, logical and reduction Stratified event queue anyone else does.
+Concatenation and replication Active, inactive and NBA regions Clock and reset generation
+Continuous assignment Delta cycles File read and write
+Width and sign traps Inter and intra-assignment delays $display, $monitor, $strobe
+Races and how to avoid them Self-checking tests
+Dumping waves
+Tasks, functions and generate Code coverage
+Reuse and scalable code.
+Task versus function
+Automatic storage
+Generate for and if
+Parameterised modules
+defparam and why to avoid it
+What you will build Interview questions
+Synchronous FIFO with full and empty flags What does a = b, b = a do with blocking and with
+Asynchronous FIFO non-blocking assignment?
+Dual-port RAM How does a latch get inferred by mistake?
+Round-robin arbiter Write a divide-by-3 clock with 50% duty cycle
+UART transmitter and receiver What is the difference between $display and
+$strobe?
+SPI master
+Interrupt controller
+Debug practice
+Output is X after reset. Trace the first X backwards in time. Look for a flop with no reset or two drivers on one net.
+Works in simulation but not after synthesis. Check the synthesis log for inferred latches, incomplete sensitivity lists
+and full_case directives.
+Analog design and layout www.mastervlsi.com 90192 32425
+Linux and engineer's 1 $ grep -rl UVM_ERROR logs/
+toolkit
+Chip teams work on Linux servers all day. This course makes
+$ grep -c UVM_FATAL sim.log
+$ make sim TEST=smoke SEED=7
+$ git checkout -b fix/fifo
+you comfortable at the terminal, in the editor and with version 5 $ git commit -m "fix depth"
+control before you touch an EDA tool. 6 $ make regress > run.log
+Linux commands GVim Makefile and project
+The daily commands of a Editing at the speed of flow
+design or verification thought. One command to compile,
+engineer. Modes and motions run and report.
+File system and paths Search and replace Targets and
+Permissions and with patterns dependencies
+ownership Macros and registers Variables and pattern
+Pipes and redirection Ctags for code rules
+find, grep, sed and awk browsing Compile, sim and clean
+Links, tar and disk Diff mode targets
+usage Passing seeds and test
+Version control names
+Processes and jobs Working on the same Jira and Confluence for
+Keeping control of code as ten other people. tracking
+simulations that run for Git clone, commit,
+hours. branch, merge
+ps, top, kill Resolving conflicts
+Foreground and Tags and releases
+background Perforce concepts
+Environment variables Code review with
+Cron jobs Bitbucket
+Job queues such as
+LSF
+What you will build Interview questions
+Clean a 1 lakh line log with one How do you find every file that
+pipeline contains UVM_ERROR?
+Build a Makefile that runs any test What is the difference between a soft
+with any seed and a hard link?
+Resolve a real merge conflict How do you undo a commit that is
+already pushed?
+Analog design and layout www.mastervlsi.com 90192 32425
+Gain, phase
+Analog circuit design
+The real world is analog, and every chip has to meet it. You go Roll-off
+from a single transistor to op-amps, bandgaps and PLLs, 0 dB
+always with the same habit: calculate by hand first, then
+simulate, then explain the difference.
+Frequency (log)
+Devices Bias and references Power management
+Knowing the transistor well. A quiet, steady base. In every SoC.
+MOS regions Current mirrors LDO design
+Small-signal model Cascode and wide-swing Loop stability with load
+gm over ID method mirrors Line and load regulation
+Short-channel effects Beta multiplier DC-DC basics
+Mismatch Bandgap
+Noise sources Start-up circuits Data converters and
+clocking
+Single-stage amplifiers Op-amps Where analog meets digital.
+The alphabet of analog. The central project. Comparator
+Common source, gate and Differential pair Sample and hold
+drain Two-stage and folded SAR ADC
+Cascode cascode DAC types
+Active load Compensation Ring and LC oscillators
+Gain, swing and bandwidth Slew rate PLL blocks
+trade-offs CMRR and PSRR Jitter
+Offset
+Common-mode feedback Simulation and sign-off
+Trusting your design.
+DC, AC, transient and noise
+PVT corners
+Monte Carlo
+Post-layout simulation
+Design review
+What you will build Interview questions
+Two-stage op-amp to spec Why do we need Miller compensation?
+Bandgap with a temperature sweep What sets the slew rate?
+LDO with load steps How does a bandgap cancel temperature?
+Comparator What is the trade-off in a cascode?
+PLL block level
+Debug practice
+Op-amp rings or oscillates. Look at phase margin at the real load. Then check the compensation
+capacitor and the zero.
+Bandgap stays at zero. It is in its second stable state. Check the start-up circuit in the slow, cold corner.
+Analog design and layout www.mastervlsi.com 90192 32425
+Poly gates
+Analog and custom layout
+In analog, the drawing is part of the circuit. Two transistors that
+should be equal will not be, unless you draw them so. You D A B B A D
+learn matching, shielding, parasitics and reliability on real
+analog blocks.
+Fabrication and devices Matching Layout-dependent effects
+What each layer really is. The heart of analog layout. The transistor feels its neighbours.
+Process steps Interdigitation Well proximity
+Wells, diffusion, poly, metals Common centroid Stress and diffusion length
+Resistors and capacitors Dummies Antenna
+FinFET layout basics Orientation Latch-up
+Design rules Current mirror and differential ESD
+pair
+Tool and flow Resistor and capacitor arrays Blocks
+Speed comes from habit. From cell to top.
+Schematic and layout editor Parasitics and noise Op-amp
+Schematic-driven layout What the schematic does not Bandgap
+show.
+Guard rings Comparator
+Bind keys Critical nets LDO with power device
+DRC, LVS and extraction Shielding PLL parts
+Symmetry Floorplan of an analog top
+Coupling
+Substrate noise Reliability and handover
+Ground planning Built to last.
+Electromigration and wire
+width
+IR drop
+Density and fill
+Review checklist
+What you will build Interview questions
+Current mirror and differential pair in common What is common centroid and when do you use
+centroid it?
+Two-stage op-amp layout with post-layout Why do we add dummy devices?
+simulation What is the well proximity effect?
+Bandgap How do you prevent latch-up?
+LDO power stage
+Debug practice
+Offset is high after layout. Compare the surroundings of the two devices. Dummies, wells and metal above
+must be the same.
+LVS shows a missing device. Check whether fingers or multipliers were merged differently from the
+schematic.
+Analog design and layout www.mastervlsi.com 90192 32425
+Standard cell, I/O and
+Poly gates
+VDD
+memory layout
+Every digital chip is built from cells and memories that
+A B B A
+someone drew by hand. The work is compact, precise and in
+steady demand, and it is a good entry into custom layout. VSS
+Standard cell Cell drawing I/O cells
+architecture Small area, no violations. Meeting the outside
+One template, hundreds Inverter, NAND, NOR, world.
+of cells. AOI Input, output and
+Tracks and height Flip-flop bidirectional pads
+Rails Abutment ESD clamps
+Euler path and stick DRC in context Level shifting
+diagrams Characterisation Latch-up rules
+Pin access overview Pad ring
+Drive strengths
+Multi-height cells SRAM Advanced nodes
+The densest thing on the What changes with
+chip. FinFET.
+6T cell Fin and poly pitch
+Read and write margin Cut layers
+Bit cell array Double patterning
+Word line and bit line Middle-of-line
+Sense amplifier Electromigration limits
+Row decoder
+Pitch matching
+What you will build Interview questions
+Ten-cell mini library What is an Euler path?
+Flip-flop layout Why must cells abut?
+6T bit cell array with a sense What is read stability in a 6T cell?
+amplifier What does pitch matching mean?
+I/O pad with ESD
+Analog design and layout www.mastervlsi.com 90192 32425
+Memory design
+Half of a modern chip is memory. You learn the bit cell, the
+Bit cells Decoder Sense amp
+circuits around it and how a memory compiler makes Control I/O Redundancy
+thousands of versions.
+Memory types Periphery Compiler and
+Which one, and why. Everything around the characterisation
+SRAM, DRAM and array. Many sizes from one
+flash Row decoder design.
+Register files Sense amplifier Tiling
+ROM Precharge and write Corners
+Speed, area and power driver Timing and power
+Timing control models
+Bit cell Redundancy and repair
+Six transistors, many Low power
+limits. Memory leaks all day.
+6T cell Power gating
+Read and write margin Retention
+Leakage Read and write assist
+Variation Low-voltage operation
+What you will build Interview questions
+6T cell with read and write margin Explain read and write in a 6T cell
+Sense amplifier What is static noise margin?
+Small SRAM array Why precharge the bit lines?
+Characterise a memory at three How does a sense amplifier work?
+corners Why do we need redundancy?
+Debug practice
+Read changes the stored value. The cell is not stable. Check the ratio of the
+transistors.
+Sense amplifier gives a random value. It fired too early. Look at the bit-line
+difference.
+Analog design and layout www.mastervlsi.com 90192 32425
+Analog design and layout
+Learn it, build it, break it, then explain it.
+What you will build Can you answer these?
+Design a 4-bit ALU on paper and in simulation Why does an async FIFO use Gray code
+pointers?
+Synchronous FIFO with full and empty flags
+What does a = b, b = a do with blocking and
+Clean a 1 lakh line log with one pipeline
+with non-blocking assignment?
+Two-stage op-amp to spec
+How do you find every file that contains
+Current mirror and differential pair in common UVM_ERROR?
+centroid
+Why do we need Miller compensation?
+Ten-cell mini library
+What is common centroid and when do you
+6T cell with read and write margin use it?
+What is an Euler path?
+Explain read and write in a 6T cell
+How you learn with us
+AI-driven lab with Synopsys / Cadence / Mentor Graphics tools
+3D videos, so that you see how the chip works
+Resume, interview preparation and placement support
+Job support after you join a company
+Your trainer Talk to us
+A real chip engineer, 15+ years in the industry, 90192 32425, 78921 55615, 84315 20978
+who has worked at Intel, Qualcomm, AMD, Meta www.mastervlsi.com
+(Facebook) and SanDisk. 11 years of teaching. 1st Floor, opposite Vinayaka Temple, Udayanagar
+Main Road, near Tin Factory bus stop, Bangalore
+560016
+Analog design and layout, detailed syllabus www.mastervlsi.com 90192 32425

@@ -1,6 +1,13 @@
 /* What is new, version by version. For a new version: add a line at the top. v: website version, t: name, x: one short line, go: the tab in the app, u: the page on the website.
    A student sees everything that came after the last version he saw, on 3 visits. The website itself does the same with this browser */
 window.MVNEW=[
+{v:'8.7',t:'New offer letter: please download it again',x:'The letter is now 5 pages: your letter, terms and conditions, your trainer and CEO, how to reach us and PGs, and VLSI companies near us. Give this one to your college.',go:'Letters'},
+{v:'8.6',t:'Choose your start date and end date',x:'Free and paid: choose both dates as per your availability, till your internship starts. VTU needs 3 to 4 months, or 90 working days. Download the new offer letter after a change.',go:'Letters'},
+{v:'8.5',t:'Tell us whom you paid',x:'Paid internship: in the payment form, choose VTU portal or MasterVLSI office. So our office checks your payment in the right place.',go:'Convert',f:1},
+{v:'8.4',t:'Payment slip is read at once',x:'Paid internship: attach the payment slip, and the boxes are filled from it. You check them, and see Match or Mismatch.',go:'Convert',f:1},
+{v:'8.4',t:'PG, how to reach and VLSI companies',x:'PGs near us with phone numbers, walking distance from each station, and the VLSI companies around us. It is also in your offer letter PDF, after the letter.',go:'Stay',u:'location.html'},
+{v:'8.3',t:'Compare DV brochures',x:'Type any institute. Its website opens, and its design verification (DV) brochure and ours come together.',go:'Compare'},
+{v:'7.10',t:'Compare institutes in one press',x:'Type any institute. Its brochure and our brochure come together.',go:'Compare'},
 {v:'7.7',t:'See who joined from your college',x:'Select your college in the form. You see how many students joined, and you can refer your friends.',go:'Mates',u:'internship.html'},
 {v:'7.6',t:'Correct your USN by yourself',x:'If your USN has a mistake, correct it in your profile.',go:'Profile'},
 {v:'7.5',t:'Correct your name by yourself',x:'If your name has a mistake, correct it in your profile.',go:'Profile'},

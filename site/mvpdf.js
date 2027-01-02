@@ -1,10 +1,11 @@
-/* Offer letters: 2 pages. The signed one opens only when the server sends the signature (after the office approval). The certificate is always a hard copy from the office. */
+/* Offer letters: 5 pages. The signed one opens only when the server sends the signature (after the office approval). The certificate is always a hard copy from the office. */
 window.MVPDF=(()=>{
 /* Company details for every letter and paper. Write only what is on a real certificate. An empty one is not printed.
    aicte: our company account on internship.aicte-india.org is approved     pm: only if the PM Internship Scheme gives a number     vtu: we have a company login on vtu.internyet.in */
 const CO={name:'MasterVLSI',msme:'UDYAM-KR-03-0479264',gst:'29EGSPK7470J1ZG',aicte:'Approved, 13 August 2025',pm:'',vtu:'Listed on vtu.internyet.in',addr:'1st Floor, opposite Vinayaka Temple, Udayanagar Main Road, near Tin Factory bus stop, Bangalore 560016',web:'www.mastervlsi.com',mail:'mastervlsitraining@gmail.com',tel:'84315 20978, 90192 32425'};
 const REG=()=>[['MSME (Udyam) no.',CO.msme],['GSTIN',CO.gst],['AICTE Internship Portal',CO.aicte],['PM Internship Scheme no.',CO.pm],['VTU internship portal',CO.vtu]].filter(r=>r[1]);
-const PER=m=>{const p=m.pp&&m.pp.fr?m.pp:m.vd;return p&&p.fr&&p.to?MVI.nice(p.fr+'T12:00:00+05:30')+' to '+MVI.nice(p.to+'T12:00:00+05:30'):''};
+/* the period that the student typed from the portal, or the VTU dates of the office for a student who has not chosen. Dates chosen in the app come first (dl) */
+const PER=m=>{const p=m.pp&&m.pp.fr&&!m.dl?m.pp:m.sd?null:m.vd;return p&&p.fr&&p.to?MVI.nice(p.fr+'T12:00:00+05:30')+' to '+MVI.nice(p.to+'T12:00:00+05:30'):''};
 const FT='84315 20978, 90192 32425, 78921 55615  |  www.mastervlsi.com  |  Udayanagar, Bangalore 560016';
 /* share: opens the phone's own share list (WhatsApp, Gmail, Drive). Otherwise the file is saved in Downloads */
 let share=0;const can=()=>{try{return !!navigator.canShare&&navigator.canShare({files:[new File(['x'],'a.pdf',{type:'application/pdf'})]})}catch{return false}};
@@ -15,13 +16,13 @@ o.table=rows=>{rows.filter(r=>r[1]!=='').forEach(([a,b])=>{D.setFontSize(10.5);D
 o.end=(right,name)=>{const y=Math.max(o.y+16,238);D.setDrawColor(60);D.line(L,y,90,y);D.setFontSize(10);D.setFont('helvetica','normal');D.text(['Lipsa Jain','Founder and CEO, MasterVLSI','Signature and stamp at the office'],L,y+5);if(right){D.line(120,y,R,y);D.text([right],120,y+5)}D.setFontSize(9);D.text(FT,105,286,{align:'center'});fin(D,name)};return o};
 /* the signature and the stamp: they are never in the website files. The server sends them only to a signed-in student whose profile is 100% complete */
 const stamp=(D,x,y,g)=>{if(!g)return;if(g.sign)D.addImage(g.sign,'PNG',x,y-15,38,14);if(g.seal)D.addImage(g.seal,'PNG',x+40,y-19,54,54*.33)};
-/* the offer letter: page 1 is only the letter, page 2 is only the notes for the student. When names are very long, the text becomes a little smaller, so the letter always stays on one page */
+/* the offer letter: page 1 is only the letter, page 2 the terms, page 3 trainer and CEO, page 4 how to reach and PG, page 5 companies. When names are very long, the text becomes a little smaller, so the letter always stays on one page */
 const NAVY=[20,26,60],GREY=[92,98,120],RED=[226,27,34];
 const vtu_=m=>!m.univ||/VTU|Visves/i.test(m.univ),rule_=m=>vtu_(m)?'the VTU guidelines':'the guidelines of your university';
 /* page 2 of the letter: about the internship, and the terms. One line for each point */
 const PAGE2=(m,paid)=>[['About the internship',[
 'Duration: '+(ED(m)?LEN(m)+', as selected by the student.':'4 months with holidays. That is 90 working days, without Saturdays, Sundays and government holidays.')+' The daily hours are as per '+rule_(m)+'.',
-'Dates: '+(ED(m)?'the student selected '+N_(m.sd)+' as the start date and '+N_(ED(m))+' as the end date.':'the start date is '+N_(m.sd||MVI.SD[2])+(m.sd?', as selected by the student':'')+'. The end date is after 90 working days from Monday to Friday, about 4 months.')+' The final dates depend only on '+rule_(m)+'. We inform you in the student portal and in your WhatsApp group.',
+'Dates: '+(ED(m)?'the student selected '+N_(m.sd)+' as the start date and '+N_(ED(m))+' as the end date.':'the start date is '+N_(m.sd||MVI.SD0)+(m.sd?', as selected by the student':'')+'. The end date is after 90 working days from Monday to Friday, about 4 months.')+' The final dates depend only on '+rule_(m)+'. We inform you in the student portal and in your WhatsApp group.',
 'Teaching mode: hybrid. Online and offline classes both, as per '+rule_(m).replace('guidelines','norms')+'.',
 'Topics: digital design, Linux, ASIC flow, and an understanding of Verilog, SystemVerilog and UVM'+(paid?', with SoC verification and high-speed protocols.':'.'),
 'Project: one project in Verilog, SystemVerilog or UVM. Your trainer gives you the project and guides you.',
@@ -58,7 +59,7 @@ P('Subject: Offer of internship in VLSI design and verification',{b:1,g:4,c:NAVY
 /* details, in two straight columns */
 D.setLineWidth(.2);D.setDrawColor(205,209,224);D.line(L,y-3.6*k,R,y-3.6*k);
 for(const[a,b]of[['Student name',m.name],['Register number (USN)',m.usn],['College',m.college+(m.cplace?', '+m.cplace:'')],['University',m.univ||'VTU'],...q.rows]){const z=10.5*k;F(0,z,GREY);D.text(a,L+2,y+1.3);F(1,z);const w=D.splitTextToSize(String(b),114);D.text(w,L+54,y+1.3);y+=w.length*z*.43+2.9*k;D.line(L,y-3.2*k,R,y-3.2*k)}
-y+=4*k;P('During this internship, you learn how a chip is designed and verified, and you complete one project. The details of the internship and the terms and conditions are on page 2 of this letter.',{g:3.4});P('We welcome you to MasterVLSI and wish you a good learning experience.',{g:4.4});P('Yours sincerely,',{g:.8});P('For MasterVLSI',{b:1,g:0});
+y+=4*k;P('During this internship, you learn how a chip is designed and verified, and you complete one project. The details of the internship and the terms and conditions are on page 2 of this letter.'+(window.MVSTAY?' Your trainer, how to reach us, PGs and nearby companies are on pages 3 to 5.':''),{g:3.4});P('We welcome you to MasterVLSI and wish you a good learning experience.',{g:4.4});P('Yours sincerely,',{g:.8});P('For MasterVLSI',{b:1,g:0});
 if(y<=(q.sg?229:238))break}
 /* signatures */
 const s=Math.max(y+15,248);D.setLineWidth(.3);D.setDrawColor(...NAVY);D.line(20,s,86,s);D.line(124,s,190,s);
@@ -69,13 +70,15 @@ const G=REG(),gw=170/G.length;D.setFillColor(243,244,250);D.setDrawColor(205,209
 D.addPage();D.addImage(LOGO,'PNG',18,11,78,78*228/955);F2(0,9,GREY);D.text(['Internship Offer Letter',D.splitTextToSize(q.m.name,88)[0],q.no||''],190,18,{align:'right',lineHeightFactor:1.5});D.setLineWidth(.5);D.setDrawColor(...NAVY);D.line(20,34,190,34);D.setLineWidth(1.4);D.setDrawColor(...RED);D.line(20,34,54,34);
 /* the text becomes a little smaller till everything stays on this page */
 for(const z of[10.8,10.4,10,9.6,9.2,8.8]){const h_=z*.44,g_=z*.19;let v=44;const draw=on=>{v=44;q.page2.forEach(([h,L])=>{F2(1,z+2.8,NAVY);if(on)D.text(h,20,v);v+=h_*1.5;L.forEach(x=>{const c=(/^[A-Z][a-z ]{2,18}: /.exec(x)||[''])[0].trim();if(on){D.setFillColor(...RED);D.circle(22,v-1.15,.7,'F')}let tw=0;if(c){F2(1,z);if(on)D.text(c,26,v);tw=D.getTextWidth(c)+1.6}F2(0,z);const W=x.slice(c.length).trim().split(' ');let l='',o=tw;const put=()=>{if(on)D.text(l,26+o,v);l='';o=0};W.forEach(w=>{const n=l?l+' '+w:w;if(D.getTextWidth(n)>164-o){put();v+=h_;l=w}else l=n});put();v+=h_+g_});v+=h_*.9});return v};if(draw(0)<=277||z===8.8){draw(1);break}}
-D.setLineWidth(.2);D.setDrawColor(205,209,224);D.line(20,279,190,279);F2(0,8.5,GREY);D.text(['For any help: 84315 20978, 90192 32425 or 78921 55615  |  mastervlsitraining@gmail.com','Page 2 of 2'],105,284,{align:'center',lineHeightFactor:1.4});
+D.setLineWidth(.2);D.setDrawColor(205,209,224);D.line(20,279,190,279);F2(0,8.5,GREY);D.text(['For any help: 84315 20978, 90192 32425 or 78921 55615  |  mastervlsitraining@gmail.com','Page 2 of '+(window.MVSTAY?MVSTAY.pages:2)],105,284,{align:'center',lineHeightFactor:1.4});
+/* trainer and CEO, how to reach and PG, companies */
+if(window.MVSTAY)try{MVSTAY.pdf(D,F2,n=>{D.setLineWidth(.2);D.setDrawColor(205,209,224);D.line(20,282,190,282);F2(0,8.5,GREY);D.text('Internship Offer Letter  |  84315 20978, 90192 32425, 78921 55615  |  Page '+n+' of '+MVSTAY.pages,105,287,{align:'center'})})}catch(e){console.error(e)}
 fin(D,q.sg?'MasterVLSI Internship Offer Letter Signed.pdf':'MasterVLSI Internship Offer Letter.pdf')};
 /* the expected start of this year. The final date comes from VTU or the university */
 const N_=x=>MVI.nice(x+'T12:00:00+05:30'),TW=' (tentative)',/* start and end: confirmed by the office, or chosen by the student */
 /* the end date of the student, only for his own start date */
 ED=m=>m.ed&&m.sd&&!PER(m)&&(!m.startOn||m.waitPaid||m.paidI||m.startOn===m.sd)?m.ed:'',LEN=m=>MVI.sdLen(m.sd,ED(m)),
-WHEN=m=>m.startOn&&!m.waitPaid&&!m.paidI?[['Start date',N_(m.startOn)],['End date',N_(ED(m)||MVI.sdEnd(m.startOn))+TW]]:m.sd?[['Start date',N_(m.sd)+TW],['End date',N_(ED(m)||MVI.sdEnd(m.sd))+TW]]:[['Start date',N_(MVI.SD[2])+TW],['End date',N_(MVI.sdEnd(MVI.SD[2]))+TW]];
+WHEN=m=>m.startOn&&!m.waitPaid&&!m.paidI?[['Start date',N_(m.startOn)],['End date',N_(ED(m)||MVI.sdEnd(m.startOn))+TW]]:m.sd?[['Start date',N_(m.sd)+TW],['End date',N_(ED(m)||MVI.sdEnd(m.sd))+TW]]:[['Start date',N_(MVI.SD0)+TW],['End date',N_(MVI.sdEnd(MVI.SD0))+TW]];
 const base=m=>[['Register number (USN)',m.usn],['University',m.univ||'VTU'],['College',m.college+(m.cplace?', '+m.cplace:'')],['Course and semester',m.course?m.course+(m.sem?', semester '+m.sem:''):'']];
 return{can,fin,CO,REG,
 /* the report for the college mentor */

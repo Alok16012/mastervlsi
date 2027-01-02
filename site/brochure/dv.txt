@@ -1,0 +1,544 @@
+Learn VLSI the way
+chip companies
+work.
+AI-driven courses, from the first basics to full SoC
+level. Online, in the classroom, or both.
+Learn from an engineer
+who works at Meta (Facebook)
+12th 5000+ 4.9 500+
+year going on engineers trained Google, 530+ reviews companies in network
+Your trainer decides your future
+For treatment, you go to a doctor, not to a compounder. Choose
+your trainer in the same way.
+Main founder and trainer
+Works at
+Meta (Facebook)
+15+
+years in the chip industry
+11
+years of teaching
+He has also worked at
+Intel Qualcomm AMD SanDisk
+He teaches from real project work. Even engineers who already work in
+companies come and learn from him.
+Lipsa Jain
+Founder and CEO
+Almost 10 years in the semiconductor industry, handling
+VLSI profiles. She has worked with Wipro, Renesas, Intel,
+Infineon and Western Digital, so she knows what a
+company looks for.
+She guides you on your resume, interview calls and
+placement.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+One chip needs 100 engineers.
+Where are the jobs?
+An example, to make it easy. The numbers change from company
+to company.
+Design verification RTL design
+65
+They check that the chip works before it is
+made.
+DFT
+All other domains together
+25
+1 or 2 in each
+What HRs ask: 2 years back, and now
+2 years back Now, all of that and also
+Verilog PCIe CXL UCIe DDR USB
+SystemVerilog Ethernet SoC verification GLS
+UVM I2C, SPI Formal Low power Debugging
+APB, AXI Python AI tools
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Design and verification is our
+specialty
+We take you from zero to a 10-year experience level. We also
+teach 5 other courses.
+Highest openings
+RTL design and
+verification
+Verilog, SystemVerilog, UVM, all
+protocols, SoC, GLS, formal, low power,
+scripting and AI
+Fresher to 10-year level
+Freshers Career gap Service company
+No VLSI knowledge is We start again with you, engineers
+needed from the basics For those who find the
+client interview difficult
+2 Physical design
+Synthesis, timing analysis, floorplan to GDSII and sign-off
+3 DFT
+Scan, ATPG, MBIST, LBIST, JTAG and DFx verification
+4 Analog design and layout
+Circuit design, custom layout, standard cell, I/O and memory design
+5 Embedded systems
+Embedded C, RTOS, device drivers, embedded Linux, IoT and PCB design
+6 AI and machine learning
+Python, machine learning, deep learning, generative AI and AI agents
+Tools of Synopsys / Cadence / Mentor Graphics
+with Git, Perforce, Jira, GVim and Makefile, as in a company.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+See the chip work. In 3D.
+You see how the data moves inside the chip. Then you write the
+code. This is how a difficult topic becomes easy.
+300 hours of study. How many days?
+2 hours a day, a usual class 150 study days
+14 hours a day, our lab at its maximum 22 study days
+Our AI-driven lab is open from 6 AM to 8 PM, Monday to Saturday.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+From zero to interview ready
+The path of the RTL design and verification course. You need no
+VLSI knowledge to start.
+1 Foundation
+Digital design, Verilog, Linux, GVim
+2 SystemVerilog
+OOP, constraints, coverage, assertions
+3 UVM
+Full testbench, sequences, register model, scoreboard
+4 Protocols
+APB, AHB, AXI, CHI, I2C, SPI, UART, PCIe, CXL, UCIe, DDR, LPDDR,
+HBM, USB, Ethernet, HDMI, DP, NVMe
+5 SoC level
+Subsystem and full SoC, GLS, pattern generation, low power, CDC,
+formal
+6 Work like an engineer
+Debugging, regression, Python, Perl, Shell, Tcl, and AI in daily work
+7 Interview
+Resume, aptitude, mock interviews, company interviews
+The basics take about 1 month. After that, you learn what companies need
+today. The detailed syllabus of 44 pages is in the brochure folder.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Two students. Same dream. Two
+different years.
+Both start on the same day. See what usually happens.
+At many institutes At MasterVLSI
+Month 1 Digital basics. About 2 hours Digital, Verilog and
+a day. SystemVerilog. Practice up to
+14 hours a day.
+Month 2 Verilog basics. UVM. Resume ready.
+Placement support starts.
+Month 3 to SystemVerilog, and a first High-speed protocols, SoC
+5 UVM example. level, GLS and debugging.
+Company interviews go on
+side by side.
+Month 6 The course ends with APB or Still learning and still
+I2C. attending interviews, till the
+job comes.
+Month 7 and The institute takes its own Reach your targets on time,
+8 tests. Only those who clear and you can get
+them get interviews. complimentary extra months.
+After joining No help in the new job. Job support when the real
+project work is difficult.
+The fee is paid once. The lost year does not come back.
+A general example of our regular course and of a usual course, not about any one institute. Your own
+time depends on your study hours, basics and interviews.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+6 points that make the difference
+Many institutes MasterVLSI
+Who teaches you?
+A previous-batch A Meta (Facebook)
+student engineer
+or college faculty who works in the industry today
+Placement support starts
+After 6 to 8 months In 30 to 60 days
+the class is about 2 hours a day you can study 14 hours a day. Fastest
+placement: 21 days
+Study in a day
+About 2 hours Up to 14 hours
+Monday to Friday in the AI-driven lab, 6 AM to 8 PM, with
+breaks
+Who gets interviews?
+Those who clear the Every student
+tests service company, and then the client
+the institute filters first company
+What you learn
+Mostly the basics Basics in 1 month, then
+digital alone can take 3 to 4 months SoC
+PCIe, CXL, DDR, GLS, AI: what HRs ask
+Help after you get the job
+Usually no one Job support
+the support ends when you join like the service and warranty of a new
+mobile
+A general comparison for our regular course, not about any one institute. Institutes differ, so please ask
+each one.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Topic by topic
+Open the syllabus of any institute, and look for each of these
+words.
+What Many institutes MasterVLSI
+SoC verification Usually IP and RTL IP, subsystem and full SoC, with
+level only display subsystem and SoC blocks
+(PVT, SFR)
+Gate-level Usually not covered RTL and GLS, with pattern generation
+simulation
+(GLS)
+Formal Usually not covered Covered, with assertions (SVA)
+verification
+DFT and DFx Usually not part of a DFx and DFT verification
+DV course
+Low power and Usually not covered Low power with UPF, and clock
+CDC domain crossing (CDC)
+Debugging and Usually basic Debugging, functional and code
+coverage examples coverage, regression
+Scripts Mostly Perl only Perl, Python, Shell, Tcl, CGI, VB
+AI Usually not covered AI-driven course: test plans, code,
+regression and debug with AI
+Course level Basic course for Basic and advanced, almost up to a
+freshers 10-year experience level
+Tools Tools of one company, Synopsys / Cadence / Mentor
+GVim Graphics, and GVim, Makefile, Meld,
+Cron, Ctags, TkDiff, Git, Perforce,
+Jira, Confluence, Bitbucket
+Lab A normal computer lab AI-driven lab: AI along with VLSI tools
+Placement Usually starts after 6 Starts within 30 to 60 days of joining
+support months
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+What a brochure says. What you
+should ask.
+Take this page to every institute, and to us also. A good institute
+answers all 8 questions happily.
+You ask
+They say
+Real-time trainer In which chip companies has he worked? Is he
+working now? For how many years?
+They say You ask
+Placement In which month does it start? Is there a test of
+assistance the institute before the interview?
+You ask
+They say
+Will I write a full testbench myself, with register
+Covers UVM model, scoreboard and coverage?
+You ask
+They say
+Which ones? Only APB and I2C, or also PCIe,
+Protocols covered DDR and AXI?
+You ask
+They say
+Is it a small IP or a full SoC? Who finds the
+Live project bugs, me or the trainer?
+You ask
+They say
+Tools access How many hours a day, and for how many
+months?
+You ask
+They say
+How many hours in total? 2 hours a day, 5 days
+6-month course a week, is only about 260 hours.
+They say You ask
+Limited-time Can I first sit in a live class for 2 to 3 hours, and
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+5 facts nobody tells you before you
+join
+1 This is your last training before the industry
+IT companies often train you after joining. Chip companies expect you
+to work on real projects from the first day.
+2 Basic UVM is not enough now
+Interviews ask for debugging, protocols, SoC integration, real projects
+and practical coding.
+3 Service company, and then the client
+Many service companies now send you to a client interview also.
+Prepare for both.
+4 Pay once, for the right training
+Many students choose only by fees. Later they pay for a second or a
+third training, and lose years.
+5 From a village or a small town?
+We teach step by step, with easy diagrams and real examples. Many
+students first say coding is difficult. Later they say it is easy.
+Before you pay any institute
+Sit in a live class for 2 to 3 hours. Ask the trainer to teach a completely new
+topic in front of you. Then talk to old students. At MasterVLSI, we want you to
+check our teaching first.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Records set by our students
+₹2 crore 21 days
+Highest package Fastest placement
+Basavaraj, ARM, Cambridge, UK. ₹1 crore Yaswanth Varma was placed 21 days
+salary and ₹1 crore shares over 4 years. after joining. He later moved to Google.
+He was a college lecturer before VLSI.
+Age 41 30 offers
+New career after 40 Most offer letters
+Dr. Pradeep moved from college teaching Harsha Reddy, a 2021 BTech graduate,
+to a Microchip project. got 30 offers from VLSI and IT
+companies.
+More top packages
+₹70 lakh ₹48 lakh ₹43 lakh ₹33 lakh
+Qualcomm Siemens EDA NVIDIA Samsung
+₹30.5 lakh ₹30 lakh ₹29 lakh ₹27 lakh
+AMD Intel MediaTek L&T
+As offered at that time, in different years. Some students already had work experience. Your package
+depends on your skills, experience and interview.
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+They started exactly where you are
+Basavaraj Yaswanth Varma Anirban Bhuin Pooja Shelge Gopi SA
+ARM Cientra Qualcomm AMD AMD
+Anusha Srikanth Avinash Rajesh Andoju Sakkaiyappan K
+Puttaswamy AMD Bhiradikar Samsung Texas Instruments
+AMD Intel
+Tejas Koshatwar Piyush Modi Gunjan Sharma Amrita Yadav Nithya
+Siemens EDA Synopsys Synopsys Cadence Jeevanantham
+Analog Devices
+Hariprasad Shrinidhi Nithin Kamath K Yashas G Jyoti Kumari
+Xilinx MediaTek Bosch BEL L&T Technology
+Vanamala Jaya Ashwini Agashe Shilpa S Nooli Het Choksi Laxman
+Madhuri Tessolve PravegaSemi FrenusTech SmartSoC
+Wipro
+“He elaborates each and every topic in “The way of teaching is very good. Sir is
+a very simple manner. I was not that always ready to clear your doubts
+confident, but now I have much more anytime.”
+knowledge.” Amrita Yadav, Cadence
+Avinash Bhiradikar, Intel
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+500+ companies in our hiring
+network
+Product and service companies where our students work, or
+where our placement team is in touch with HR.
+Product companies
+Qualcomm Intel Samsung AMD NVIDIA MediaTek ARM
+Google Meta Apple Texas Instruments NXP STMicroelectronics
+Analog Devices Infineon Micron Marvell Microchip onsemi
+SanDisk Western Digital GlobalFoundries Altera Cisco Ericsson
+Bosch Rambus Tenstorrent Synopsys Cadence Siemens EDA BEL
+Service companies
+Wipro HCLTech Tech Mahindra L&T Technology Services Capgemini
+Quest Global ACL Digital UST TCS Cyient Sasken Tessolve
+SmartSoC Mirafra SeviTech InSemi Digicomm LeadSoC
+eInfochips Eximietas Design Andgate Technologies Cientra Mobiveil
+Juntran Technologies Incise Truechip
+Internship for VTU and all other universities
+Free Paid
+Recorded classes every day, one Also live classes with the trainer from
+project, offer letter and certificate Meta (Facebook), and the AI-driven lab,
+every working day
+Internship coordinator, Deepika: 84315 20978
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Come from any city. Stay near us.
+The distances below are walking distance. Metro and bus stop are
+within 1 km. For a PG, call the PG directly for the available beds
+and the price.
+Tin Factory bus stop 550 m
+Benniganahalli metro 650 m
+K.R. Pura metro 900 m
+K.R. Puram railway station 1.1 km
+Bangalore airport 32.4 km
+Near these chip companies: Texas
+Instruments, NVIDIA, Samsung,
+Qualcomm, ARM and Synopsys, all
+within 5 km, walking distance.
+PG near the institute
+Girls PG Co-living PG Boys PG
+Sri Venkateswara ladies RR Co-living PG New SV Deluxe PG
+PG 86393 06604 90147 09170
+79753 01798
+Modern Luxury co-living SLV PG
+Sri Durga ladies PG PG 91213 30493
+99727 15534 Phone not confirmed
+SLN gents PG
+Sree Radha ladies PG SLNS Luxury PG 83102 06930
+93462 55220 79756 50248
+Pavan Executive PG
+Omkareshwar ladies PG Samanvi luxury co-living 80889 86316
+77803 00482 PG
+63019 73665 SLV new PG
+88803 46633
+Venkatadri PG
+99852 69640
+MasterVLSI, Bangalore 90192 32425, www.mastervlsi.com
+Do not believe us.
+Come and check.
+Sit in a class. Ask anything. Then decide.
+Website WhatsApp Way to us
+90192 32425
+Also 78921 55615 and 84315 20978
+mastervlsitraining@gmail.com, www.mastervlsi.com
+1st Floor, opposite Vinayaka Temple, Udayanagar Main Road,
+near Tin Factory bus stop, Bangalore 560016
+A new batch starts every Monday. Registered: MSME (Udyam), GST, AICTE Internship
+Portal and VTU Internship Portal.
+
+THE COURSE, TOPIC BY TOPIC
+RTL design and verification
+From the first logic gate to high-speed protocols, SoC, GLS and
+formal verification. One complete course.
+Brief syllabus Fresher to 10-year level
+All the parts of this course
+Foundation Digital design, Verilog HDL, Linux and engineer's toolkit
+RTL design RTL design and micro-architecture, Lint, CDC and RDC, SoC RTL integration
+Design verification SystemVerilog for verification, Constraints, coverage and assertions, UVM
+methodology, Advanced UVM and register model, IP verification flow with
+projects, DV debug masterclass, Verification architecture and leadership
+AI-driven verification AI-driven design verification, Machine learning for regression, triage and
+coverage, AI agents and LLM tools for DV
+On-chip protocols AMBA APB, AMBA AHB, AMBA AXI4, AXI-Lite and AXI-Stream, AMBA ACE
+coherency, AMBA CHI, UART, SPI, I2C, I3C, GPIO and JTAG
+High-speed protocols PCI Express Gen1 to Gen6, Compute Express Link (CXL), UCIe chiplet
+interconnect, DDR4, DDR5, LPDDR5 and HBM, USB 2.0, USB 3.x and USB4,
+Ethernet MAC and PCS, 1G to 800G, HDMI, DisplayPort and NVMe
+SoC, gate-level simulation and SoC verification, Gate-level simulation, Low-power design and UPF
+low power verification, RISC-V and Arm processor verification, FPGA prototyping and
+emulation
+Formal verification Formal property verification, Logic equivalence checking
+Scripting Python for VLSI, Perl for VLSI, Shell, Tcl and Makefile
+FPGA, AMS and post-silicon FPGA design flow (starting soon), Analog mixed-signal verification (starting
+soon), Post-silicon validation (starting soon)
+RTL design and verification, brief syllabus www.mastervlsi.com 90192 32425
+Foundation
+Digital design Number systems and codes, Boolean algebra and minimisation,
+Fresher Combinational blocks, Sequential blocks, State machines, Timing and
+clocking, Memories and FIFO
+Verilog HDL Language basics, Operators and assignments, Procedural code,
+Fresher Simulation internals, Tasks, functions and generate, FSM and synthesis
+coding, Testbenches
+Linux and engineer's toolkit Linux commands, Processes and jobs, GVim, Version control, Makefile
+Fresher and project flow
+RTL design
+RTL design and micro- From spec to micro-architecture, SystemVerilog for design, Pipelining
+architecture and flow control, Arbiters, FIFOs and memories, Clock, reset and CDC,
+Fresher to 10 years
+Low-power RTL, Synthesis awareness
+Lint, CDC and RDC Lint sign-off, CDC theory, Synchroniser structures, CDC tool flow, Reset
+1 to 10 years domain crossing
+SoC RTL integration Integration flow, Clocks, resets and pins, Constraints, Power intent,
+1 to 10 years Quality checks
+RTL design and verification, brief syllabus www.mastervlsi.com 90192 32425
+Design verification
+SystemVerilog for Data types and arrays, Procedural features, Interfaces and timing,
+verification Classes and OOP, Copy and memory, Threads and communication,
+Fresher to 3 years
+Layered testbench, Packages and DPI
+Constraints, coverage and Randomisation, Constraint problem solving, Functional coverage, Code
+assertions coverage, Assertions, Assertion use in projects, Coverage closure
+Fresher to 6 years
+UVM methodology Why UVM, Factory and configuration, Phases and objections,
+Fresher to 3 years Sequences and driver, TLM and analysis, Agent, scoreboard,
+environment, Virtual sequences, Debugging UVM
+Advanced UVM and register Register abstraction layer, Sequence architecture, Reusable
+model environments, Scoreboards at scale, Callbacks, factory and error
+3 to 10 years
+injection, Testbench performance and quality
+IP verification flow with Reading a specification, Verification plan, Environment development,
+projects Regression and triage, Bug life cycle, Closure and sign-off
+Fresher to 6 years
+DV debug masterclass The method, First ten minutes, Testbench or design, Hangs and
+3 to 10 years deadlocks, X, reset and gate-level failures, Protocol-level debug,
+Performance and coherency, Silicon debug
+Verification architecture and Strategy, Architecture, Planning and estimation, Metrics and sign-off,
+leadership Working across teams, People, Lead interviews
+6 to 10 years
+RTL design and verification, brief syllabus www.mastervlsi.com 90192 32425
+AI-driven verification
+AI-driven design verification Where AI fits in the DV flow, How language models work, for engineers,
+Fresher to 10 years Specification to test plan, Generating UVM code, Generating assertions
+and coverage, Reviewing AI output, Security and responsibility
+Machine learning for Verification data, Machine learning basics, Failure triage, Test selection
+regression, triage and and ranking, Coverage closure, Debug assistance, Measuring the result
+coverage
+1 to 10 years
+AI agents and LLM tools for From chat to agent, Knowledge from your documents, Connecting
+DV tools, DV agents, Guard rails, Evaluation, Commercial AI tools
+3 to 10 years
+On-chip protocols
+AMBA APB Bus and signals, Transfers, Design, Verification
+Fresher
+AMBA AHB Architecture, Transfers, Bursts, Responses and arbitration, Verification
+Fresher to 3 years
+AMBA AXI4, AXI-Lite and Channels and handshake, Bursts, Outstanding and ordering, Attributes
+AXI-Stream and atomics, AXI-Lite and AXI-Stream, Interconnect, Verification
+Fresher to 10 years
+AMBA ACE coherency Coherency basics, ACE channels and states, Transactions, ACE-Lite,
+3 to 10 years Verification
+AMBA CHI Architecture, Channels and flits, Coherent flows, Ordering and retry,
+3 to 10 years Versions and features, Verification
+UART, SPI, I2C, I3C, GPIO and UART, SPI, I2C and I3C, GPIO, timers and interrupts, JTAG
+JTAG
+Fresher
+RTL design and verification, brief syllabus www.mastervlsi.com 90192 32425
+High-speed protocols
+PCI Express Gen1 to Gen6 Architecture and enumeration, Transaction layer, Data link layer,
+Fresher to 10 years Physical layer, LTSSM and equalisation, Errors, interrupts and features,
+Verification and debug
+Compute Express Link (CXL) Why CXL, Three protocols, one link, Device types, Coherency, Link and
+3 to 10 years flits, System features, Verification
+UCIe chiplet interconnect Chiplet basics, UCIe architecture, Physical layer, Link training, Adapter,
+3 to 10 years Verification
+DDR4, DDR5, LPDDR5 and DRAM fundamentals, Commands and timing, Initialisation and training,
+HBM Controller architecture, DDR5, LPDDR5 and HBM, Verification
+Fresher to 10 years
+USB 2.0, USB 3.x and USB4 Architecture, USB 2.0 packets, Transfer types, Enumeration,
+Fresher to 6 years SuperSpeed, Type-C, PD and USB4, Verification
+Ethernet MAC and PCS, 1G to Frames and addressing, MAC functions, MII family, PCS, PMA and FEC,
+800G Link features, Time and automotive, Verification
+Fresher to 10 years
+HDMI, DisplayPort and NVMe Video basics, HDMI, DisplayPort, NVMe, Verification
+1 to 6 years
+RTL design and verification, brief syllabus www.mastervlsi.com 90192 32425
+SoC, gate-level simulation and low power
+SoC verification SoC architecture, SoC test environment, Integration checks, Data path
+1 to 10 years and use-case tests, System features, Regression and sign-off
+Gate-level simulation Why GLS, Netlist and libraries, Zero and unit delay, SDF simulation,
+1 to 10 years Violations, X-propagation debug
+Low-power design and UPF Power basics, Techniques, UPF, Power-aware simulation, Static checks,
+verification Verification plan
+1 to 10 years
+RISC-V and Arm processor Instruction set, Assembly and toolchain, Micro-architecture, Exceptions
+verification and interrupts, Verification method
+1 to 10 years
+FPGA prototyping and FPGA architecture, FPGA flow, Debug on hardware, ASIC prototyping,
+emulation Emulation
+Fresher to 6 years
+Formal verification
+Formal property verification Formal thinking, SVA for formal, Running proofs, Handling complexity,
+1 to 10 years Formal apps, Sign-off
+Logic equivalence checking Basics, Flow, Name mapping, Debugging failures, ECO flow
+Fresher to 6 years
+RTL design and verification, brief syllabus www.mastervlsi.com 90192 32425
+Scripting
+Python for VLSI Core language, Text and patterns, Automation, Data and charts, Code
+All levels generation, Verification with cocotb
+Perl for VLSI Basics, Regular expressions, Files and system, Data structures, VLSI
+All levels automation
+Shell, Tcl and Makefile Shell scripting, Job control, Tcl language, Tcl in EDA tools, Makefile
+All levels
+FPGA, AMS and post-silicon
+FPGA design flow FPGA architecture, RTL for FPGA, Constraints and timing,
+Starting soon Implementation, Interfaces, Debug on the board
+Analog mixed-signal Mixed-signal basics, Modelling, Test bench, Typical checks, Sign-off
+verification
+Starting soon
+Post-silicon validation Before the chip arrives, Bring-up, Functional validation, Electrical
+Starting soon validation, Debug
+RTL design and verification, brief syllabus www.mastervlsi.com 90192 32425
+RTL design and verification
+Learn it, build it, break it, then explain it.
+What you will build Can you answer these?
+Design a 4-bit ALU on paper and in simulation Why does an async FIFO use Gray code
+pointers?
+Synchronous FIFO with full and empty flags
+What does a = b, b = a do with blocking and
+Clean a 1 lakh line log with one pipeline
+with non-blocking assignment?
+AXI4-Lite register slave
+How do you find every file that contains
+Clean a design seeded with 40 violations UVM_ERROR?
+Integrate a UART, a timer and a DMA on an AXI Design an arbiter that never starves a
+and APB fabric requester
+Memory testbench with a configurable number Why can't you put a two-flop synchroniser on
+of agents every bit of a bus?
+30 constraint problems with solutions What do you check when a new IP version
+discussed in class arrives?
+UVM environment for a synchronous FIFO What is the difference between shallow and
+deep copy?
+Write a constraint for a 10-element array with
+exactly three zeros
+What happens internally when you call
+create()?
+How you learn with us
+AI-driven lab with Synopsys / Cadence / Mentor Graphics tools
+3D videos, so that you see how the chip works
+Resume, interview preparation and placement support
+Job support after you join a company
+Your trainer Talk to us
+A real chip engineer, 15+ years in the industry, 90192 32425, 78921 55615, 84315 20978
+who has worked at Intel, Qualcomm, AMD, Meta www.mastervlsi.com
+(Facebook) and SanDisk. 11 years of teaching. 1st Floor, opposite Vinayaka Temple, Udayanagar
+Main Road, near Tin Factory bus stop, Bangalore
+560016
+RTL design and verification, brief syllabus www.mastervlsi.com 90192 32425

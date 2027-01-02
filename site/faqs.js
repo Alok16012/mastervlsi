@@ -208,12 +208,12 @@ window.MVFAQ=[
 [
 "Internship",
 "When will the internship start?",
-"The tentative start date is 15 January 2027, for 4 months. You can also select your own start date and end date in the form or in your portal, and your offer letter prints them. The final date depends only on the VTU guidelines. We will inform you in the student portal and in your WhatsApp group."
+"You choose your own start date and end date, as per your availability, in the form or in your portal. The first start date is 15 January 2027. Your offer letter prints both dates. The final date depends only on the VTU guidelines. We will inform you in the student portal and in your WhatsApp group."
 ],
 [
 "Internship",
 "How long is the internship? Can I extend it?",
-"It is for 4 months with holidays. That is 90 working days, without Saturdays, Sundays and government holidays. The 2022 scheme of VTU asks for 14 to 20 weeks. If your college asks for a different number of weeks, tell us in your profile. If VTU gives new guidelines, we follow them."
+"It is for 3 to 4 months, or 90 working days, as per VTU. You choose the start date and the end date. The end date is filled by itself after 90 days from Monday to Friday, and you can change it. If it is too short for VTU, you see a warning. The 2022 scheme of VTU asks for 14 to 20 weeks. If your college asks for a different number of weeks, tell us in your profile. If VTU gives new guidelines, we follow them."
 ],
 [
 "Internship",
@@ -589,7 +589,7 @@ window.MVDIFF=[
 [
 "Location",
 "May be far from the metro, railway station and chip companies",
-"Tin Factory bus stop 0.1 km, K.R. Puram railway station 0.45 km, Benniganahalli metro 0.5 km, K.R. Puram metro 0.55 km. Airport about 39 km"
+"Walking distance: Tin Factory bus stop 550 m, Benniganahalli metro 650 m, K.R. Pura metro 900 m, K.R. Puram railway station 1.1 km. Airport 32.4 km"
 ]
 ]
 ]
